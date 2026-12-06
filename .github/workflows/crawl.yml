@@ -7,7 +7,7 @@ name: Daily event data
 
 on:
   schedule:
-    - cron: "15 2,14 * * *" # 02:15 and 14:15 UTC (twice a day; Ticketmaster terms require at least daily refresh)
+    - cron: "15 */6 * * *" # every 6 hours (00:15, 06:15, 12:15, 18:15 UTC); the app checks for new files hourly
   workflow_dispatch:
     inputs:
       cities:
