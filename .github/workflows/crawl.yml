@@ -7,7 +7,7 @@ name: Daily event data
 
 on:
   schedule:
-    - cron: "15 2 * * *" # 02:15 UTC daily (Ticketmaster terms require at least daily refresh)
+    - cron: "15 2,14 * * *" # 02:15 and 14:15 UTC (twice a day; Ticketmaster terms require at least daily refresh)
   workflow_dispatch:
     inputs:
       cities:
