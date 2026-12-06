@@ -34,7 +34,7 @@ jobs:
         working-directory: code/pipeline
     steps:
       - name: Check out crawler code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ env.CODE_REPO }}
           ssh-key: ${{ secrets.PULSE_CODE_KEY }}
@@ -42,13 +42,13 @@ jobs:
 
       # Restore the currently published data so sources that fail today carry over yesterday's events.
       - name: Fetch published data
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         continue-on-error: true
         with:
           ref: gh-pages
           path: code/pipeline/out
 
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v10
         with:
           enable-cache: true
           cache-dependency-glob: code/pipeline/uv.lock
