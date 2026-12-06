@@ -1,0 +1,91 @@
+name: Daily event data
+
+# Runs in the PUBLIC data repo (free, unlimited Actions minutes). The crawler code lives in the private
+# code repo and is checked out read-only with a deploy key (secret PULSE_CODE_KEY). The result is
+# force-pushed as a single commit to this repo's gh-pages branch, served by GitHub Pages.
+# Source of truth: deploy/pulse-data/ in the code repo (sync with tools/sync-data-repo.sh).
+
+on:
+  schedule:
+    - cron: "15 2 * * *" # 02:15 UTC daily (Ticketmaster terms require at least daily refresh)
+  workflow_dispatch:
+    inputs:
+      cities:
+        description: "Space-separated city ids (empty = all)"
+        required: false
+        default: ""
+
+concurrency:
+  group: pulse-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  CODE_REPO: ${{ vars.PULSE_CODE_REPO || format('{0}/pulse', github.repository_owner) }}
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    defaults:
+      run:
+        working-directory: code/pipeline
+    steps:
+      - name: Check out crawler code
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.CODE_REPO }}
+          ssh-key: ${{ secrets.PULSE_CODE_KEY }}
+          path: code
+
+      # Restore the currently published data so sources that fail today carry over yesterday's events.
+      - name: Fetch published data
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: gh-pages
+          path: code/pipeline/out
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          cache-dependency-glob: code/pipeline/uv.lock
+
+      - name: Test
+        run: uv run --extra dev pytest -q
+
+      - name: Crawl
+        env:
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+          SKIDDLE_API_KEY: ${{ secrets.SKIDDLE_API_KEY }}
+          PULSE_LLM_BASE_URL: ${{ secrets.PULSE_LLM_BASE_URL }}
+          PULSE_LLM_MODEL: ${{ secrets.PULSE_LLM_MODEL }}
+          PULSE_LLM_API_KEY: ${{ secrets.PULSE_LLM_API_KEY }}
+          PULSE_LLM_RPM: ${{ vars.PULSE_LLM_RPM || '10' }}
+          CITIES: ${{ github.event.inputs.cities }}
+        run: |
+          if [ -n "$CITIES" ]; then
+            uv run pulse run $(printf -- '--city %s ' $CITIES) --out out
+          else
+            uv run pulse run --all --out out
+          fi
+          uv run pulse stats --out out | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          cp -R site/. out/
+          touch out/.nojekyll
+          cd out
+          rm -rf .git
+          git init -q -b gh-pages
+          git config user.name "pulse-bot"
+          git config user.email "pulse-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Data $(date -u +%Y-%m-%dT%H:%MZ)"
+          # Single-commit branch keeps the data repo small; history lives in the run logs.
+          git push -fq "https://x-access-token:${TOKEN}@github.com/${REPO}.git" gh-pages
