@@ -7,7 +7,9 @@ name: Daily event data
 
 on:
   schedule:
-    - cron: "15 */6 * * *" # every 6 hours (00:15, 06:15, 12:15, 18:15 UTC); the app checks for new files hourly
+    # every 6 hours at an off-peak minute (GitHub drops many runs scheduled near :00/:15 — 2 of 7 ran on 7-8 Dec);
+    # deploy/ci_watchdog.sh on the dev machine dispatches a run when none started in the last 7 h.
+    - cron: "41 1,7,13,19 * * *"
   workflow_dispatch:
     inputs:
       cities:
