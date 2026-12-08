@@ -14,3 +14,7 @@ every 6 hours (two interleaved schedules; a guard job skips a run when a crawl s
 ago), crawls the cities in 6 parallel shard jobs (`pulse run --all --shard I/6`, then `pulse pack`), and
 a publish job merges the shards' artifacts into the previous data (`pulse merge`) before force-pushing
 `gh-pages`. A failed shard's cities keep their previously published data.
+
+Branch `llm-feed` holds events a home server extracted with a local LLM from organisers' pages that have no
+structured data (`v1/<city>/<source>.json`, every event grounded in a verbatim quote of its page); the crawl
+reads it and ignores files older than 72 h.

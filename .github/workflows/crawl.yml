@@ -118,6 +118,16 @@ jobs:
           ref: gh-pages
           path: code/pipeline/out
 
+      # Events the home server extracted with its local LLM from pages without structured data (html_llm
+      # sources; deploy/server/ in the code repo). Missing or older than 72 h -> those sources carry their
+      # published data and show FAILED, the rest of the crawl is unaffected.
+      - name: Fetch LLM feed
+        uses: actions/checkout@v7
+        continue-on-error: true
+        with:
+          ref: llm-feed
+          path: code/pipeline/llm-feed
+
       - uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
@@ -131,6 +141,7 @@ jobs:
           PULSE_LLM_MODEL: ${{ secrets.PULSE_LLM_MODEL }}
           PULSE_LLM_API_KEY: ${{ secrets.PULSE_LLM_API_KEY }}
           PULSE_LLM_RPM: ${{ vars.PULSE_LLM_RPM || '10' }}
+          PULSE_LLM_FEED_DIR: llm-feed
           CITIES: ${{ github.event.inputs.cities }}
           SHARD: ${{ matrix.shard }}
         run: |
