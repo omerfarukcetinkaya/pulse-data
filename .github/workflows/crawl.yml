@@ -1,19 +1,24 @@
 name: Daily event data
 
 # Runs in the PUBLIC data repo (free, unlimited Actions minutes). The crawler code lives in the private
-# code repo and is checked out read-only with a deploy key (secret PULSE_CODE_KEY). The result is
-# force-pushed as a single commit to this repo's gh-pages branch, served by GitHub Pages.
-# Source of truth: deploy/pulse-data/ in the code repo (sync with tools/sync-data-repo.sh).
+# code repo and is checked out read-only with a deploy key (secret PULSE_CODE_KEY).
+# Shape: guard -> test -> crawl (matrix of 6 shards, each crawls every 6th city by sorted id on top of
+# the carried-over published data and uploads only its own cities as an artifact) -> publish (merges
+# the parts into the published data with `pulse merge` and force-pushes a single commit to gh-pages,
+# served by GitHub Pages). A failed shard's cities keep their published data.
+# Source of truth: deploy/pulse-data/ in the code repo (push with deploy/sync.sh workflow).
 
 on:
   schedule:
-    # every 6 hours at an off-peak minute (GitHub drops many runs scheduled near :00/:15 — 2 of 7 ran on 7-8 Dec);
-    # deploy/ci_watchdog.sh on the dev machine dispatches a run when none started in the last 7 h.
+    # Two interleaved off-peak schedules: GitHub drops many scheduled runs (2 of 7 ran on 7-8 Dec), so a
+    # run fires about every 3 h and the guard job skips it when a crawl started less than 5 h ago.
+    # deploy/ci_watchdog.sh on the dev machine also dispatches a run when none started in the last 7 h.
     - cron: "41 1,7,13,19 * * *"
+    - cron: "53 4,10,16,22 * * *"
   workflow_dispatch:
     inputs:
       cities:
-        description: "Space-separated city ids (empty = all)"
+        description: "Space-separated city ids (empty = all; set = one job crawls just these)"
         required: false
         default: ""
 
@@ -23,14 +28,77 @@ concurrency:
 
 permissions:
   contents: write
+  actions: read
 
 env:
   CODE_REPO: ${{ vars.PULSE_CODE_REPO || format('{0}/pulse', github.repository_owner) }}
+  SHARDS: 6
 
 jobs:
-  crawl:
+  guard:
+    name: guard
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - name: Skip a scheduled run when a crawl started less than 5 h ago
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          run=true
+          if [ "$EVENT" = schedule ]; then
+            since=$(( $(date -u +%s) - 5 * 3600 ))
+            # Skipped runs also conclude "success": count only runs whose publish job succeeded.
+            ids=$(gh run list -R "$REPO" -w crawl.yml -s success -L 20 --json databaseId,startedAt \
+                  --jq ".[] | select((.startedAt | fromdateiso8601) > $since) | .databaseId" || true)
+            for id in $ids; do
+              if gh run view "$id" -R "$REPO" --json jobs \
+                   --jq '.jobs[] | select(.name == "publish" and .conclusion == "success") | .name' | grep -q publish; then
+                echo "run $id published and started < 5 h ago: skipping this scheduled run" | tee -a "$GITHUB_STEP_SUMMARY"
+                run=false
+                break
+              fi
+            done
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
+  test:
+    needs: guard
+    if: needs.guard.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: code/pipeline
+    steps:
+      - name: Check out crawler code
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ env.CODE_REPO }}
+          ssh-key: ${{ secrets.PULSE_CODE_KEY }}
+          path: code
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+          cache-dependency-glob: code/pipeline/uv.lock
+      - name: Test
+        run: uv run --extra dev pytest -q
+
+  crawl:
+    needs: [guard, test]
+    if: needs.guard.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        # Keep this list in step with env.SHARDS (the env context is not available here).
+        # A manual run with cities set needs only one job.
+        shard: ${{ fromJSON(github.event.inputs.cities && '[1]' || '[1,2,3,4,5,6]') }}
     defaults:
       run:
         working-directory: code/pipeline
@@ -55,9 +123,6 @@ jobs:
           enable-cache: true
           cache-dependency-glob: code/pipeline/uv.lock
 
-      - name: Test
-        run: uv run --extra dev pytest -q
-
       - name: Crawl
         env:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
@@ -67,12 +132,71 @@ jobs:
           PULSE_LLM_API_KEY: ${{ secrets.PULSE_LLM_API_KEY }}
           PULSE_LLM_RPM: ${{ vars.PULSE_LLM_RPM || '10' }}
           CITIES: ${{ github.event.inputs.cities }}
+          SHARD: ${{ matrix.shard }}
         run: |
           if [ -n "$CITIES" ]; then
-            uv run pulse run $(printf -- '--city %s ' $CITIES) --out out
+            select=$(printf -- '--city %s ' $CITIES)
+            echo "cities: $CITIES"
           else
-            uv run pulse run --all --out out
+            select="--all --shard $SHARD/$SHARDS"
+            echo "shard $SHARD/$SHARDS: $(uv run pulse cities --shard "$SHARD/$SHARDS" | tr '\n' ' ')"
           fi
+          uv run pulse run $select --out out
+          uv run pulse pack $select --out out --part part
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: part-${{ matrix.shard }}
+          path: code/pipeline/part
+          retention-days: 2
+          if-no-files-found: error
+
+  publish:
+    name: publish
+    needs: [guard, crawl]
+    # Runs when at least one shard may have produced a part; the merge step fails if none did.
+    if: always() && needs.guard.outputs.run == 'true' && (needs.crawl.result == 'success' || needs.crawl.result == 'failure')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: code/pipeline
+    steps:
+      - name: Check out crawler code
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ env.CODE_REPO }}
+          ssh-key: ${{ secrets.PULSE_CODE_KEY }}
+          path: code
+
+      - name: Fetch published data
+        uses: actions/checkout@v7
+        continue-on-error: true
+        with:
+          ref: gh-pages
+          path: code/pipeline/out
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+          cache-dependency-glob: code/pipeline/uv.lock
+
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: part-*
+          path: code/pipeline/parts
+
+      - name: Merge
+        run: |
+          shopt -s nullglob
+          parts=(parts/part-*)
+          [ -d parts/v1 ] && parts=(parts)   # a single artifact may land unwrapped
+          if [ ${#parts[@]} -eq 0 ]; then
+            echo "every shard failed: nothing to publish" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "parts: ${parts[*]}" | tee -a "$GITHUB_STEP_SUMMARY"
+          uv run pulse merge --out out "${parts[@]}"
           uv run pulse stats --out out | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Publish

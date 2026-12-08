@@ -9,4 +9,8 @@ schema.org data. Every event links back to its source.
 - Privacy policy: `https://omerfarukcetinkaya.github.io/pulse-data/privacy.html`
 - Contact: support@foxenmark.com
 
-The workflow in `.github/workflows/crawl.yml` is managed from the app's (private) code repository.
+The workflow in `.github/workflows/crawl.yml` is managed from the app's (private) code repository. It runs about
+every 6 hours (two interleaved schedules; a guard job skips a run when a crawl started less than 5 h
+ago), crawls the cities in 6 parallel shard jobs (`pulse run --all --shard I/6`, then `pulse pack`), and
+a publish job merges the shards' artifacts into the previous data (`pulse merge`) before force-pushing
+`gh-pages`. A failed shard's cities keep their previously published data.
