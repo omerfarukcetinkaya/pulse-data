@@ -45,7 +45,7 @@ def findings(state: dict, now: datetime) -> list[str]:
     msg = state.get("feedMessage") or ""
     if m := re.search(r"home: (\d+)/(\d+) home sources written", msg):
         if int(m[1]) < int(m[2]):
-            out.append(f"Jetson'daki ev kaynakları (Passo) eksik yazıldı: {m[1]}/{m[2]}.")
+            out.append(f"Jetson'daki ev kaynakları (Passo, Siteler) eksik yazıldı: {m[1]}/{m[2]}.")
     elif "home:" in msg or "FAILED" in msg:
         out.append(f"Jetson'ın son çalışmasında hata: {msg[:200]}")
     if "LLM server down" in msg:
