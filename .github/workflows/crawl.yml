@@ -18,6 +18,7 @@ on:
     # Fallback only: GitHub drops most scheduled runs of this repo (2 of 7 ran on 7-8 Dec, 0 of 4 on the
     # afternoon of 8 Dec). Two interleaved off-peak schedules fire about every 3 h and the guard job skips
     # them while the server keeps crawls coming. deploy/ci_watchdog.sh (dev machine) is a second fallback.
+    # The server's slots are 00/06/12/18:30 UTC plus a random 0-50 min (owner 2026-12-19: not exactly periodic).
     - cron: "41 1,7,13,19 * * *"
     - cron: "53 4,10,16,22 * * *"
   workflow_dispatch:
@@ -47,9 +48,10 @@ jobs:
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
-      # schedule: skipped when a crawl started < 5 h ago (the server's 6-hourly pushes keep every cron inside
-      # that window). push: skipped when one started < 3 h ago (repeated feed pushes while testing the server
-      # must not crawl 300 cities each time; the feed stays valid for 72 h). A manual run always runs.
+      # schedule: skipped when a crawl started < 8 h ago (the server's slots are 5 h 10 min to 6 h 50 min apart with
+      # their random delay, so a cron never slips in just before a server push, which the push rule would then
+      # skip). push: skipped when one started < 3 h ago (repeated feed pushes while testing the server must not
+      # crawl 300 cities each time; the feed stays valid for 72 h). A manual run always runs.
       - name: Skip an automatic run when a crawl started recently
         id: check
         env:
@@ -58,7 +60,7 @@ jobs:
           EVENT: ${{ github.event_name }}
         run: |
           run=true
-          case "$EVENT" in schedule) hours=5 ;; push) hours=3 ;; *) hours=0 ;; esac
+          case "$EVENT" in schedule) hours=8 ;; push) hours=3 ;; *) hours=0 ;; esac
           if [ "$hours" -gt 0 ]; then
             since=$(( $(date -u +%s) - hours * 3600 ))
             # Skipped runs also conclude "success": count only runs whose publish job succeeded.
@@ -145,6 +147,7 @@ jobs:
       - name: Crawl
         env:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+          SEATGEEK_CLIENT_ID: ${{ secrets.SEATGEEK_CLIENT_ID }}
           SKIDDLE_API_KEY: ${{ secrets.SKIDDLE_API_KEY }}
           PULSE_LLM_BASE_URL: ${{ secrets.PULSE_LLM_BASE_URL }}
           PULSE_LLM_MODEL: ${{ secrets.PULSE_LLM_MODEL }}
@@ -176,6 +179,10 @@ jobs:
     needs: [guard, crawl]
     # Runs when at least one shard may have produced a part; the merge step fails if none did.
     if: always() && needs.guard.outputs.run == 'true' && (needs.crawl.result == 'success' || needs.crawl.result == 'failure')
+    # One writer of gh-pages at a time: the quick Watcher publish (quick.yml) holds the same group.
+    concurrency:
+      group: pulse-data-pages
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 30
     defaults:

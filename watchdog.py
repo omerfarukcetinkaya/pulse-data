@@ -96,7 +96,8 @@ def gather(gh: GitHub) -> dict:
         print("home file:", e)
     try:
         m = json.loads(gh.call("/contents/v1/manifest.json?ref=gh-pages", raw=True))
-        state["manifest"] = {"generatedAt": m.get("generatedAt"), "cities": len(m.get("cities", [])),
+        # crawledAt: the last FULL crawl (a quick Sites publish moves generatedAt only); older data has none.
+        state["manifest"] = {"generatedAt": m.get("crawledAt") or m.get("generatedAt"), "cities": len(m.get("cities", [])),
                              "events": sum(c.get("eventCount", 0) for c in m.get("cities", []))}
     except (urllib.error.URLError, KeyError, ValueError) as e:
         print("manifest:", e)
