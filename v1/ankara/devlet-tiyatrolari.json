@@ -1,0 +1,4352 @@
+{
+ "schemaVersion": 1,
+ "city": "ankara",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-19T21:20:27Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Eyvah Nadir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Etimesgut CKM Sahnesi",
+    "address": "Altay Mah. Ertuğrulbey Cad. No:1, Etimesgut/Ankara"
+   },
+   "performers": [],
+   "description": "Eyvah Nadir, dünden bugüne insanoğlunun bir mücadelesinin öyküsü elbette. Yaşamda değişmeden, bükülmeden, en önemlisi de dik durarak ayakta kalanların trajikomik öyküsü. Eyvah demenin bir zaaf, ötesinde bir yenilgi olduğuna inanan Nadir’in yine bu sözcükten hal ve söylem olarak kaçma çabası, insanın onur ve vicdanıyla sürdürdüğü yaşam yolculuğunun da bir özeti sanki. Gülmek, gülerek düşünmek ve düşünerek özdeşleşmenin sahnede vücut bulduğu Eyvah Nadir, izleyiciyle de bir biçimde köprü kurmaktan geri kalmıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/eyvah-nadir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Eyvah Nadir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Etimesgut CKM Sahnesi",
+    "address": "Altay Mah. Ertuğrulbey Cad. No:1, Etimesgut/Ankara"
+   },
+   "performers": [],
+   "description": "Eyvah Nadir, dünden bugüne insanoğlunun bir mücadelesinin öyküsü elbette. Yaşamda değişmeden, bükülmeden, en önemlisi de dik durarak ayakta kalanların trajikomik öyküsü. Eyvah demenin bir zaaf, ötesinde bir yenilgi olduğuna inanan Nadir’in yine bu sözcükten hal ve söylem olarak kaçma çabası, insanın onur ve vicdanıyla sürdürdüğü yaşam yolculuğunun da bir özeti sanki. Gülmek, gülerek düşünmek ve düşünerek özdeşleşmenin sahnede vücut bulduğu Eyvah Nadir, izleyiciyle de bir biçimde köprü kurmaktan geri kalmıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/eyvah-nadir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Eyvah Nadir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Etimesgut CKM Sahnesi",
+    "address": "Altay Mah. Ertuğrulbey Cad. No:1, Etimesgut/Ankara"
+   },
+   "performers": [],
+   "description": "Eyvah Nadir, dünden bugüne insanoğlunun bir mücadelesinin öyküsü elbette. Yaşamda değişmeden, bükülmeden, en önemlisi de dik durarak ayakta kalanların trajikomik öyküsü. Eyvah demenin bir zaaf, ötesinde bir yenilgi olduğuna inanan Nadir’in yine bu sözcükten hal ve söylem olarak kaçma çabası, insanın onur ve vicdanıyla sürdürdüğü yaşam yolculuğunun da bir özeti sanki. Gülmek, gülerek düşünmek ve düşünerek özdeşleşmenin sahnede vücut bulduğu Eyvah Nadir, izleyiciyle de bir biçimde köprü kurmaktan geri kalmıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/eyvah-nadir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Eyvah Nadir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Etimesgut CKM Sahnesi",
+    "address": "Altay Mah. Ertuğrulbey Cad. No:1, Etimesgut/Ankara"
+   },
+   "performers": [],
+   "description": "Eyvah Nadir, dünden bugüne insanoğlunun bir mücadelesinin öyküsü elbette. Yaşamda değişmeden, bükülmeden, en önemlisi de dik durarak ayakta kalanların trajikomik öyküsü. Eyvah demenin bir zaaf, ötesinde bir yenilgi olduğuna inanan Nadir’in yine bu sözcükten hal ve söylem olarak kaçma çabası, insanın onur ve vicdanıyla sürdürdüğü yaşam yolculuğunun da bir özeti sanki. Gülmek, gülerek düşünmek ve düşünerek özdeşleşmenin sahnede vücut bulduğu Eyvah Nadir, izleyiciyle de bir biçimde köprü kurmaktan geri kalmıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/eyvah-nadir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Eyvah Nadir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Pursaklar DT Sahnesi",
+    "address": "Cumhuriyet Mahallesi, Fatih Sultan Mehmet Caddesi No:26, Saray, Pursaklar/Ankara"
+   },
+   "performers": [],
+   "description": "Eyvah Nadir, dünden bugüne insanoğlunun bir mücadelesinin öyküsü elbette. Yaşamda değişmeden, bükülmeden, en önemlisi de dik durarak ayakta kalanların trajikomik öyküsü. Eyvah demenin bir zaaf, ötesinde bir yenilgi olduğuna inanan Nadir’in yine bu sözcükten hal ve söylem olarak kaçma çabası, insanın onur ve vicdanıyla sürdürdüğü yaşam yolculuğunun da bir özeti sanki. Gülmek, gülerek düşünmek ve düşünerek özdeşleşmenin sahnede vücut bulduğu Eyvah Nadir, izleyiciyle de bir biçimde köprü kurmaktan geri kalmıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/eyvah-nadir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Eyvah Nadir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Pursaklar DT Sahnesi",
+    "address": "Cumhuriyet Mahallesi, Fatih Sultan Mehmet Caddesi No:26, Saray, Pursaklar/Ankara"
+   },
+   "performers": [],
+   "description": "Eyvah Nadir, dünden bugüne insanoğlunun bir mücadelesinin öyküsü elbette. Yaşamda değişmeden, bükülmeden, en önemlisi de dik durarak ayakta kalanların trajikomik öyküsü. Eyvah demenin bir zaaf, ötesinde bir yenilgi olduğuna inanan Nadir’in yine bu sözcükten hal ve söylem olarak kaçma çabası, insanın onur ve vicdanıyla sürdürdüğü yaşam yolculuğunun da bir özeti sanki. Gülmek, gülerek düşünmek ve düşünerek özdeşleşmenin sahnede vücut bulduğu Eyvah Nadir, izleyiciyle de bir biçimde köprü kurmaktan geri kalmıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/eyvah-nadir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Eyvah Nadir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Pursaklar DT Sahnesi",
+    "address": "Cumhuriyet Mahallesi, Fatih Sultan Mehmet Caddesi No:26, Saray, Pursaklar/Ankara"
+   },
+   "performers": [],
+   "description": "Eyvah Nadir, dünden bugüne insanoğlunun bir mücadelesinin öyküsü elbette. Yaşamda değişmeden, bükülmeden, en önemlisi de dik durarak ayakta kalanların trajikomik öyküsü. Eyvah demenin bir zaaf, ötesinde bir yenilgi olduğuna inanan Nadir’in yine bu sözcükten hal ve söylem olarak kaçma çabası, insanın onur ve vicdanıyla sürdürdüğü yaşam yolculuğunun da bir özeti sanki. Gülmek, gülerek düşünmek ve düşünerek özdeşleşmenin sahnede vücut bulduğu Eyvah Nadir, izleyiciyle de bir biçimde köprü kurmaktan geri kalmıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/eyvah-nadir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Eyvah Nadir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Mavi Salon",
+    "address": "Hacı Bayram Altınsoy Cad. 06050, Altındağ/Ankara"
+   },
+   "performers": [],
+   "description": "Eyvah Nadir, dünden bugüne insanoğlunun bir mücadelesinin öyküsü elbette. Yaşamda değişmeden, bükülmeden, en önemlisi de dik durarak ayakta kalanların trajikomik öyküsü. Eyvah demenin bir zaaf, ötesinde bir yenilgi olduğuna inanan Nadir’in yine bu sözcükten hal ve söylem olarak kaçma çabası, insanın onur ve vicdanıyla sürdürdüğü yaşam yolculuğunun da bir özeti sanki. Gülmek, gülerek düşünmek ve düşünerek özdeşleşmenin sahnede vücut bulduğu Eyvah Nadir, izleyiciyle de bir biçimde köprü kurmaktan geri kalmıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/eyvah-nadir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "12 Öfkeli.",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Ziraat Bankası Ana Salon",
+    "address": "Hacı Bayram Altınsoy Cad. 06050, Altındağ/Ankara"
+   },
+   "performers": [],
+   "description": "Bir insanın “hayatı” söz konusuyken “beş” dakikada karar verebilir miyiz? Ya yanılıyorsak?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/oniki-ofkeli-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/12-ofkeli",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Siyahlı Kadın (Bir Hayalet Oyunu)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Büyük Tiyatro",
+    "address": "Atatürk Bulvarı No:20, Opera/Ulus/Ankara"
+   },
+   "performers": [],
+   "description": "“Etraf Noel kokuyordu. Eve girince heyecanlı bir sohbeti böldüğümü fark ettim. ‘Hortlak hikâyeleri anlatıyorduk. Noel için biçilmiş kaftan! Şimdi sıra sende.’ dedi biri… Evet anlatıyorlardı. En korkunç, en tüyler ürpertici hikâyeyi anlatmak için birbirleriyle yarışıyorlardı… Evet benim de bir hikâyem vardı, gerçek bir hikâye. Akıldan çıkmayan, insanın peşini bırakmayan, ne yapacağını bilemediği; korkuyla, kötülükle, dehşet ve trajediyle dolu bir hayalet hikâyesi… Fakat bu, Noel gecesi şömine başında anlatılacak bir öykü değildi…” diye geçirdi aklından Arthur Kipps… Artık bu lânetten…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tiyatro/siyahli-kadin-bir-hayalet-oyunu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Siyahlı Kadın (Bir Hayalet Oyunu)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Büyük Tiyatro",
+    "address": "Atatürk Bulvarı No:20, Opera/Ulus/Ankara"
+   },
+   "performers": [],
+   "description": "“Etraf Noel kokuyordu. Eve girince heyecanlı bir sohbeti böldüğümü fark ettim. ‘Hortlak hikâyeleri anlatıyorduk. Noel için biçilmiş kaftan! Şimdi sıra sende.’ dedi biri… Evet anlatıyorlardı. En korkunç, en tüyler ürpertici hikâyeyi anlatmak için birbirleriyle yarışıyorlardı… Evet benim de bir hikâyem vardı, gerçek bir hikâye. Akıldan çıkmayan, insanın peşini bırakmayan, ne yapacağını bilemediği; korkuyla, kötülükle, dehşet ve trajediyle dolu bir hayalet hikâyesi… Fakat bu, Noel gecesi şömine başında anlatılacak bir öykü değildi…” diye geçirdi aklından Arthur Kipps… Artık bu lânetten…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tiyatro/siyahli-kadin-bir-hayalet-oyunu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Siyahlı Kadın (Bir Hayalet Oyunu)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Büyük Tiyatro",
+    "address": "Atatürk Bulvarı No:20, Opera/Ulus/Ankara"
+   },
+   "performers": [],
+   "description": "“Etraf Noel kokuyordu. Eve girince heyecanlı bir sohbeti böldüğümü fark ettim. ‘Hortlak hikâyeleri anlatıyorduk. Noel için biçilmiş kaftan! Şimdi sıra sende.’ dedi biri… Evet anlatıyorlardı. En korkunç, en tüyler ürpertici hikâyeyi anlatmak için birbirleriyle yarışıyorlardı… Evet benim de bir hikâyem vardı, gerçek bir hikâye. Akıldan çıkmayan, insanın peşini bırakmayan, ne yapacağını bilemediği; korkuyla, kötülükle, dehşet ve trajediyle dolu bir hayalet hikâyesi… Fakat bu, Noel gecesi şömine başında anlatılacak bir öykü değildi…” diye geçirdi aklından Arthur Kipps… Artık bu lânetten…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tiyatro/siyahli-kadin-bir-hayalet-oyunu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Sefiller",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Büyük Tiyatro",
+    "address": "Atatürk Bulvarı No:20, Opera/Ulus/Ankara"
+   },
+   "performers": [],
+   "description": "Victor Hugo’nun çağlar ve coğrafyalar aşan eseri, Sefiller . 18. yüzyıl Fransa’sından, insanın evrensel hikayesine uzanan; adaletin ve sevginin, acının ve umudun, dünün ve bugünün hikayesi. Şöyle diyor Hugo: “Bir ermiş olmak istisnadır, dürüst bir insan olmak kuraldır. Yanılın, gücünüzü kaybedin, günah işleyin ama dürüst olun.”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sefiller-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Sefiller",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Etimesgut CKM Sahnesi",
+    "address": "Altay Mah. Ertuğrulbey Cad. No:1, Etimesgut/Ankara"
+   },
+   "performers": [],
+   "description": "Victor Hugo’nun çağlar ve coğrafyalar aşan eseri, Sefiller . 18. yüzyıl Fransa’sından, insanın evrensel hikayesine uzanan; adaletin ve sevginin, acının ve umudun, dünün ve bugünün hikayesi. Şöyle diyor Hugo: “Bir ermiş olmak istisnadır, dürüst bir insan olmak kuraldır. Yanılın, gücünüzü kaybedin, günah işleyin ama dürüst olun.”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sefiller-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Sefiller",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Etimesgut CKM Sahnesi",
+    "address": "Altay Mah. Ertuğrulbey Cad. No:1, Etimesgut/Ankara"
+   },
+   "performers": [],
+   "description": "Victor Hugo’nun çağlar ve coğrafyalar aşan eseri, Sefiller . 18. yüzyıl Fransa’sından, insanın evrensel hikayesine uzanan; adaletin ve sevginin, acının ve umudun, dünün ve bugünün hikayesi. Şöyle diyor Hugo: “Bir ermiş olmak istisnadır, dürüst bir insan olmak kuraldır. Yanılın, gücünüzü kaybedin, günah işleyin ama dürüst olun.”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sefiller-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Sefiller",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Büyük Tiyatro",
+    "address": "Atatürk Bulvarı No:20, Opera/Ulus/Ankara"
+   },
+   "performers": [],
+   "description": "Victor Hugo’nun çağlar ve coğrafyalar aşan eseri, Sefiller . 18. yüzyıl Fransa’sından, insanın evrensel hikayesine uzanan; adaletin ve sevginin, acının ve umudun, dünün ve bugünün hikayesi. Şöyle diyor Hugo: “Bir ermiş olmak istisnadır, dürüst bir insan olmak kuraldır. Yanılın, gücünüzü kaybedin, günah işleyin ama dürüst olun.”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sefiller-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Sefiller",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Büyük Tiyatro",
+    "address": "Atatürk Bulvarı No:20, Opera/Ulus/Ankara"
+   },
+   "performers": [],
+   "description": "Victor Hugo’nun çağlar ve coğrafyalar aşan eseri, Sefiller . 18. yüzyıl Fransa’sından, insanın evrensel hikayesine uzanan; adaletin ve sevginin, acının ve umudun, dünün ve bugünün hikayesi. Şöyle diyor Hugo: “Bir ermiş olmak istisnadır, dürüst bir insan olmak kuraldır. Yanılın, gücünüzü kaybedin, günah işleyin ama dürüst olun.”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sefiller-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Sefiller",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Büyük Tiyatro",
+    "address": "Atatürk Bulvarı No:20, Opera/Ulus/Ankara"
+   },
+   "performers": [],
+   "description": "Victor Hugo’nun çağlar ve coğrafyalar aşan eseri, Sefiller . 18. yüzyıl Fransa’sından, insanın evrensel hikayesine uzanan; adaletin ve sevginin, acının ve umudun, dünün ve bugünün hikayesi. Şöyle diyor Hugo: “Bir ermiş olmak istisnadır, dürüst bir insan olmak kuraldır. Yanılın, gücünüzü kaybedin, günah işleyin ama dürüst olun.”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sefiller-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İzafiyet",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Genç gazeteci Margaret Harding, Albert Einstein’la söyleşi yapmanın bir yolunu bulup onu ziyaret eder. Ancak Margaret bilinen klişe soruların aksine söyleşiyi derinleştirip Einstein’ın hayatının bilinmeyenleri ile devam etmek istemektedir… Oyunumuzda, Einstein’ın zorlandığı sürükleyici bir hikayenin içine çekiliriz.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/izafiyet-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/izafiyet",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İzafiyet",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Genç gazeteci Margaret Harding, Albert Einstein’la söyleşi yapmanın bir yolunu bulup onu ziyaret eder. Ancak Margaret bilinen klişe soruların aksine söyleşiyi derinleştirip Einstein’ın hayatının bilinmeyenleri ile devam etmek istemektedir… Oyunumuzda, Einstein’ın zorlandığı sürükleyici bir hikayenin içine çekiliriz.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/izafiyet-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/izafiyet",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İzafiyet",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Genç gazeteci Margaret Harding, Albert Einstein’la söyleşi yapmanın bir yolunu bulup onu ziyaret eder. Ancak Margaret bilinen klişe soruların aksine söyleşiyi derinleştirip Einstein’ın hayatının bilinmeyenleri ile devam etmek istemektedir… Oyunumuzda, Einstein’ın zorlandığı sürükleyici bir hikayenin içine çekiliriz.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/izafiyet-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/izafiyet",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İzafiyet",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Genç gazeteci Margaret Harding, Albert Einstein’la söyleşi yapmanın bir yolunu bulup onu ziyaret eder. Ancak Margaret bilinen klişe soruların aksine söyleşiyi derinleştirip Einstein’ın hayatının bilinmeyenleri ile devam etmek istemektedir… Oyunumuzda, Einstein’ın zorlandığı sürükleyici bir hikayenin içine çekiliriz.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/izafiyet-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/izafiyet",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Aşık Veysel",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Büyük Tiyatro",
+    "address": "Atatürk Bulvarı No:20, Opera/Ulus/Ankara"
+   },
+   "performers": [],
+   "description": "Oyun; Aşık Veysel’in küçük yaşta gözlerini kaybetmesinden dolayı yaşadığı zorluğa rağmen hayata tutunmasını, karşılaştığı zorlukları aşmak için verdiği mücadeleyi, yaşama olan bağlılığını, içindeki sevgiyi ve hoşgörüyü, karşısındakine duyduğu anlayış ve saygıyı, gözleri görmediği için askere gidemediği halde Milli Mücadele yıllarında İstiklal Savaşı’na katılmak için nasıl can attığını, içindeki Cumhuriyet ve Atatürk sevdasını anlatmaktadır. Aşık Veysel, insanın içinde bulunduğu en zor durumda dahi isterse, inanırsa, çalışırsa ve azmederse neler başarabileceğini bizlere de tüm dünyaya da…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/asik-veysel-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Aşık Veysel",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Oyun; Aşık Veysel’in küçük yaşta gözlerini kaybetmesinden dolayı yaşadığı zorluğa rağmen hayata tutunmasını, karşılaştığı zorlukları aşmak için verdiği mücadeleyi, yaşama olan bağlılığını, içindeki sevgiyi ve hoşgörüyü, karşısındakine duyduğu anlayış ve saygıyı, gözleri görmediği için askere gidemediği halde Milli Mücadele yıllarında İstiklal Savaşı’na katılmak için nasıl can attığını, içindeki Cumhuriyet ve Atatürk sevdasını anlatmaktadır. Aşık Veysel, insanın içinde bulunduğu en zor durumda dahi isterse, inanırsa, çalışırsa ve azmederse neler başarabileceğini bizlere de tüm dünyaya da…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/asik-veysel-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Aşık Veysel",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Oyun; Aşık Veysel’in küçük yaşta gözlerini kaybetmesinden dolayı yaşadığı zorluğa rağmen hayata tutunmasını, karşılaştığı zorlukları aşmak için verdiği mücadeleyi, yaşama olan bağlılığını, içindeki sevgiyi ve hoşgörüyü, karşısındakine duyduğu anlayış ve saygıyı, gözleri görmediği için askere gidemediği halde Milli Mücadele yıllarında İstiklal Savaşı’na katılmak için nasıl can attığını, içindeki Cumhuriyet ve Atatürk sevdasını anlatmaktadır. Aşık Veysel, insanın içinde bulunduğu en zor durumda dahi isterse, inanırsa, çalışırsa ve azmederse neler başarabileceğini bizlere de tüm dünyaya da…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/asik-veysel-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Aşık Veysel",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Oyun; Aşık Veysel’in küçük yaşta gözlerini kaybetmesinden dolayı yaşadığı zorluğa rağmen hayata tutunmasını, karşılaştığı zorlukları aşmak için verdiği mücadeleyi, yaşama olan bağlılığını, içindeki sevgiyi ve hoşgörüyü, karşısındakine duyduğu anlayış ve saygıyı, gözleri görmediği için askere gidemediği halde Milli Mücadele yıllarında İstiklal Savaşı’na katılmak için nasıl can attığını, içindeki Cumhuriyet ve Atatürk sevdasını anlatmaktadır. Aşık Veysel, insanın içinde bulunduğu en zor durumda dahi isterse, inanırsa, çalışırsa ve azmederse neler başarabileceğini bizlere de tüm dünyaya da…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/asik-veysel-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Hayal Dükkanı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Mevlana İdris’in “Hayal Dükkanı” adlı çocuk kitabından yola çıkılarak çalışılan bu eserde, iki zaman yolcusunun maceraları anlatılmaktadır. Oyunun hedef kitlesi dört yaş ve üstü çocuklar olduğu için süreçte bedensel anlatım ve sözsüz oyun fikri üzerinde durulmuştur. Doğaçlamalarla ortaya çıkan eserde, Mevlana İdris’in Hayal Dünyası yol gösterici olmuş ve bu hayallerle, çocukların keşfedecek kocaman bir dünya olduğunun farkına varmaları amaçlanmıştır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/hayal-dukkani-dt-",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Hayal Dükkanı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Mevlana İdris’in “Hayal Dükkanı” adlı çocuk kitabından yola çıkılarak çalışılan bu eserde, iki zaman yolcusunun maceraları anlatılmaktadır. Oyunun hedef kitlesi dört yaş ve üstü çocuklar olduğu için süreçte bedensel anlatım ve sözsüz oyun fikri üzerinde durulmuştur. Doğaçlamalarla ortaya çıkan eserde, Mevlana İdris’in Hayal Dünyası yol gösterici olmuş ve bu hayallerle, çocukların keşfedecek kocaman bir dünya olduğunun farkına varmaları amaçlanmıştır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/hayal-dukkani-dt-",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Sen İstanbul'dan Daha Güzelsin",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Mavi Salon",
+    "address": "Hacı Bayram Altınsoy Cad. 06050, Altındağ/Ankara"
+   },
+   "performers": [],
+   "description": "“Her yerin deniz olup da bu kadar az yosun kokusu olan başka bir şehir var mı acaba? Bu kadar köprü olup da kimsenin birbirine ulaşamadığı başka bir şehir?.. Bu kadar çok insanın olup da her yerin bomboş olduğu?.. Bomboş.”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sen-istanbuldan-daha-guzelsin-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sen-istanbuldan-daha-guzelsin",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Gişe",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Mavi Salon",
+    "address": "Hacı Bayram Altınsoy Cad. 06050, Altındağ/Ankara"
+   },
+   "performers": [],
+   "description": "Oyunda, çağdaş yaşamın yalnızlığı ve monotonluğu ile düş dünyalarında bir arayış içinde olan insanlar var. Duyarlılığını yitirmiş diyaloglar, insan ilişkilerinin kopukluğunu ve kimliksizliklerini gözler önüne seriyor. Bu absürt hikâyede, tren saatini sormak için danışma bürosuna gelen bir adamın, bir memur tarafından bütün yaşamıyla ilgili katı bir sorgulamaya tabi tutulması anlatılıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gise-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gise",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Gişe",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Oyunda, çağdaş yaşamın yalnızlığı ve monotonluğu ile düş dünyalarında bir arayış içinde olan insanlar var. Duyarlılığını yitirmiş diyaloglar, insan ilişkilerinin kopukluğunu ve kimliksizliklerini gözler önüne seriyor. Bu absürt hikâyede, tren saatini sormak için danışma bürosuna gelen bir adamın, bir memur tarafından bütün yaşamıyla ilgili katı bir sorgulamaya tabi tutulması anlatılıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gise-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gise",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Gişe",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Oyunda, çağdaş yaşamın yalnızlığı ve monotonluğu ile düş dünyalarında bir arayış içinde olan insanlar var. Duyarlılığını yitirmiş diyaloglar, insan ilişkilerinin kopukluğunu ve kimliksizliklerini gözler önüne seriyor. Bu absürt hikâyede, tren saatini sormak için danışma bürosuna gelen bir adamın, bir memur tarafından bütün yaşamıyla ilgili katı bir sorgulamaya tabi tutulması anlatılıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gise-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gise",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Gişe",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Oyunda, çağdaş yaşamın yalnızlığı ve monotonluğu ile düş dünyalarında bir arayış içinde olan insanlar var. Duyarlılığını yitirmiş diyaloglar, insan ilişkilerinin kopukluğunu ve kimliksizliklerini gözler önüne seriyor. Bu absürt hikâyede, tren saatini sormak için danışma bürosuna gelen bir adamın, bir memur tarafından bütün yaşamıyla ilgili katı bir sorgulamaya tabi tutulması anlatılıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gise-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gise",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Lena, Leyla Ve Diğerleri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Giyindim Üst üste Bir ben vardı içimde Matruşka bebekler gibi… Bir bedenin içine kaç ruh, kaç dünya sığar? Kaç kadın içinde yaşadığı kimlik karmaşasını sağlıkla atlatır? Yaşadığımız coğrafyanın etkin baskılarını göz önünde bulundurduğumuzda; hayır demekle diyememek arasındaki çizgiyi, baş kaldırmakla boyun eğmek arasındaki keskinliği ve bir kadının içindeki kargaşayla dışındaki düzenin çarpışması sonucu oluşan durumu tüm gerçekliğiyle izlemeye çağırıyor sizi Lena, Leyla ve Diğerleri…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/lena-leyla-ve-digerleri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Lena, Leyla Ve Diğerleri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Giyindim Üst üste Bir ben vardı içimde Matruşka bebekler gibi… Bir bedenin içine kaç ruh, kaç dünya sığar? Kaç kadın içinde yaşadığı kimlik karmaşasını sağlıkla atlatır? Yaşadığımız coğrafyanın etkin baskılarını göz önünde bulundurduğumuzda; hayır demekle diyememek arasındaki çizgiyi, baş kaldırmakla boyun eğmek arasındaki keskinliği ve bir kadının içindeki kargaşayla dışındaki düzenin çarpışması sonucu oluşan durumu tüm gerçekliğiyle izlemeye çağırıyor sizi Lena, Leyla ve Diğerleri…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/lena-leyla-ve-digerleri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Lena, Leyla Ve Diğerleri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Giyindim Üst üste Bir ben vardı içimde Matruşka bebekler gibi… Bir bedenin içine kaç ruh, kaç dünya sığar? Kaç kadın içinde yaşadığı kimlik karmaşasını sağlıkla atlatır? Yaşadığımız coğrafyanın etkin baskılarını göz önünde bulundurduğumuzda; hayır demekle diyememek arasındaki çizgiyi, baş kaldırmakla boyun eğmek arasındaki keskinliği ve bir kadının içindeki kargaşayla dışındaki düzenin çarpışması sonucu oluşan durumu tüm gerçekliğiyle izlemeye çağırıyor sizi Lena, Leyla ve Diğerleri…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/lena-leyla-ve-digerleri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Devlet Ana",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "“Anayurdumuzdan koparıp kattılar önlerine bizi düşmanlar... İki yüzyıl önce, sırtımızı kargı demirleriyle dürtüp başımızın üstünde keskin kılıçlarını çevirerekten, bizi göçmen, göçebe ettiler, kova kova getirip sıkıştırdılar buraya... Ülkede kıyamet koptu, devlet yıkıldı. Millet can derdine düştü, sol elden sağ ele destek kalmadı. Bir yerde direnmekteyiz ki, tekerlendik mi gideceğimiz, cehennemin dibidir.” Yıl 1290… Bugünkü Marmara Bölgesi’nin, o günkü Bitinya’nın güneydoğusunda küçük bir uç beyliği… Üç yanı batakla çevrili. O kaosun içinden önce bir devlet ve sonra bir cihan imparatorluğu…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/devlet-ana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Devlet Ana",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "“Anayurdumuzdan koparıp kattılar önlerine bizi düşmanlar... İki yüzyıl önce, sırtımızı kargı demirleriyle dürtüp başımızın üstünde keskin kılıçlarını çevirerekten, bizi göçmen, göçebe ettiler, kova kova getirip sıkıştırdılar buraya... Ülkede kıyamet koptu, devlet yıkıldı. Millet can derdine düştü, sol elden sağ ele destek kalmadı. Bir yerde direnmekteyiz ki, tekerlendik mi gideceğimiz, cehennemin dibidir.” Yıl 1290… Bugünkü Marmara Bölgesi’nin, o günkü Bitinya’nın güneydoğusunda küçük bir uç beyliği… Üç yanı batakla çevrili. O kaosun içinden önce bir devlet ve sonra bir cihan imparatorluğu…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/devlet-ana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Devlet Ana",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "“Anayurdumuzdan koparıp kattılar önlerine bizi düşmanlar... İki yüzyıl önce, sırtımızı kargı demirleriyle dürtüp başımızın üstünde keskin kılıçlarını çevirerekten, bizi göçmen, göçebe ettiler, kova kova getirip sıkıştırdılar buraya... Ülkede kıyamet koptu, devlet yıkıldı. Millet can derdine düştü, sol elden sağ ele destek kalmadı. Bir yerde direnmekteyiz ki, tekerlendik mi gideceğimiz, cehennemin dibidir.” Yıl 1290… Bugünkü Marmara Bölgesi’nin, o günkü Bitinya’nın güneydoğusunda küçük bir uç beyliği… Üç yanı batakla çevrili. O kaosun içinden önce bir devlet ve sonra bir cihan imparatorluğu…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/devlet-ana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Devlet Ana",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "“Anayurdumuzdan koparıp kattılar önlerine bizi düşmanlar... İki yüzyıl önce, sırtımızı kargı demirleriyle dürtüp başımızın üstünde keskin kılıçlarını çevirerekten, bizi göçmen, göçebe ettiler, kova kova getirip sıkıştırdılar buraya... Ülkede kıyamet koptu, devlet yıkıldı. Millet can derdine düştü, sol elden sağ ele destek kalmadı. Bir yerde direnmekteyiz ki, tekerlendik mi gideceğimiz, cehennemin dibidir.” Yıl 1290… Bugünkü Marmara Bölgesi’nin, o günkü Bitinya’nın güneydoğusunda küçük bir uç beyliği… Üç yanı batakla çevrili. O kaosun içinden önce bir devlet ve sonra bir cihan imparatorluğu…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/devlet-ana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Devlet Ana",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "“Anayurdumuzdan koparıp kattılar önlerine bizi düşmanlar... İki yüzyıl önce, sırtımızı kargı demirleriyle dürtüp başımızın üstünde keskin kılıçlarını çevirerekten, bizi göçmen, göçebe ettiler, kova kova getirip sıkıştırdılar buraya... Ülkede kıyamet koptu, devlet yıkıldı. Millet can derdine düştü, sol elden sağ ele destek kalmadı. Bir yerde direnmekteyiz ki, tekerlendik mi gideceğimiz, cehennemin dibidir.” Yıl 1290… Bugünkü Marmara Bölgesi’nin, o günkü Bitinya’nın güneydoğusunda küçük bir uç beyliği… Üç yanı batakla çevrili. O kaosun içinden önce bir devlet ve sonra bir cihan imparatorluğu…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/devlet-ana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Devlet Ana",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "“Anayurdumuzdan koparıp kattılar önlerine bizi düşmanlar... İki yüzyıl önce, sırtımızı kargı demirleriyle dürtüp başımızın üstünde keskin kılıçlarını çevirerekten, bizi göçmen, göçebe ettiler, kova kova getirip sıkıştırdılar buraya... Ülkede kıyamet koptu, devlet yıkıldı. Millet can derdine düştü, sol elden sağ ele destek kalmadı. Bir yerde direnmekteyiz ki, tekerlendik mi gideceğimiz, cehennemin dibidir.” Yıl 1290… Bugünkü Marmara Bölgesi’nin, o günkü Bitinya’nın güneydoğusunda küçük bir uç beyliği… Üç yanı batakla çevrili. O kaosun içinden önce bir devlet ve sonra bir cihan imparatorluğu…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/devlet-ana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kadınlar, Filler Ve Saireler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Büyük bir şehirdeki sıradan bir apartmanda birbirine komşu olan üç kadının trajikomik hikâyesi. Bir tarafta evlilik hazırlıkları yaparken on iki yıllık sevgilisi tarafından terkedilen bir kadının hayata tutunma çabası, diğer tarafta hayatı boyunca başkalarının mutluluğu için kendini ihmal etmiş bir kadının rahmi alınmadan önce son bir gayretle çocuk sahibi olma arzusu, öteki tarafta günübirlik ilişkilerden kurtulmaya çalışırken her sabah dipsiz bir yalnızlığa uyanan başka bir kadının beyaz atlı prensini bulma hayalleri… Yan yana dairelerde birbirlerinden habersiz benzer dertlerle boğuşan üç…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kadinlar-filler-ve-saireler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kadınlar, Filler Ve Saireler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Büyük bir şehirdeki sıradan bir apartmanda birbirine komşu olan üç kadının trajikomik hikâyesi. Bir tarafta evlilik hazırlıkları yaparken on iki yıllık sevgilisi tarafından terkedilen bir kadının hayata tutunma çabası, diğer tarafta hayatı boyunca başkalarının mutluluğu için kendini ihmal etmiş bir kadının rahmi alınmadan önce son bir gayretle çocuk sahibi olma arzusu, öteki tarafta günübirlik ilişkilerden kurtulmaya çalışırken her sabah dipsiz bir yalnızlığa uyanan başka bir kadının beyaz atlı prensini bulma hayalleri… Yan yana dairelerde birbirlerinden habersiz benzer dertlerle boğuşan üç…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kadinlar-filler-ve-saireler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kadınlar, Filler Ve Saireler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Büyük bir şehirdeki sıradan bir apartmanda birbirine komşu olan üç kadının trajikomik hikâyesi. Bir tarafta evlilik hazırlıkları yaparken on iki yıllık sevgilisi tarafından terkedilen bir kadının hayata tutunma çabası, diğer tarafta hayatı boyunca başkalarının mutluluğu için kendini ihmal etmiş bir kadının rahmi alınmadan önce son bir gayretle çocuk sahibi olma arzusu, öteki tarafta günübirlik ilişkilerden kurtulmaya çalışırken her sabah dipsiz bir yalnızlığa uyanan başka bir kadının beyaz atlı prensini bulma hayalleri… Yan yana dairelerde birbirlerinden habersiz benzer dertlerle boğuşan üç…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kadinlar-filler-ve-saireler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kadınlar, Filler Ve Saireler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Büyük bir şehirdeki sıradan bir apartmanda birbirine komşu olan üç kadının trajikomik hikâyesi. Bir tarafta evlilik hazırlıkları yaparken on iki yıllık sevgilisi tarafından terkedilen bir kadının hayata tutunma çabası, diğer tarafta hayatı boyunca başkalarının mutluluğu için kendini ihmal etmiş bir kadının rahmi alınmadan önce son bir gayretle çocuk sahibi olma arzusu, öteki tarafta günübirlik ilişkilerden kurtulmaya çalışırken her sabah dipsiz bir yalnızlığa uyanan başka bir kadının beyaz atlı prensini bulma hayalleri… Yan yana dairelerde birbirlerinden habersiz benzer dertlerle boğuşan üç…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kadinlar-filler-ve-saireler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kadınlar, Filler Ve Saireler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Büyük bir şehirdeki sıradan bir apartmanda birbirine komşu olan üç kadının trajikomik hikâyesi. Bir tarafta evlilik hazırlıkları yaparken on iki yıllık sevgilisi tarafından terkedilen bir kadının hayata tutunma çabası, diğer tarafta hayatı boyunca başkalarının mutluluğu için kendini ihmal etmiş bir kadının rahmi alınmadan önce son bir gayretle çocuk sahibi olma arzusu, öteki tarafta günübirlik ilişkilerden kurtulmaya çalışırken her sabah dipsiz bir yalnızlığa uyanan başka bir kadının beyaz atlı prensini bulma hayalleri… Yan yana dairelerde birbirlerinden habersiz benzer dertlerle boğuşan üç…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kadinlar-filler-ve-saireler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kadınlar, Filler Ve Saireler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Büyük bir şehirdeki sıradan bir apartmanda birbirine komşu olan üç kadının trajikomik hikâyesi. Bir tarafta evlilik hazırlıkları yaparken on iki yıllık sevgilisi tarafından terkedilen bir kadının hayata tutunma çabası, diğer tarafta hayatı boyunca başkalarının mutluluğu için kendini ihmal etmiş bir kadının rahmi alınmadan önce son bir gayretle çocuk sahibi olma arzusu, öteki tarafta günübirlik ilişkilerden kurtulmaya çalışırken her sabah dipsiz bir yalnızlığa uyanan başka bir kadının beyaz atlı prensini bulma hayalleri… Yan yana dairelerde birbirlerinden habersiz benzer dertlerle boğuşan üç…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kadinlar-filler-ve-saireler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Sihirli Ayna",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "19. yy. hikayelerinden olan “Gerçek ve Yalan” öyküsü, çocuklar için uyarlanmış bir dans tiyatrosuyla sahneye taşınmıştır. Gerçek ve arkadaşları mutlu ve huzurlu bir şekilde kendi düzenlerinde yaşarken bir gün Yalan ortaya çıkar ve göstermeye çalıştığı sahte kimliğiyle onları kandırır. Yapayalnız kalan Gerçek, sürdürmeye başladığı mücadelenin sonunda, doğru yolu herkese kendi yansımasında gösterecektir ve Yalan kendini aynada görebildiği zaman o da kendi doğrusunu bulacaktır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sihirli-ayna-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sihirli-ayna",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Sihirli Ayna",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "19. yy. hikayelerinden olan “Gerçek ve Yalan” öyküsü, çocuklar için uyarlanmış bir dans tiyatrosuyla sahneye taşınmıştır. Gerçek ve arkadaşları mutlu ve huzurlu bir şekilde kendi düzenlerinde yaşarken bir gün Yalan ortaya çıkar ve göstermeye çalıştığı sahte kimliğiyle onları kandırır. Yapayalnız kalan Gerçek, sürdürmeye başladığı mücadelenin sonunda, doğru yolu herkese kendi yansımasında gösterecektir ve Yalan kendini aynada görebildiği zaman o da kendi doğrusunu bulacaktır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sihirli-ayna-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sihirli-ayna",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Cephede Piknik",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Cephede belirsiz bir savaşın ortasında olan Zapo’yu, tam da yalnızlığından yakındığı sırada ailesi ziyarete gelir. Bir pazar günü hep birlikte piknik yapmaya başlarlar. Bu sırada oradan geçen düşman askerleri, Zepo’yu farkedip aralarına alırlar. Onlar savaşı sorgulamadan bir oyun gibi yaşarken gerçekte durum farklıdır. Savaşın istediği şey bellidir. Peki öyleyse barış içinde yaşamak için savaşmak zorunda mıyız? Yoksa başka bir yol daha var mıdır?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cephede-piknik",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Cephede Piknik",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Cephede belirsiz bir savaşın ortasında olan Zapo’yu, tam da yalnızlığından yakındığı sırada ailesi ziyarete gelir. Bir pazar günü hep birlikte piknik yapmaya başlarlar. Bu sırada oradan geçen düşman askerleri, Zepo’yu farkedip aralarına alırlar. Onlar savaşı sorgulamadan bir oyun gibi yaşarken gerçekte durum farklıdır. Savaşın istediği şey bellidir. Peki öyleyse barış içinde yaşamak için savaşmak zorunda mıyız? Yoksa başka bir yol daha var mıdır?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cephede-piknik",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Cephede Piknik",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Cephede belirsiz bir savaşın ortasında olan Zapo’yu, tam da yalnızlığından yakındığı sırada ailesi ziyarete gelir. Bir pazar günü hep birlikte piknik yapmaya başlarlar. Bu sırada oradan geçen düşman askerleri, Zepo’yu farkedip aralarına alırlar. Onlar savaşı sorgulamadan bir oyun gibi yaşarken gerçekte durum farklıdır. Savaşın istediği şey bellidir. Peki öyleyse barış içinde yaşamak için savaşmak zorunda mıyız? Yoksa başka bir yol daha var mıdır?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cephede-piknik",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Cephede Piknik",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Cephede belirsiz bir savaşın ortasında olan Zapo’yu, tam da yalnızlığından yakındığı sırada ailesi ziyarete gelir. Bir pazar günü hep birlikte piknik yapmaya başlarlar. Bu sırada oradan geçen düşman askerleri, Zepo’yu farkedip aralarına alırlar. Onlar savaşı sorgulamadan bir oyun gibi yaşarken gerçekte durum farklıdır. Savaşın istediği şey bellidir. Peki öyleyse barış içinde yaşamak için savaşmak zorunda mıyız? Yoksa başka bir yol daha var mıdır?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cephede-piknik",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Cephede Piknik",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Cephede belirsiz bir savaşın ortasında olan Zapo’yu, tam da yalnızlığından yakındığı sırada ailesi ziyarete gelir. Bir pazar günü hep birlikte piknik yapmaya başlarlar. Bu sırada oradan geçen düşman askerleri, Zepo’yu farkedip aralarına alırlar. Onlar savaşı sorgulamadan bir oyun gibi yaşarken gerçekte durum farklıdır. Savaşın istediği şey bellidir. Peki öyleyse barış içinde yaşamak için savaşmak zorunda mıyız? Yoksa başka bir yol daha var mıdır?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cephede-piknik",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Cephede Piknik",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Cephede belirsiz bir savaşın ortasında olan Zapo’yu, tam da yalnızlığından yakındığı sırada ailesi ziyarete gelir. Bir pazar günü hep birlikte piknik yapmaya başlarlar. Bu sırada oradan geçen düşman askerleri, Zepo’yu farkedip aralarına alırlar. Onlar savaşı sorgulamadan bir oyun gibi yaşarken gerçekte durum farklıdır. Savaşın istediği şey bellidir. Peki öyleyse barış içinde yaşamak için savaşmak zorunda mıyız? Yoksa başka bir yol daha var mıdır?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cephede-piknik",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Cephede Piknik",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Cephede belirsiz bir savaşın ortasında olan Zapo’yu, tam da yalnızlığından yakındığı sırada ailesi ziyarete gelir. Bir pazar günü hep birlikte piknik yapmaya başlarlar. Bu sırada oradan geçen düşman askerleri, Zepo’yu farkedip aralarına alırlar. Onlar savaşı sorgulamadan bir oyun gibi yaşarken gerçekte durum farklıdır. Savaşın istediği şey bellidir. Peki öyleyse barış içinde yaşamak için savaşmak zorunda mıyız? Yoksa başka bir yol daha var mıdır?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cephede-piknik",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Cephede Piknik",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Cephede belirsiz bir savaşın ortasında olan Zapo’yu, tam da yalnızlığından yakındığı sırada ailesi ziyarete gelir. Bir pazar günü hep birlikte piknik yapmaya başlarlar. Bu sırada oradan geçen düşman askerleri, Zepo’yu farkedip aralarına alırlar. Onlar savaşı sorgulamadan bir oyun gibi yaşarken gerçekte durum farklıdır. Savaşın istediği şey bellidir. Peki öyleyse barış içinde yaşamak için savaşmak zorunda mıyız? Yoksa başka bir yol daha var mıdır?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cephede-piknik",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Cephede Piknik",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Cephede belirsiz bir savaşın ortasında olan Zapo’yu, tam da yalnızlığından yakındığı sırada ailesi ziyarete gelir. Bir pazar günü hep birlikte piknik yapmaya başlarlar. Bu sırada oradan geçen düşman askerleri, Zepo’yu farkedip aralarına alırlar. Onlar savaşı sorgulamadan bir oyun gibi yaşarken gerçekte durum farklıdır. Savaşın istediği şey bellidir. Peki öyleyse barış içinde yaşamak için savaşmak zorunda mıyız? Yoksa başka bir yol daha var mıdır?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cephede-piknik",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Cephede Piknik",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T18:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Cephede belirsiz bir savaşın ortasında olan Zapo’yu, tam da yalnızlığından yakındığı sırada ailesi ziyarete gelir. Bir pazar günü hep birlikte piknik yapmaya başlarlar. Bu sırada oradan geçen düşman askerleri, Zepo’yu farkedip aralarına alırlar. Onlar savaşı sorgulamadan bir oyun gibi yaşarken gerçekte durum farklıdır. Savaşın istediği şey bellidir. Peki öyleyse barış içinde yaşamak için savaşmak zorunda mıyız? Yoksa başka bir yol daha var mıdır?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cephede-piknik",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kan Kardeşler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "İngiltere’de en uzun süre aralıksız sahnelenen müzikallerden biri olan Kan Kardeşler , Liverpool’un yoksul mahallelerinde doğan ikiz kardeşler Mickey ve Edward’ın dokunaklı hikayesini anlatıyor. Birbirlerinden ayrılan ve iki farklı dünyada büyüyen bu kardeşler, tesadüfen yeniden karşılaşarak güçlü bir dostluk kuracaklardır. Willy Russell’ın kaleminden çıkan bu unutulmaz müzikal, izleyicileri sınıf ayrımı, sosyal adaletsizlik ve arkadaşlık gibi derin temalar üzerine ustaca düşündürüyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kan-kardesler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kan Kardeşler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "İngiltere’de en uzun süre aralıksız sahnelenen müzikallerden biri olan Kan Kardeşler , Liverpool’un yoksul mahallelerinde doğan ikiz kardeşler Mickey ve Edward’ın dokunaklı hikayesini anlatıyor. Birbirlerinden ayrılan ve iki farklı dünyada büyüyen bu kardeşler, tesadüfen yeniden karşılaşarak güçlü bir dostluk kuracaklardır. Willy Russell’ın kaleminden çıkan bu unutulmaz müzikal, izleyicileri sınıf ayrımı, sosyal adaletsizlik ve arkadaşlık gibi derin temalar üzerine ustaca düşündürüyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kan-kardesler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kan Kardeşler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "İngiltere’de en uzun süre aralıksız sahnelenen müzikallerden biri olan Kan Kardeşler , Liverpool’un yoksul mahallelerinde doğan ikiz kardeşler Mickey ve Edward’ın dokunaklı hikayesini anlatıyor. Birbirlerinden ayrılan ve iki farklı dünyada büyüyen bu kardeşler, tesadüfen yeniden karşılaşarak güçlü bir dostluk kuracaklardır. Willy Russell’ın kaleminden çıkan bu unutulmaz müzikal, izleyicileri sınıf ayrımı, sosyal adaletsizlik ve arkadaşlık gibi derin temalar üzerine ustaca düşündürüyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kan-kardesler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kan Kardeşler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "İngiltere’de en uzun süre aralıksız sahnelenen müzikallerden biri olan Kan Kardeşler , Liverpool’un yoksul mahallelerinde doğan ikiz kardeşler Mickey ve Edward’ın dokunaklı hikayesini anlatıyor. Birbirlerinden ayrılan ve iki farklı dünyada büyüyen bu kardeşler, tesadüfen yeniden karşılaşarak güçlü bir dostluk kuracaklardır. Willy Russell’ın kaleminden çıkan bu unutulmaz müzikal, izleyicileri sınıf ayrımı, sosyal adaletsizlik ve arkadaşlık gibi derin temalar üzerine ustaca düşündürüyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kan-kardesler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kan Kardeşler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "İngiltere’de en uzun süre aralıksız sahnelenen müzikallerden biri olan Kan Kardeşler , Liverpool’un yoksul mahallelerinde doğan ikiz kardeşler Mickey ve Edward’ın dokunaklı hikayesini anlatıyor. Birbirlerinden ayrılan ve iki farklı dünyada büyüyen bu kardeşler, tesadüfen yeniden karşılaşarak güçlü bir dostluk kuracaklardır. Willy Russell’ın kaleminden çıkan bu unutulmaz müzikal, izleyicileri sınıf ayrımı, sosyal adaletsizlik ve arkadaşlık gibi derin temalar üzerine ustaca düşündürüyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kan-kardesler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kan Kardeşler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "İngiltere’de en uzun süre aralıksız sahnelenen müzikallerden biri olan Kan Kardeşler , Liverpool’un yoksul mahallelerinde doğan ikiz kardeşler Mickey ve Edward’ın dokunaklı hikayesini anlatıyor. Birbirlerinden ayrılan ve iki farklı dünyada büyüyen bu kardeşler, tesadüfen yeniden karşılaşarak güçlü bir dostluk kuracaklardır. Willy Russell’ın kaleminden çıkan bu unutulmaz müzikal, izleyicileri sınıf ayrımı, sosyal adaletsizlik ve arkadaşlık gibi derin temalar üzerine ustaca düşündürüyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kan-kardesler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Karga İle Ayı Ya Da Güneş Herkes İçin Parlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Hayvanat bahçesinde bir ayı… Parmaklıklar ve duvarlar ardında... Yalnızlık içinde… Gün be gün, saatlerce... Günde üç öğün yemek... Özgürlüğü düşler. Hayvanat bahçesinde bir karga… Uçabilir… Kafesten kafese... Duvarların ötesine… Ama günde üç öğün yemeği, güvenli bir yuvayı düşler. Ta ki yaşanan küçük bir talihsizlik, hayallerini gerçekleştirmek için bir fırsata dönüşene kadar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karga-ile-ayi-ya-da-gunes-herkes-icin-parlar-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karga-ile-ayi-ya-da-gunes-herkes-icin-parlar",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Yaşam Döngüsü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Her şey başka bir yerden bir ışıltıya dönmek için başlıyor ve yine her şey aynı sebeple bitiyor. Yaşam Döngüsü, erken çocukluk dönemine yönelik, zamanın dairesel hareketlerle geçişini anlatan görsel ve duyusal bir gösteridir. Bu hayati ritmi anlamak, çocukların ilk yıllarında başarması gereken bir öğrenmedir. Gösterimiz çocukların ve yetişkinlerin hayal gücünü anlam ve güzellikle dolduruyor, onları dünyanın yaratılışı ve baştan sona ebedi hareketi üzerine derinlemesine düşünerek bir yolculuğa davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yasam-dongusu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Yaşam Döngüsü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Her şey başka bir yerden bir ışıltıya dönmek için başlıyor ve yine her şey aynı sebeple bitiyor. Yaşam Döngüsü, erken çocukluk dönemine yönelik, zamanın dairesel hareketlerle geçişini anlatan görsel ve duyusal bir gösteridir. Bu hayati ritmi anlamak, çocukların ilk yıllarında başarması gereken bir öğrenmedir. Gösterimiz çocukların ve yetişkinlerin hayal gücünü anlam ve güzellikle dolduruyor, onları dünyanın yaratılışı ve baştan sona ebedi hareketi üzerine derinlemesine düşünerek bir yolculuğa davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yasam-dongusu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Yaşam Döngüsü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Her şey başka bir yerden bir ışıltıya dönmek için başlıyor ve yine her şey aynı sebeple bitiyor. Yaşam Döngüsü, erken çocukluk dönemine yönelik, zamanın dairesel hareketlerle geçişini anlatan görsel ve duyusal bir gösteridir. Bu hayati ritmi anlamak, çocukların ilk yıllarında başarması gereken bir öğrenmedir. Gösterimiz çocukların ve yetişkinlerin hayal gücünü anlam ve güzellikle dolduruyor, onları dünyanın yaratılışı ve baştan sona ebedi hareketi üzerine derinlemesine düşünerek bir yolculuğa davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yasam-dongusu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Yaşam Döngüsü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Her şey başka bir yerden bir ışıltıya dönmek için başlıyor ve yine her şey aynı sebeple bitiyor. Yaşam Döngüsü, erken çocukluk dönemine yönelik, zamanın dairesel hareketlerle geçişini anlatan görsel ve duyusal bir gösteridir. Bu hayati ritmi anlamak, çocukların ilk yıllarında başarması gereken bir öğrenmedir. Gösterimiz çocukların ve yetişkinlerin hayal gücünü anlam ve güzellikle dolduruyor, onları dünyanın yaratılışı ve baştan sona ebedi hareketi üzerine derinlemesine düşünerek bir yolculuğa davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yasam-dongusu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Yaşam Döngüsü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Her şey başka bir yerden bir ışıltıya dönmek için başlıyor ve yine her şey aynı sebeple bitiyor. Yaşam Döngüsü, erken çocukluk dönemine yönelik, zamanın dairesel hareketlerle geçişini anlatan görsel ve duyusal bir gösteridir. Bu hayati ritmi anlamak, çocukların ilk yıllarında başarması gereken bir öğrenmedir. Gösterimiz çocukların ve yetişkinlerin hayal gücünü anlam ve güzellikle dolduruyor, onları dünyanın yaratılışı ve baştan sona ebedi hareketi üzerine derinlemesine düşünerek bir yolculuğa davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yasam-dongusu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Yaşam Döngüsü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Her şey başka bir yerden bir ışıltıya dönmek için başlıyor ve yine her şey aynı sebeple bitiyor. Yaşam Döngüsü, erken çocukluk dönemine yönelik, zamanın dairesel hareketlerle geçişini anlatan görsel ve duyusal bir gösteridir. Bu hayati ritmi anlamak, çocukların ilk yıllarında başarması gereken bir öğrenmedir. Gösterimiz çocukların ve yetişkinlerin hayal gücünü anlam ve güzellikle dolduruyor, onları dünyanın yaratılışı ve baştan sona ebedi hareketi üzerine derinlemesine düşünerek bir yolculuğa davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yasam-dongusu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Yaşam Döngüsü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Mavi Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Her şey başka bir yerden bir ışıltıya dönmek için başlıyor ve yine her şey aynı sebeple bitiyor. Yaşam Döngüsü, erken çocukluk dönemine yönelik, zamanın dairesel hareketlerle geçişini anlatan görsel ve duyusal bir gösteridir. Bu hayati ritmi anlamak, çocukların ilk yıllarında başarması gereken bir öğrenmedir. Gösterimiz çocukların ve yetişkinlerin hayal gücünü anlam ve güzellikle dolduruyor, onları dünyanın yaratılışı ve baştan sona ebedi hareketi üzerine derinlemesine düşünerek bir yolculuğa davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yasam-dongusu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Hepyek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Ziraat Bankası Ana Salon",
+    "address": "Hacı Bayram Altınsoy Cad. 06050, Altındağ/Ankara"
+   },
+   "performers": [],
+   "description": "İstiklal Caddesi’nde gecenin karanlığında yürümekte olan bir kadın; düşüncelerinden, dertlerinden, yalnızlığından koparılırsa ne olur? Giderek tekinsizleşen, tekinsizleştikçe bizden uzaklaşan bu caddede tekinsiz bir yabancı tarafından? Yakın görülenlerin uzak, yabancı görülenlerin yakınlığını hissetmenin öyküsü. En bilindik yerde, en beklenmedik anda.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/hepyek",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/hepyek",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Mavi Salon",
+    "address": "Hacı Bayram Altınsoy Cad. 06050, Altındağ/Ankara"
+   },
+   "performers": [],
+   "description": "Osmanlı İmparatorluğu’nun son demlerinde, Girit’teki yurtlarından sürgün edilen bir ailenin İstanbul’a uzanan yolculuğu… Rüstem’in, Cemal’in ve yaşamlarına dahil olan birçok kişinin kimi zaman gülünç kimi zaman hüzünlü hikâyeleri… Oyun geleneksel tiyatroyu çağdaş bir yaklaşımla ele alıyor. Seyircisini, tiyatronun müzikle, dansla, şiirle buluştuğu maceralı bir yolculuğa çağırıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/rustemoglu-cemalin-tuhaf-hikayesi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Üç Kız Kardeşi Beklerken",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Daha iyi bir yaşam, başka bir yerin hayali… “Üç Aktris Kız” sınırda bekliyor. Daha güvenli ve daha zengin bir dünyanın vaat edildiğini düşündükleri Avrupa’ya girmek için sabırsızlanırken, Anton Çehov’un “Üç Kız Kardeş” eserindeki karakterleri Maşa, Olga ve İrina, iki ülkenin sınırları arasındaki boşlukta canlanır. Göçmenler bu alanda Çehov’un ölümsüz karakterleriyle konuşma şansı bulur; onlara kaygı, kırılganlık, güç ve hayallerle dolu sözcükler söyler. Bu tanımsız boşlukta yalnızlık ve bekleyiş evrensel birer duyguya dönüşür.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kiz-kardesi-beklerken-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Üç Kız Kardeşi Beklerken",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Daha iyi bir yaşam, başka bir yerin hayali… “Üç Aktris Kız” sınırda bekliyor. Daha güvenli ve daha zengin bir dünyanın vaat edildiğini düşündükleri Avrupa’ya girmek için sabırsızlanırken, Anton Çehov’un “Üç Kız Kardeş” eserindeki karakterleri Maşa, Olga ve İrina, iki ülkenin sınırları arasındaki boşlukta canlanır. Göçmenler bu alanda Çehov’un ölümsüz karakterleriyle konuşma şansı bulur; onlara kaygı, kırılganlık, güç ve hayallerle dolu sözcükler söyler. Bu tanımsız boşlukta yalnızlık ve bekleyiş evrensel birer duyguya dönüşür.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kiz-kardesi-beklerken-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Üç Kız Kardeşi Beklerken",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Daha iyi bir yaşam, başka bir yerin hayali… “Üç Aktris Kız” sınırda bekliyor. Daha güvenli ve daha zengin bir dünyanın vaat edildiğini düşündükleri Avrupa’ya girmek için sabırsızlanırken, Anton Çehov’un “Üç Kız Kardeş” eserindeki karakterleri Maşa, Olga ve İrina, iki ülkenin sınırları arasındaki boşlukta canlanır. Göçmenler bu alanda Çehov’un ölümsüz karakterleriyle konuşma şansı bulur; onlara kaygı, kırılganlık, güç ve hayallerle dolu sözcükler söyler. Bu tanımsız boşlukta yalnızlık ve bekleyiş evrensel birer duyguya dönüşür.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kiz-kardesi-beklerken-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Üç Kız Kardeşi Beklerken",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Daha iyi bir yaşam, başka bir yerin hayali… “Üç Aktris Kız” sınırda bekliyor. Daha güvenli ve daha zengin bir dünyanın vaat edildiğini düşündükleri Avrupa’ya girmek için sabırsızlanırken, Anton Çehov’un “Üç Kız Kardeş” eserindeki karakterleri Maşa, Olga ve İrina, iki ülkenin sınırları arasındaki boşlukta canlanır. Göçmenler bu alanda Çehov’un ölümsüz karakterleriyle konuşma şansı bulur; onlara kaygı, kırılganlık, güç ve hayallerle dolu sözcükler söyler. Bu tanımsız boşlukta yalnızlık ve bekleyiş evrensel birer duyguya dönüşür.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kiz-kardesi-beklerken-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Üç Kız Kardeşi Beklerken",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Daha iyi bir yaşam, başka bir yerin hayali… “Üç Aktris Kız” sınırda bekliyor. Daha güvenli ve daha zengin bir dünyanın vaat edildiğini düşündükleri Avrupa’ya girmek için sabırsızlanırken, Anton Çehov’un “Üç Kız Kardeş” eserindeki karakterleri Maşa, Olga ve İrina, iki ülkenin sınırları arasındaki boşlukta canlanır. Göçmenler bu alanda Çehov’un ölümsüz karakterleriyle konuşma şansı bulur; onlara kaygı, kırılganlık, güç ve hayallerle dolu sözcükler söyler. Bu tanımsız boşlukta yalnızlık ve bekleyiş evrensel birer duyguya dönüşür.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kiz-kardesi-beklerken-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Üç Kız Kardeşi Beklerken",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Daha iyi bir yaşam, başka bir yerin hayali… “Üç Aktris Kız” sınırda bekliyor. Daha güvenli ve daha zengin bir dünyanın vaat edildiğini düşündükleri Avrupa’ya girmek için sabırsızlanırken, Anton Çehov’un “Üç Kız Kardeş” eserindeki karakterleri Maşa, Olga ve İrina, iki ülkenin sınırları arasındaki boşlukta canlanır. Göçmenler bu alanda Çehov’un ölümsüz karakterleriyle konuşma şansı bulur; onlara kaygı, kırılganlık, güç ve hayallerle dolu sözcükler söyler. Bu tanımsız boşlukta yalnızlık ve bekleyiş evrensel birer duyguya dönüşür.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kiz-kardesi-beklerken-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Anne Boleyn",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Ziraat Bankası Ana Salon",
+    "address": "Hacı Bayram Altınsoy Cad. 06050, Altındağ/Ankara"
+   },
+   "performers": [],
+   "description": "İngiltere tarihinin en tartışmalı kadın figürlerinden biri olan Anne Boleyn, Howard Brenton’ın kaleminden sahneye güçlü bir dönüş yapıyor. Oyun yalnızca Anne’in VIII. Henry ile yaşadığı tutkulu ve yıkıcı ilişkiye değil aynı zamanda onun dini reformlara olan etkisine ve politik zekâsına da odaklanıyor. Anne, burada sadece bir kurban değil; Protestan reformunun fikirsel taşıyıcısı, kendi inançları uğruna mücadele eden bir kadındır. Oyun iki zaman katmanında ilerler; ölümünden sonra sahneye bir hayalet olarak dönen Anne, kendi hikâyesini ve ardında bıraktığı mirası anlatırken, ilerleyen…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/anne-boleyn-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/anne-boleyn",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Bu Da Geçer Ya Hu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Pursaklar DT Sahnesi",
+    "address": "Cumhuriyet Mahallesi, Fatih Sultan Mehmet Caddesi No:26, Saray, Pursaklar/Ankara"
+   },
+   "performers": [],
+   "description": "Oyun 1922’de İngiliz işgali altındaki İstanbul’da geçiyor. İngiliz Amiraline zorunlu olarak hizmet etmekte olan Yüzbaşı Süha, kardeşi ve onun arkadaşlarının oluşturduğu bir grup gönüllünün Anadoludaki milli mücadeleye yardım etmek istemeleri ve bu uğurda içine düştükleri komik durumların anlatıldığı müzikli ve danslı oyun geleneksel Türk tiyatrosu formatında yazılmış bir komedi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bu-da-gecer-ya-hu-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Bu Da Geçer Ya Hu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Pursaklar DT Sahnesi",
+    "address": "Cumhuriyet Mahallesi, Fatih Sultan Mehmet Caddesi No:26, Saray, Pursaklar/Ankara"
+   },
+   "performers": [],
+   "description": "Oyun 1922’de İngiliz işgali altındaki İstanbul’da geçiyor. İngiliz Amiraline zorunlu olarak hizmet etmekte olan Yüzbaşı Süha, kardeşi ve onun arkadaşlarının oluşturduğu bir grup gönüllünün Anadoludaki milli mücadeleye yardım etmek istemeleri ve bu uğurda içine düştükleri komik durumların anlatıldığı müzikli ve danslı oyun geleneksel Türk tiyatrosu formatında yazılmış bir komedi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bu-da-gecer-ya-hu-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Bu Da Geçer Ya Hu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Pursaklar DT Sahnesi",
+    "address": "Cumhuriyet Mahallesi, Fatih Sultan Mehmet Caddesi No:26, Saray, Pursaklar/Ankara"
+   },
+   "performers": [],
+   "description": "Oyun 1922’de İngiliz işgali altındaki İstanbul’da geçiyor. İngiliz Amiraline zorunlu olarak hizmet etmekte olan Yüzbaşı Süha, kardeşi ve onun arkadaşlarının oluşturduğu bir grup gönüllünün Anadoludaki milli mücadeleye yardım etmek istemeleri ve bu uğurda içine düştükleri komik durumların anlatıldığı müzikli ve danslı oyun geleneksel Türk tiyatrosu formatında yazılmış bir komedi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bu-da-gecer-ya-hu-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kuşlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-27T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Ziraat Bankası Ana Salon",
+    "address": "Hacı Bayram Altınsoy Cad. 06050, Altındağ/Ankara"
+   },
+   "performers": [],
+   "description": "Aristophanes’in Kuşlar’ı, insanların daha iyi yaşam arayışını hiciv ve hayal gücüyle harmanlayan bir komedidir. Oyunda Atina’dan sıkılmış iki dost, “Güvendost ve Umutlugil”, insan yaşamının haksızlıklarından sistemin yozlaşmasından bunalmışlardır. Toplumun baskılarına karşı çareyi, kuşların üstlenebileceği yeni bir düzen kurmakta bulurlar. Bu fikirle kuşların yanına gider, onları ikna eder ve “Havakukukuşya” şehrini inşa ederler. Bu şehir tanrılarla insanlar arasında “ufuk çizgisinde” konumlanır. Kuşlar yeni bir düzenin kurucusu olurlar. Aristophanes, dönemin Atina’sına taşlamalar yapar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kuslar-antalya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kuslar",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Sen De Gitme Triyandafilis",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Ziraat Bankası Ana Salon",
+    "address": "Hacı Bayram Altınsoy Cad. 06050, Altındağ/Ankara"
+   },
+   "performers": [],
+   "description": "…Gidenlerin, kalanların ve bekleyenlerin hikayesi … Kilitli kapılara vurulan yumrukların, büyümüş bedenlere hapsolan çocuk ruhların hikayesi… Ayla Kutlu’nun aynı adlı eserinden yola çıkılan bu müzikli oyun, Emre Basalak’ın oyunlaştırması ile büyüklere anlatılan müzikli bir masala dönüşüyor… 1930’lardan, aynı yüzyılın son çeyreğine kadar uzanan, bir Rum ailenin çocuk ruha sahip kızı Triyandafilis’in öyküsü… Bizim… Hatay’ın ve gidemeyenlerin masalı…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sen-de-gitme-triyandafilis-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Edmond",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "\"Bir burjuva salonu. Bir karı-koca, bir de ikisinden birinin sevgilisi.\" (Kağıdı buruşturur.) Aferin Edmond, böyle giderse eleştirmenleri kendine anca güldürürsün. “Bir kümes. Sabah. Chantecler isimli bir horoz güneşin doğuşunu kutlamaya hazırlanıyordur...” (Durur.) Kümes mi? Horoz mu? Edmond, acilen toparlanman gerek! (Tekrar yazmaya başlar.)",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/edmond-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Edmond",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "\"Bir burjuva salonu. Bir karı-koca, bir de ikisinden birinin sevgilisi.\" (Kağıdı buruşturur.) Aferin Edmond, böyle giderse eleştirmenleri kendine anca güldürürsün. “Bir kümes. Sabah. Chantecler isimli bir horoz güneşin doğuşunu kutlamaya hazırlanıyordur...” (Durur.) Kümes mi? Horoz mu? Edmond, acilen toparlanman gerek! (Tekrar yazmaya başlar.)",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/edmond-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Edmond",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "\"Bir burjuva salonu. Bir karı-koca, bir de ikisinden birinin sevgilisi.\" (Kağıdı buruşturur.) Aferin Edmond, böyle giderse eleştirmenleri kendine anca güldürürsün. “Bir kümes. Sabah. Chantecler isimli bir horoz güneşin doğuşunu kutlamaya hazırlanıyordur...” (Durur.) Kümes mi? Horoz mu? Edmond, acilen toparlanman gerek! (Tekrar yazmaya başlar.)",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/edmond-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Edmond",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "\"Bir burjuva salonu. Bir karı-koca, bir de ikisinden birinin sevgilisi.\" (Kağıdı buruşturur.) Aferin Edmond, böyle giderse eleştirmenleri kendine anca güldürürsün. “Bir kümes. Sabah. Chantecler isimli bir horoz güneşin doğuşunu kutlamaya hazırlanıyordur...” (Durur.) Kümes mi? Horoz mu? Edmond, acilen toparlanman gerek! (Tekrar yazmaya başlar.)",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/edmond-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Edmond",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "\"Bir burjuva salonu. Bir karı-koca, bir de ikisinden birinin sevgilisi.\" (Kağıdı buruşturur.) Aferin Edmond, böyle giderse eleştirmenleri kendine anca güldürürsün. “Bir kümes. Sabah. Chantecler isimli bir horoz güneşin doğuşunu kutlamaya hazırlanıyordur...” (Durur.) Kümes mi? Horoz mu? Edmond, acilen toparlanman gerek! (Tekrar yazmaya başlar.)",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/edmond-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Edmond",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "\"Bir burjuva salonu. Bir karı-koca, bir de ikisinden birinin sevgilisi.\" (Kağıdı buruşturur.) Aferin Edmond, böyle giderse eleştirmenleri kendine anca güldürürsün. “Bir kümes. Sabah. Chantecler isimli bir horoz güneşin doğuşunu kutlamaya hazırlanıyordur...” (Durur.) Kümes mi? Horoz mu? Edmond, acilen toparlanman gerek! (Tekrar yazmaya başlar.)",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/edmond-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Parla",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bebek tiyatrosu “Parla”, Devlet Tiyatroları’nda ilk defa minik seyircisiyle buluşuyor. Oyunumuzu en az 18 ayını doldurmuş, en fazla ise 36 aylık olan minikler için hazırladık. Seyircimize küçük bir peri masalı anlatacağız. İçinde ışığın ve sihrin olduğu bir masal. Göl kenarında türlü çeşit canlılarla buluşacağız. Suyun ritmini ve müziğini hissedeceğiz. Sevgili anne ve babalar. Yavrularınızla birlikte sizi bu büyülü dünyaya bekliyoruz. Bu farklı deneyime hazır mısınız? Birlikte oynayalım, birlikte parlayalım.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/parla-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/parla",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Parla",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bebek tiyatrosu “Parla”, Devlet Tiyatroları’nda ilk defa minik seyircisiyle buluşuyor. Oyunumuzu en az 18 ayını doldurmuş, en fazla ise 36 aylık olan minikler için hazırladık. Seyircimize küçük bir peri masalı anlatacağız. İçinde ışığın ve sihrin olduğu bir masal. Göl kenarında türlü çeşit canlılarla buluşacağız. Suyun ritmini ve müziğini hissedeceğiz. Sevgili anne ve babalar. Yavrularınızla birlikte sizi bu büyülü dünyaya bekliyoruz. Bu farklı deneyime hazır mısınız? Birlikte oynayalım, birlikte parlayalım.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/parla-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/parla",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Parla",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bebek tiyatrosu “Parla”, Devlet Tiyatroları’nda ilk defa minik seyircisiyle buluşuyor. Oyunumuzu en az 18 ayını doldurmuş, en fazla ise 36 aylık olan minikler için hazırladık. Seyircimize küçük bir peri masalı anlatacağız. İçinde ışığın ve sihrin olduğu bir masal. Göl kenarında türlü çeşit canlılarla buluşacağız. Suyun ritmini ve müziğini hissedeceğiz. Sevgili anne ve babalar. Yavrularınızla birlikte sizi bu büyülü dünyaya bekliyoruz. Bu farklı deneyime hazır mısınız? Birlikte oynayalım, birlikte parlayalım.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/parla-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/parla",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Öteki Ankara Müzikali",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Ziraat Bankası Ana Salon",
+    "address": "Hacı Bayram Altınsoy Cad. 06050, Altındağ/Ankara"
+   },
+   "performers": [],
+   "description": "“Öteki Ankara Müzikali”, Ankara’nın tarih boyunca farklı kültürlerce yoğrulan dokusu üzerinde yaşayan “ötekiler”in dramını ele alır. Oyunun mekanı, şehrin Altındağ ilçesindeki Roma Tiyatrosu üzerinde yer alan, yakın geçmişin varoşu Bentderesi’dir. Buradaki pavyondan bozma düğün salonu, evsizlerin umut kapısıdır. Oyun, kırık bir aşk hikayesinin kahramanlarının Anadolu’nun bağrından kopan saza ses verip veremeyecekleri sorusuna yanıt arar. Bu sesle adımları dansa, duyguları notaya dökülecek ve belki de yeniden gelecek umudu beslemeye başlayacaklardır…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/oteki-ankara-muzikali-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/oteki-ankara-muzikali",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Komşu Köyün Delisi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Mavi Salon",
+    "address": "Hacı Bayram Altınsoy Cad. 06050, Altındağ/Ankara"
+   },
+   "performers": [],
+   "description": "Yukarı Çavuldur köyünde muhtarlık seçimi yaklaşırken Halis ağa oy toplamak için “icraat” arayışına girer. Her köyde deli olduğunu ama kendi köylerinde eksik olduğunu fark eder ve icraat olarak şart olduğunu düşünür. Oyun, “deli” kavramını sorgularken, asıl deliliğin içimizde olduğunu mizahla ortaya koyar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/komsu-koyun-delisi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Komşu Köyün Delisi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Yukarı Çavuldur köyünde muhtarlık seçimi yaklaşırken Halis ağa oy toplamak için “icraat” arayışına girer. Her köyde deli olduğunu ama kendi köylerinde eksik olduğunu fark eder ve icraat olarak şart olduğunu düşünür. Oyun, “deli” kavramını sorgularken, asıl deliliğin içimizde olduğunu mizahla ortaya koyar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/komsu-koyun-delisi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Komşu Köyün Delisi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Yukarı Çavuldur köyünde muhtarlık seçimi yaklaşırken Halis ağa oy toplamak için “icraat” arayışına girer. Her köyde deli olduğunu ama kendi köylerinde eksik olduğunu fark eder ve icraat olarak şart olduğunu düşünür. Oyun, “deli” kavramını sorgularken, asıl deliliğin içimizde olduğunu mizahla ortaya koyar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/komsu-koyun-delisi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Komşu Köyün Delisi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şinasi Sahnesi",
+    "address": "Tunus Caddesi No:92, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Yukarı Çavuldur köyünde muhtarlık seçimi yaklaşırken Halis ağa oy toplamak için “icraat” arayışına girer. Her köyde deli olduğunu ama kendi köylerinde eksik olduğunu fark eder ve icraat olarak şart olduğunu düşünür. Oyun, “deli” kavramını sorgularken, asıl deliliğin içimizde olduğunu mizahla ortaya koyar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/komsu-koyun-delisi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Dosya: Kelebek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Dosya: Kelebek, Alzheimer’ı dramatize etmek yerine, onun yarattığı gündelik kırılmaları, aile içi çatlakları, mesleki kimliğin sarsılışını ve sevmenin yeni biçimlerini incelikle ele alır. Seyirciye şu soruyu sorar: Hatırlamak kimliğimizse, unuttuğumuzda biz kimiz? Duygusal olduğu kadar düşünsel derinliği de olan bu oyun; hafıza, beden, zaman ve sevgi üzerine güçlü bir sahne deneyimi sunar. “Dosya: Kelebek”; bakmaya, anlamaya ve birlikte hatırlamaya davet eder.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dosya-kelebek-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Dosya: Kelebek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Dosya: Kelebek, Alzheimer’ı dramatize etmek yerine, onun yarattığı gündelik kırılmaları, aile içi çatlakları, mesleki kimliğin sarsılışını ve sevmenin yeni biçimlerini incelikle ele alır. Seyirciye şu soruyu sorar: Hatırlamak kimliğimizse, unuttuğumuzda biz kimiz? Duygusal olduğu kadar düşünsel derinliği de olan bu oyun; hafıza, beden, zaman ve sevgi üzerine güçlü bir sahne deneyimi sunar. “Dosya: Kelebek”; bakmaya, anlamaya ve birlikte hatırlamaya davet eder.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dosya-kelebek-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Dosya: Kelebek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Dosya: Kelebek, Alzheimer’ı dramatize etmek yerine, onun yarattığı gündelik kırılmaları, aile içi çatlakları, mesleki kimliğin sarsılışını ve sevmenin yeni biçimlerini incelikle ele alır. Seyirciye şu soruyu sorar: Hatırlamak kimliğimizse, unuttuğumuzda biz kimiz? Duygusal olduğu kadar düşünsel derinliği de olan bu oyun; hafıza, beden, zaman ve sevgi üzerine güçlü bir sahne deneyimi sunar. “Dosya: Kelebek”; bakmaya, anlamaya ve birlikte hatırlamaya davet eder.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dosya-kelebek-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Dosya: Kelebek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Küçük Tiyatro",
+    "address": "Hacı Bayram Mahallesi İstiklal Caddesi No:8 Altındağ/ANKARA"
+   },
+   "performers": [],
+   "description": "Dosya: Kelebek, Alzheimer’ı dramatize etmek yerine, onun yarattığı gündelik kırılmaları, aile içi çatlakları, mesleki kimliğin sarsılışını ve sevmenin yeni biçimlerini incelikle ele alır. Seyirciye şu soruyu sorar: Hatırlamak kimliğimizse, unuttuğumuzda biz kimiz? Duygusal olduğu kadar düşünsel derinliği de olan bu oyun; hafıza, beden, zaman ve sevgi üzerine güçlü bir sahne deneyimi sunar. “Dosya: Kelebek”; bakmaya, anlamaya ve birlikte hatırlamaya davet eder.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dosya-kelebek-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kılıçarslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Tarihin kapısını aralamaya hazır mısınız? Hakan’ın kardeşi Mert için tasarladığı bir bilgisayar oyunu, bir anda tarihin derinliklerine açılan bir yolculuğa dönüşür. VR gözlüğüyle başlayan bu yolculukta, seyirci genç yaşta Anadolu Selçuklu tahtına çıkan I. Kılıçarslan’ın dünyasına adım atar. Bizans’ın siyasi hesapları, I. Haçlı Seferi, İznik’in savunulması ve Anadolu’nun içlerine uzanan mücadele… Tüm bu tarihsel olaylar, Kılıçarslan’ın kararları üzerinden liderlik, sorumluluk, fedakârlık, vatan ve hafıza kavramlarını yeniden düşündürür. Sahne; mimari yapı, projeksiyon mapping, ışık, ses, müzik…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kilicarslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kılıçarslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Tarihin kapısını aralamaya hazır mısınız? Hakan’ın kardeşi Mert için tasarladığı bir bilgisayar oyunu, bir anda tarihin derinliklerine açılan bir yolculuğa dönüşür. VR gözlüğüyle başlayan bu yolculukta, seyirci genç yaşta Anadolu Selçuklu tahtına çıkan I. Kılıçarslan’ın dünyasına adım atar. Bizans’ın siyasi hesapları, I. Haçlı Seferi, İznik’in savunulması ve Anadolu’nun içlerine uzanan mücadele… Tüm bu tarihsel olaylar, Kılıçarslan’ın kararları üzerinden liderlik, sorumluluk, fedakârlık, vatan ve hafıza kavramlarını yeniden düşündürür. Sahne; mimari yapı, projeksiyon mapping, ışık, ses, müzik…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kilicarslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kılıçarslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Tarihin kapısını aralamaya hazır mısınız? Hakan’ın kardeşi Mert için tasarladığı bir bilgisayar oyunu, bir anda tarihin derinliklerine açılan bir yolculuğa dönüşür. VR gözlüğüyle başlayan bu yolculukta, seyirci genç yaşta Anadolu Selçuklu tahtına çıkan I. Kılıçarslan’ın dünyasına adım atar. Bizans’ın siyasi hesapları, I. Haçlı Seferi, İznik’in savunulması ve Anadolu’nun içlerine uzanan mücadele… Tüm bu tarihsel olaylar, Kılıçarslan’ın kararları üzerinden liderlik, sorumluluk, fedakârlık, vatan ve hafıza kavramlarını yeniden düşündürür. Sahne; mimari yapı, projeksiyon mapping, ışık, ses, müzik…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kilicarslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kılıçarslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cüneyt Gökçer Sahnesi",
+    "address": "35. Cadde, Arcadium AVM Arkası, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Tarihin kapısını aralamaya hazır mısınız? Hakan’ın kardeşi Mert için tasarladığı bir bilgisayar oyunu, bir anda tarihin derinliklerine açılan bir yolculuğa dönüşür. VR gözlüğüyle başlayan bu yolculukta, seyirci genç yaşta Anadolu Selçuklu tahtına çıkan I. Kılıçarslan’ın dünyasına adım atar. Bizans’ın siyasi hesapları, I. Haçlı Seferi, İznik’in savunulması ve Anadolu’nun içlerine uzanan mücadele… Tüm bu tarihsel olaylar, Kılıçarslan’ın kararları üzerinden liderlik, sorumluluk, fedakârlık, vatan ve hafıza kavramlarını yeniden düşündürür. Sahne; mimari yapı, projeksiyon mapping, ışık, ses, müzik…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kilicarslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kılıçarslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Kırmızı Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Tarihin kapısını aralamaya hazır mısınız? Hakan’ın kardeşi Mert için tasarladığı bir bilgisayar oyunu, bir anda tarihin derinliklerine açılan bir yolculuğa dönüşür. VR gözlüğüyle başlayan bu yolculukta, seyirci genç yaşta Anadolu Selçuklu tahtına çıkan I. Kılıçarslan’ın dünyasına adım atar. Bizans’ın siyasi hesapları, I. Haçlı Seferi, İznik’in savunulması ve Anadolu’nun içlerine uzanan mücadele… Tüm bu tarihsel olaylar, Kılıçarslan’ın kararları üzerinden liderlik, sorumluluk, fedakârlık, vatan ve hafıza kavramlarını yeniden düşündürür. Sahne; mimari yapı, projeksiyon mapping, ışık, ses, müzik…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kilicarslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kılıçarslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Kırmızı Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Tarihin kapısını aralamaya hazır mısınız? Hakan’ın kardeşi Mert için tasarladığı bir bilgisayar oyunu, bir anda tarihin derinliklerine açılan bir yolculuğa dönüşür. VR gözlüğüyle başlayan bu yolculukta, seyirci genç yaşta Anadolu Selçuklu tahtına çıkan I. Kılıçarslan’ın dünyasına adım atar. Bizans’ın siyasi hesapları, I. Haçlı Seferi, İznik’in savunulması ve Anadolu’nun içlerine uzanan mücadele… Tüm bu tarihsel olaylar, Kılıçarslan’ın kararları üzerinden liderlik, sorumluluk, fedakârlık, vatan ve hafıza kavramlarını yeniden düşündürür. Sahne; mimari yapı, projeksiyon mapping, ışık, ses, müzik…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kilicarslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kılıçarslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Kırmızı Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Tarihin kapısını aralamaya hazır mısınız? Hakan’ın kardeşi Mert için tasarladığı bir bilgisayar oyunu, bir anda tarihin derinliklerine açılan bir yolculuğa dönüşür. VR gözlüğüyle başlayan bu yolculukta, seyirci genç yaşta Anadolu Selçuklu tahtına çıkan I. Kılıçarslan’ın dünyasına adım atar. Bizans’ın siyasi hesapları, I. Haçlı Seferi, İznik’in savunulması ve Anadolu’nun içlerine uzanan mücadele… Tüm bu tarihsel olaylar, Kılıçarslan’ın kararları üzerinden liderlik, sorumluluk, fedakârlık, vatan ve hafıza kavramlarını yeniden düşündürür. Sahne; mimari yapı, projeksiyon mapping, ışık, ses, müzik…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kilicarslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Kılıçarslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çankaya Atatürk Sanat Merkezi Kırmızı Salon",
+    "address": "Mustafa Kemal Mah. 2158. Cad. No:13, Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Tarihin kapısını aralamaya hazır mısınız? Hakan’ın kardeşi Mert için tasarladığı bir bilgisayar oyunu, bir anda tarihin derinliklerine açılan bir yolculuğa dönüşür. VR gözlüğüyle başlayan bu yolculukta, seyirci genç yaşta Anadolu Selçuklu tahtına çıkan I. Kılıçarslan’ın dünyasına adım atar. Bizans’ın siyasi hesapları, I. Haçlı Seferi, İznik’in savunulması ve Anadolu’nun içlerine uzanan mücadele… Tüm bu tarihsel olaylar, Kılıçarslan’ın kararları üzerinden liderlik, sorumluluk, fedakârlık, vatan ve hafıza kavramlarını yeniden düşündürür. Sahne; mimari yapı, projeksiyon mapping, ışık, ses, müzik…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kilicarslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İki Efendinin Uşağı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bir Yeşilçam Komedisi Carlo Goldoni’nin yüzyılları aşan komedisi, bu kez 1970’lerin İstanbul’unda, Beyoğlu’nun renkli ve hareketli dünyasında hayat buluyor. İki efendi, bir uşak! Birazdan ortalık karışacak….",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/iki-efendinin-usagi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İki Efendinin Uşağı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bir Yeşilçam Komedisi Carlo Goldoni’nin yüzyılları aşan komedisi, bu kez 1970’lerin İstanbul’unda, Beyoğlu’nun renkli ve hareketli dünyasında hayat buluyor. İki efendi, bir uşak! Birazdan ortalık karışacak….",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/iki-efendinin-usagi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İki Efendinin Uşağı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bir Yeşilçam Komedisi Carlo Goldoni’nin yüzyılları aşan komedisi, bu kez 1970’lerin İstanbul’unda, Beyoğlu’nun renkli ve hareketli dünyasında hayat buluyor. İki efendi, bir uşak! Birazdan ortalık karışacak….",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/iki-efendinin-usagi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İki Efendinin Uşağı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bir Yeşilçam Komedisi Carlo Goldoni’nin yüzyılları aşan komedisi, bu kez 1970’lerin İstanbul’unda, Beyoğlu’nun renkli ve hareketli dünyasında hayat buluyor. İki efendi, bir uşak! Birazdan ortalık karışacak….",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/iki-efendinin-usagi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İki Efendinin Uşağı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bir Yeşilçam Komedisi Carlo Goldoni’nin yüzyılları aşan komedisi, bu kez 1970’lerin İstanbul’unda, Beyoğlu’nun renkli ve hareketli dünyasında hayat buluyor. İki efendi, bir uşak! Birazdan ortalık karışacak….",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/iki-efendinin-usagi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İki Efendinin Uşağı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bir Yeşilçam Komedisi Carlo Goldoni’nin yüzyılları aşan komedisi, bu kez 1970’lerin İstanbul’unda, Beyoğlu’nun renkli ve hareketli dünyasında hayat buluyor. İki efendi, bir uşak! Birazdan ortalık karışacak….",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/iki-efendinin-usagi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İki Efendinin Uşağı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bir Yeşilçam Komedisi Carlo Goldoni’nin yüzyılları aşan komedisi, bu kez 1970’lerin İstanbul’unda, Beyoğlu’nun renkli ve hareketli dünyasında hayat buluyor. İki efendi, bir uşak! Birazdan ortalık karışacak….",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/iki-efendinin-usagi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İki Efendinin Uşağı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bir Yeşilçam Komedisi Carlo Goldoni’nin yüzyılları aşan komedisi, bu kez 1970’lerin İstanbul’unda, Beyoğlu’nun renkli ve hareketli dünyasında hayat buluyor. İki efendi, bir uşak! Birazdan ortalık karışacak….",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/iki-efendinin-usagi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İki Efendinin Uşağı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bir Yeşilçam Komedisi Carlo Goldoni’nin yüzyılları aşan komedisi, bu kez 1970’lerin İstanbul’unda, Beyoğlu’nun renkli ve hareketli dünyasında hayat buluyor. İki efendi, bir uşak! Birazdan ortalık karışacak….",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/iki-efendinin-usagi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "İki Efendinin Uşağı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akün Sahnesi",
+    "address": "Atatürk Bulv. No:227 Çankaya/ANKARA"
+   },
+   "performers": [],
+   "description": "Bir Yeşilçam Komedisi Carlo Goldoni’nin yüzyılları aşan komedisi, bu kez 1970’lerin İstanbul’unda, Beyoğlu’nun renkli ve hareketli dünyasında hayat buluyor. İki efendi, bir uşak! Birazdan ortalık karışacak….",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/iki-efendinin-usagi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/iki-efendinin-usagi",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

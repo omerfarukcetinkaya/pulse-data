@@ -1,0 +1,488 @@
+{
+ "schemaVersion": 1,
+ "city": "izmir",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:21:27Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Aliağa Futbol - Arkent Arnavutköy Belediyesi Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Aliağa Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318544",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Menemen FK - Muş SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Menemen İlçe Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318547",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Aliağa Futbol - Seza Çimento Elazığspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Aliağa Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318558",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Menemen FK - Sebat SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Menemen İlçe Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318569",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Aliağa Futbol - Efor Çay Erbaaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-13T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Aliağa Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318579",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Bucaspor 1928 - Eskişehirspor Kulübü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yeni Buca Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319615",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Karşıyaka - 1922 Akşehir SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Alsancak Mustafa Denizli Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319617",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Bucaspor 1928 - Balıkesirspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yeni Buca Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319627",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Karşıyaka - Etimesgut SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Alsancak Mustafa Denizli Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319625",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Gaziemir G.o.g. Spor Yat. - Söke 1970 SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Aziz Kocaoğlu Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319630",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Altay - Karşıyaka",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T19:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Alsancak Mustafa Denizli Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319637",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Karşıyaka - Bursa Yıldırım SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Alsancak Mustafa Denizli Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319643",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Bucaspor 1928 - Etimesgut SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yeni Buca Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319641",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Altay - Bucaspor 1928",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Alsancak Mustafa Denizli Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319651",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Gaziemir G.o.g. Spor Yat. - Karşıyaka",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T19:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Aziz Kocaoğlu Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319652",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Bucaspor 1928 - Bursa Yıldırım SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yeni Buca Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319362",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Karşıyaka - Kepez Spor Futbol",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Alsancak Mustafa Denizli Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319657",
+     "fetchedAt": "2026-12-20T00:21:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:27+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

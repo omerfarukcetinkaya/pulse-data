@@ -1,0 +1,677 @@
+{
+ "schemaVersion": 1,
+ "city": "konya",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-19T21:21:47Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Boğaç Han",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Oğuz beylerinden Dirse Han, çocuğu olmadığı için Bayındır Han’ın düzenlediği şölende kara çadıra yerleştirilir ve bu durum onu derinden üzer. Dirse Han, Dede Korkut’a akıl almaya gider. Sonrasında bir oğlu olur. Dirse Han’ın oğlu büyüyüp cesur bir çocuk olur. Bir gün obaya musallat olan azgın bir boğayı alt ederek büyük bir kahramanlık gösterir. Bu hareketten sonra Dede Korkut ona Boğaç Han unvanını verir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bogac-han-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Boğaç Han",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Oğuz beylerinden Dirse Han, çocuğu olmadığı için Bayındır Han’ın düzenlediği şölende kara çadıra yerleştirilir ve bu durum onu derinden üzer. Dirse Han, Dede Korkut’a akıl almaya gider. Sonrasında bir oğlu olur. Dirse Han’ın oğlu büyüyüp cesur bir çocuk olur. Bir gün obaya musallat olan azgın bir boğayı alt ederek büyük bir kahramanlık gösterir. Bu hareketten sonra Dede Korkut ona Boğaç Han unvanını verir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bogac-han-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Boğaç Han",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Oğuz beylerinden Dirse Han, çocuğu olmadığı için Bayındır Han’ın düzenlediği şölende kara çadıra yerleştirilir ve bu durum onu derinden üzer. Dirse Han, Dede Korkut’a akıl almaya gider. Sonrasında bir oğlu olur. Dirse Han’ın oğlu büyüyüp cesur bir çocuk olur. Bir gün obaya musallat olan azgın bir boğayı alt ederek büyük bir kahramanlık gösterir. Bu hareketten sonra Dede Korkut ona Boğaç Han unvanını verir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bogac-han-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Boğaç Han",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Oğuz beylerinden Dirse Han, çocuğu olmadığı için Bayındır Han’ın düzenlediği şölende kara çadıra yerleştirilir ve bu durum onu derinden üzer. Dirse Han, Dede Korkut’a akıl almaya gider. Sonrasında bir oğlu olur. Dirse Han’ın oğlu büyüyüp cesur bir çocuk olur. Bir gün obaya musallat olan azgın bir boğayı alt ederek büyük bir kahramanlık gösterir. Bu hareketten sonra Dede Korkut ona Boğaç Han unvanını verir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bogac-han-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Boğaç Han",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Oğuz beylerinden Dirse Han, çocuğu olmadığı için Bayındır Han’ın düzenlediği şölende kara çadıra yerleştirilir ve bu durum onu derinden üzer. Dirse Han, Dede Korkut’a akıl almaya gider. Sonrasında bir oğlu olur. Dirse Han’ın oğlu büyüyüp cesur bir çocuk olur. Bir gün obaya musallat olan azgın bir boğayı alt ederek büyük bir kahramanlık gösterir. Bu hareketten sonra Dede Korkut ona Boğaç Han unvanını verir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bogac-han-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Boğaç Han",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Oğuz beylerinden Dirse Han, çocuğu olmadığı için Bayındır Han’ın düzenlediği şölende kara çadıra yerleştirilir ve bu durum onu derinden üzer. Dirse Han, Dede Korkut’a akıl almaya gider. Sonrasında bir oğlu olur. Dirse Han’ın oğlu büyüyüp cesur bir çocuk olur. Bir gün obaya musallat olan azgın bir boğayı alt ederek büyük bir kahramanlık gösterir. Bu hareketten sonra Dede Korkut ona Boğaç Han unvanını verir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bogac-han-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bogac-han",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Esas Misafir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Greg ve eşi Emily, evlerinde Greg’in üniversiteden meslektaşı olan Profesör Stilton’ı ağırladıkları seçkin bir kokteyl daveti düzenler. Bu davet, Greg’in üniversitedeki akademik geleceği için kritik bir eşiktir; çünkü Profesör Stilton’ın vereceği destek, kadro alması anlamına gelmektedir. Ancak gecenin düzeni, davetsiz gelen Greg’in kardeşi Dylan ile bozulur. Hayata karşı fazlasıyla rahat, patavatsız ve kontrolsüz olan Dylan’ın iyi niyetli müdahaleleri, Greg’in titizlikle kurduğu imajı adım adım yerle bir eder. Kısa süre sonra Emily’nin sınır tanımayan, paranoyak ve her durumu felaket…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/esas-misafir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/esas-misafir",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Esas Misafir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Greg ve eşi Emily, evlerinde Greg’in üniversiteden meslektaşı olan Profesör Stilton’ı ağırladıkları seçkin bir kokteyl daveti düzenler. Bu davet, Greg’in üniversitedeki akademik geleceği için kritik bir eşiktir; çünkü Profesör Stilton’ın vereceği destek, kadro alması anlamına gelmektedir. Ancak gecenin düzeni, davetsiz gelen Greg’in kardeşi Dylan ile bozulur. Hayata karşı fazlasıyla rahat, patavatsız ve kontrolsüz olan Dylan’ın iyi niyetli müdahaleleri, Greg’in titizlikle kurduğu imajı adım adım yerle bir eder. Kısa süre sonra Emily’nin sınır tanımayan, paranoyak ve her durumu felaket…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/esas-misafir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/esas-misafir",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Esas Misafir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Greg ve eşi Emily, evlerinde Greg’in üniversiteden meslektaşı olan Profesör Stilton’ı ağırladıkları seçkin bir kokteyl daveti düzenler. Bu davet, Greg’in üniversitedeki akademik geleceği için kritik bir eşiktir; çünkü Profesör Stilton’ın vereceği destek, kadro alması anlamına gelmektedir. Ancak gecenin düzeni, davetsiz gelen Greg’in kardeşi Dylan ile bozulur. Hayata karşı fazlasıyla rahat, patavatsız ve kontrolsüz olan Dylan’ın iyi niyetli müdahaleleri, Greg’in titizlikle kurduğu imajı adım adım yerle bir eder. Kısa süre sonra Emily’nin sınır tanımayan, paranoyak ve her durumu felaket…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/esas-misafir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/esas-misafir",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Esas Misafir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Greg ve eşi Emily, evlerinde Greg’in üniversiteden meslektaşı olan Profesör Stilton’ı ağırladıkları seçkin bir kokteyl daveti düzenler. Bu davet, Greg’in üniversitedeki akademik geleceği için kritik bir eşiktir; çünkü Profesör Stilton’ın vereceği destek, kadro alması anlamına gelmektedir. Ancak gecenin düzeni, davetsiz gelen Greg’in kardeşi Dylan ile bozulur. Hayata karşı fazlasıyla rahat, patavatsız ve kontrolsüz olan Dylan’ın iyi niyetli müdahaleleri, Greg’in titizlikle kurduğu imajı adım adım yerle bir eder. Kısa süre sonra Emily’nin sınır tanımayan, paranoyak ve her durumu felaket…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/esas-misafir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/esas-misafir",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Yastık Adam",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Yastık Adam, totaliter bir rejimde karanlık çocuk öyküleri yazan Katurian adlı bir yazarın, şehirde işlenen gerçek çocuk cinayetleriyle öyküleri arasındaki benzerlikler nedeniyle polis tarafından sorgulanmasını ve zihinsel engelli kardeşiyle paylaştığı trajik geçmişi konu alır. Şiddeti, vicdanı, çocukluk yaralarını ve sanatın sorumluluğunu sorgulayan oyun, beklenmedik yüzleşmelerle seyirciyi gerilim dolu bir dünyanın içine çeker. Çünkü bu dünyada bazen en korkunç hikâye, anlatılmayan değil, gerçeği ortaya çıkaran hikâyedir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yastik-adam-konya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yastik-adam",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Yastık Adam",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Yastık Adam, totaliter bir rejimde karanlık çocuk öyküleri yazan Katurian adlı bir yazarın, şehirde işlenen gerçek çocuk cinayetleriyle öyküleri arasındaki benzerlikler nedeniyle polis tarafından sorgulanmasını ve zihinsel engelli kardeşiyle paylaştığı trajik geçmişi konu alır. Şiddeti, vicdanı, çocukluk yaralarını ve sanatın sorumluluğunu sorgulayan oyun, beklenmedik yüzleşmelerle seyirciyi gerilim dolu bir dünyanın içine çeker. Çünkü bu dünyada bazen en korkunç hikâye, anlatılmayan değil, gerçeği ortaya çıkaran hikâyedir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yastik-adam-konya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yastik-adam",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Yastık Adam",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Yastık Adam, totaliter bir rejimde karanlık çocuk öyküleri yazan Katurian adlı bir yazarın, şehirde işlenen gerçek çocuk cinayetleriyle öyküleri arasındaki benzerlikler nedeniyle polis tarafından sorgulanmasını ve zihinsel engelli kardeşiyle paylaştığı trajik geçmişi konu alır. Şiddeti, vicdanı, çocukluk yaralarını ve sanatın sorumluluğunu sorgulayan oyun, beklenmedik yüzleşmelerle seyirciyi gerilim dolu bir dünyanın içine çeker. Çünkü bu dünyada bazen en korkunç hikâye, anlatılmayan değil, gerçeği ortaya çıkaran hikâyedir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yastik-adam-konya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yastik-adam",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Yastık Adam",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Yastık Adam, totaliter bir rejimde karanlık çocuk öyküleri yazan Katurian adlı bir yazarın, şehirde işlenen gerçek çocuk cinayetleriyle öyküleri arasındaki benzerlikler nedeniyle polis tarafından sorgulanmasını ve zihinsel engelli kardeşiyle paylaştığı trajik geçmişi konu alır. Şiddeti, vicdanı, çocukluk yaralarını ve sanatın sorumluluğunu sorgulayan oyun, beklenmedik yüzleşmelerle seyirciyi gerilim dolu bir dünyanın içine çeker. Çünkü bu dünyada bazen en korkunç hikâye, anlatılmayan değil, gerçeği ortaya çıkaran hikâyedir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yastik-adam-konya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yastik-adam",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Woyzeck",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Georg Büchner’in Woyzeck ’i; yoksulluk, ahlak, toplum, otorite ve bilim tarafından kuşatılmış bir insanın giderek daralan dünyasına bakar. Woyzeck’in emeği, bedeni, itaati, düşünceleri sürekli bir beklentiyle karşı karşıyadır. “Her insan bir uçurumdur aslında başın döner dibine baktığın zaman. .. Büchner’in insan doğasına yönelttiği bu acımasız bakış, burada Woyzeck için bilinçli olarak kurulan bir dünyada insanı tanımlama, biçimlendirme ve kusursuzlaştırma arzusuyla buluşuyor. Daha uyumlu, daha öngörülebilir, daha denetlenebilir bir insan... ideal insan… Bu arayışın vardığı yerde tekinsiz…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/woyzeck-konya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/woyzeck",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Woyzeck",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Georg Büchner’in Woyzeck ’i; yoksulluk, ahlak, toplum, otorite ve bilim tarafından kuşatılmış bir insanın giderek daralan dünyasına bakar. Woyzeck’in emeği, bedeni, itaati, düşünceleri sürekli bir beklentiyle karşı karşıyadır. “Her insan bir uçurumdur aslında başın döner dibine baktığın zaman. .. Büchner’in insan doğasına yönelttiği bu acımasız bakış, burada Woyzeck için bilinçli olarak kurulan bir dünyada insanı tanımlama, biçimlendirme ve kusursuzlaştırma arzusuyla buluşuyor. Daha uyumlu, daha öngörülebilir, daha denetlenebilir bir insan... ideal insan… Bu arayışın vardığı yerde tekinsiz…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/woyzeck-konya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/woyzeck",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Eğlence Dünyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Sirkler Arası Büyük Gösteri Yarışması’na üç gün kalmıştır. Birinciye ödül olarak yeni bir sirk verilecektir. Günler hızla geçip giderken kahramanlarımız Hodi ve Bodi, eski sirklerinde yarışmaya hazırlanmakta ve başarıya ulaşmanın yolunu aramaktadır. Başarılı olmak için yapmaları gereken ise kendilerinin farkına varmaktan geçmektedir. Hodi ve Bodi’nin başarıyı arama yolculuğuna hazır mısınız?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/eglence-dunyasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eglence-dunyasi",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Eğlence Dünyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Sirkler Arası Büyük Gösteri Yarışması’na üç gün kalmıştır. Birinciye ödül olarak yeni bir sirk verilecektir. Günler hızla geçip giderken kahramanlarımız Hodi ve Bodi, eski sirklerinde yarışmaya hazırlanmakta ve başarıya ulaşmanın yolunu aramaktadır. Başarılı olmak için yapmaları gereken ise kendilerinin farkına varmaktan geçmektedir. Hodi ve Bodi’nin başarıyı arama yolculuğuna hazır mısınız?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/eglence-dunyasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eglence-dunyasi",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Eğlence Dünyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konya DT Sahnesi",
+    "address": "Sahibiata Mahallesi Atatürk Caddesi No:45, Meram/Konya"
+   },
+   "performers": [],
+   "description": "Sirkler Arası Büyük Gösteri Yarışması’na üç gün kalmıştır. Birinciye ödül olarak yeni bir sirk verilecektir. Günler hızla geçip giderken kahramanlarımız Hodi ve Bodi, eski sirklerinde yarışmaya hazırlanmakta ve başarıya ulaşmanın yolunu aramaktadır. Başarılı olmak için yapmaları gereken ise kendilerinin farkına varmaktan geçmektedir. Hodi ve Bodi’nin başarıyı arama yolculuğuna hazır mısınız?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/eglence-dunyasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eglence-dunyasi",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "family"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "schemaVersion": 1,
+ "city": "sanliurfa",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:18Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sanliurfa",
+   "title": "Azad Bedran | Şanlıurfa",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "endsAt": "2027-01-16T21:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mehmet Akif İnan Konferans Salonu - Urfa City AVM",
+    "address": "Esentepe, Osmangazi Cd., 63300 Karaköprü /Şanlıurfa",
+    "lat": 37.182027,
+    "lng": 38.804891
+   },
+   "performers": [],
+   "description": "Azad Bedran, 16 Ocak saat 20:00'da Urfa City Kültür Merkezi, Mehmet Akif İnan Konferans ve Sergi Salonu'nda sevenleriyle buluşuyor! Azad Bedran, Şanlıurfa/Siverek'te doğdu. İlkokul ve liseyi Diyarbakır ‘ da bitirdi. Küçük yaştan beri müziğe ilgi duyan Bedran , 10 yaşında Dicle Fırat Kültür Merkezi'nde bağlama ve şan eğitimine başladı Azad Bedran ilk solo Albümü “Réwiyén Şad”ı 2016 yılında yayınladı. 2019 yılında '' Waye Waye “ ve birçok şarkılarıyla Youtube'da milyonlar izlenerek büyük çıkış sağladı. Son olarak “Evîna Azad” albümü dinleyicilerin beğenisine sunuldu. Halen kültürel…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/03122026111508-a.jpg",
+   "priceMin": 600.0,
+   "priceMax": 1500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/azad-bedran-urfa-city-kultur-merkezi-etkinlik-biletleri/14401322",
+     "priceMin": 600.0,
+     "priceMax": 1500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/azad-bedran-urfa-city-kultur-merkezi-etkinlik-biletleri/14401322",
+     "fetchedAt": "2026-12-19T10:18:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:18+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sanliurfa",
+   "title": "Düş Sokağı Sakinleri | Şanlıurfa",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-03T20:00:00+03:00",
+   "endsAt": "2027-02-03T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mehmet Akif İnan Konferans Salonu - Urfa City AVM",
+    "address": "Esentepe, Osmangazi Cd., 63300 Karaköprü /Şanlıurfa",
+    "lat": 37.182027,
+    "lng": 38.804891
+   },
+   "performers": [],
+   "description": "DÜŞ SOKAĞI SAKİNLERİ 25 YIL SONRA GERİ DÖNDÜ! Türk alternatif müziğinin hafızalara kazınan grubu Düş Sokağı Sakinleri, yıllar sonra yeniden sahneye çıkarak dinleyicisiyle buluşuyor. Kendine özgü tarzı ve duygusal şarkılarıyla bir döneme damga vuran grup, unutulmaz bir konser için geri dönüyor. Bayhan Müzik organizasyonuyla gerçekleşecek bu özel konser, 03 Şubat 2027 Çarşamba akşamı Şanlıurfa Urfa City AVM Mehmet Akif İnan Konferans Salonu'nda müzikseverlerle buluşacak. “Sevdan Bir Ateş”, “Hüzün Kovan Kuşu”, “Veremem Sana Acımı”, “Gayret Et Güzelim” gibi hafızalara kazınan eserleriyle Düş…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/23112026163158-dss.jpg",
+   "priceMin": 1000.0,
+   "priceMax": 1500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/dus-sokagi-sakinleri-sanliurfa-mehmet-akif-inan-konferans-salonu/14228319",
+     "priceMin": 1000.0,
+     "priceMax": 1500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/dus-sokagi-sakinleri-sanliurfa-mehmet-akif-inan-konferans-salonu/14228319",
+     "fetchedAt": "2026-12-19T10:18:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:18+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

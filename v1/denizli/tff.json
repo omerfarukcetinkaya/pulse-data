@@ -1,0 +1,152 @@
+{
+ "schemaVersion": 1,
+ "city": "denizli",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:21:02Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "denizli",
+   "title": "Denizli İdmanyurdu 1959 SK - Altay",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Denizli Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319623",
+     "fetchedAt": "2026-12-20T00:21:02+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:02+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "denizli",
+   "title": "Denizli İdmanyurdu 1959 SK - Gaziemir G.o.g. Spor Yat.",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Denizli Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319640",
+     "fetchedAt": "2026-12-20T00:21:02+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:02+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "denizli",
+   "title": "Denizli İdmanyurdu 1959 SK - Eskişehir Anadolu Spor Faaliyetleri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Denizli Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319659",
+     "fetchedAt": "2026-12-20T00:21:02+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:02+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "denizli",
+   "title": "Horozkent SK - Gazikentspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akköy Futbol Sahası"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 1. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=350176",
+     "fetchedAt": "2026-12-20T00:21:02+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:02+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "denizli",
+   "title": "Denizli Sultanlar Spor - 7 Eylül Gençlik Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kredi Yurtlar Sahası"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374955",
+     "fetchedAt": "2026-12-20T00:21:02+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:02+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

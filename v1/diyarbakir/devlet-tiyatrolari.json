@@ -1,0 +1,747 @@
+{
+ "schemaVersion": 1,
+ "city": "diyarbakir",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-19T21:21:03Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Palyaço Bar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Bir zamanlar başarılı bir palyaço olan Mutlu Mahoney palyaçoluğu bırakıp polis olmaya karar verir. Ancak kardeşi Timmy öldürülür ve Mutlu Mahoney kardeşinin cinayetini çözmek için palyaço barına geri döner. Ve böylece aksiyon, macera dolu serüven başlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/palyaco-bar-diyarbakir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/palyaco-bar",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Palyaço Bar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Bir zamanlar başarılı bir palyaço olan Mutlu Mahoney palyaçoluğu bırakıp polis olmaya karar verir. Ancak kardeşi Timmy öldürülür ve Mutlu Mahoney kardeşinin cinayetini çözmek için palyaço barına geri döner. Ve böylece aksiyon, macera dolu serüven başlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/palyaco-bar-diyarbakir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/palyaco-bar",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Palyaço Bar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Bir zamanlar başarılı bir palyaço olan Mutlu Mahoney palyaçoluğu bırakıp polis olmaya karar verir. Ancak kardeşi Timmy öldürülür ve Mutlu Mahoney kardeşinin cinayetini çözmek için palyaço barına geri döner. Ve böylece aksiyon, macera dolu serüven başlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/palyaco-bar-diyarbakir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/palyaco-bar",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Palyaço Bar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Bir zamanlar başarılı bir palyaço olan Mutlu Mahoney palyaçoluğu bırakıp polis olmaya karar verir. Ancak kardeşi Timmy öldürülür ve Mutlu Mahoney kardeşinin cinayetini çözmek için palyaço barına geri döner. Ve böylece aksiyon, macera dolu serüven başlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/palyaco-bar-diyarbakir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/palyaco-bar",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Gün Eksilmesin Penceremden",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Cahit Sıtkı Tarancı’nın doğumundan, Viyana’da öldüğü güne kadar kendi yazdığı anılardan ve şiirlerden oluşan yaşam serüveni; aşkları, arkadaşları, sevdikleri, yakınları, gittiği okullar, ülkeler şehirler, hayal kırıklıkları, sevinçleri, üzüntüleri, kısacası onu şair yapan yaşam hikayesi ve şiirleri ile tiyatro sahnesinde hayat buluyor....",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gun-eksilmesin-penceremden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Gün Eksilmesin Penceremden",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Cahit Sıtkı Tarancı’nın doğumundan, Viyana’da öldüğü güne kadar kendi yazdığı anılardan ve şiirlerden oluşan yaşam serüveni; aşkları, arkadaşları, sevdikleri, yakınları, gittiği okullar, ülkeler şehirler, hayal kırıklıkları, sevinçleri, üzüntüleri, kısacası onu şair yapan yaşam hikayesi ve şiirleri ile tiyatro sahnesinde hayat buluyor....",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gun-eksilmesin-penceremden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Gün Eksilmesin Penceremden",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Cahit Sıtkı Tarancı’nın doğumundan, Viyana’da öldüğü güne kadar kendi yazdığı anılardan ve şiirlerden oluşan yaşam serüveni; aşkları, arkadaşları, sevdikleri, yakınları, gittiği okullar, ülkeler şehirler, hayal kırıklıkları, sevinçleri, üzüntüleri, kısacası onu şair yapan yaşam hikayesi ve şiirleri ile tiyatro sahnesinde hayat buluyor....",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gun-eksilmesin-penceremden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Gün Eksilmesin Penceremden",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Cahit Sıtkı Tarancı’nın doğumundan, Viyana’da öldüğü güne kadar kendi yazdığı anılardan ve şiirlerden oluşan yaşam serüveni; aşkları, arkadaşları, sevdikleri, yakınları, gittiği okullar, ülkeler şehirler, hayal kırıklıkları, sevinçleri, üzüntüleri, kısacası onu şair yapan yaşam hikayesi ve şiirleri ile tiyatro sahnesinde hayat buluyor....",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gun-eksilmesin-penceremden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Gün Eksilmesin Penceremden",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Oda Tiyatrosu Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Cahit Sıtkı Tarancı’nın doğumundan, Viyana’da öldüğü güne kadar kendi yazdığı anılardan ve şiirlerden oluşan yaşam serüveni; aşkları, arkadaşları, sevdikleri, yakınları, gittiği okullar, ülkeler şehirler, hayal kırıklıkları, sevinçleri, üzüntüleri, kısacası onu şair yapan yaşam hikayesi ve şiirleri ile tiyatro sahnesinde hayat buluyor....",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gun-eksilmesin-penceremden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Gizli Bahçe'nin Bezelyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayapınar Kültür Merkezi Fuaye",
+    "address": "Peyas Mahallesi, Belediye Caddesi No:3, 21070 Kayapınar/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Gizli Bahçe’nin Bezelyesi, 3-6 yaş çocuklara özel interaktif anlatım biçimiyle, ormanın ünlü aşçısı Bay Bezelye’nin sevdiği işi yaparken yaşadığı maceraları konu ediniyor. Sizce ona neden herkes Bay Bezelye diye sesleniyor olabilir çocuklar? Hadi gelin hep birlikte bu hikâyeyi, onun lezzetli yemeklerinin tadına bakmak için yanımıza gelen Flamingo’dan dinleyelim!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gizli-bahcenin-bezelyesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gizli-bahcenin-bezelyesi",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Gizli Bahçe'nin Bezelyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayapınar Kültür Merkezi Fuaye",
+    "address": "Peyas Mahallesi, Belediye Caddesi No:3, 21070 Kayapınar/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Gizli Bahçe’nin Bezelyesi, 3-6 yaş çocuklara özel interaktif anlatım biçimiyle, ormanın ünlü aşçısı Bay Bezelye’nin sevdiği işi yaparken yaşadığı maceraları konu ediniyor. Sizce ona neden herkes Bay Bezelye diye sesleniyor olabilir çocuklar? Hadi gelin hep birlikte bu hikâyeyi, onun lezzetli yemeklerinin tadına bakmak için yanımıza gelen Flamingo’dan dinleyelim!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gizli-bahcenin-bezelyesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gizli-bahcenin-bezelyesi",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Gizli Bahçe'nin Bezelyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayapınar Kültür Merkezi Fuaye",
+    "address": "Peyas Mahallesi, Belediye Caddesi No:3, 21070 Kayapınar/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Gizli Bahçe’nin Bezelyesi, 3-6 yaş çocuklara özel interaktif anlatım biçimiyle, ormanın ünlü aşçısı Bay Bezelye’nin sevdiği işi yaparken yaşadığı maceraları konu ediniyor. Sizce ona neden herkes Bay Bezelye diye sesleniyor olabilir çocuklar? Hadi gelin hep birlikte bu hikâyeyi, onun lezzetli yemeklerinin tadına bakmak için yanımıza gelen Flamingo’dan dinleyelim!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gizli-bahcenin-bezelyesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gizli-bahcenin-bezelyesi",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Nalınlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Aşk, çıkar, kıskançlık, miras ve dedikodunun birbirine karıştığı Nalınlar, gülümsetirken düşündüren; köyün küçük dünyasından insan ilişkilerinin büyük meselelerine bakan Yeşilçam filmleri tadında kahkaha dolu bir komedi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nalinlar",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Nalınlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Aşk, çıkar, kıskançlık, miras ve dedikodunun birbirine karıştığı Nalınlar, gülümsetirken düşündüren; köyün küçük dünyasından insan ilişkilerinin büyük meselelerine bakan Yeşilçam filmleri tadında kahkaha dolu bir komedi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nalinlar",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Nalınlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Aşk, çıkar, kıskançlık, miras ve dedikodunun birbirine karıştığı Nalınlar, gülümsetirken düşündüren; köyün küçük dünyasından insan ilişkilerinin büyük meselelerine bakan Yeşilçam filmleri tadında kahkaha dolu bir komedi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nalinlar",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Nalınlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Aşk, çıkar, kıskançlık, miras ve dedikodunun birbirine karıştığı Nalınlar, gülümsetirken düşündüren; köyün küçük dünyasından insan ilişkilerinin büyük meselelerine bakan Yeşilçam filmleri tadında kahkaha dolu bir komedi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nalinlar",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Nalınlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cahit Sıtkı Tarancı Kültür Merkezi Orhan Asena Sahnesi",
+    "address": "İnaloğlu Caddesi, Cahit Sıtkı Tarancı Kültür Sanat Merkezi, Yenişehir/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Aşk, çıkar, kıskançlık, miras ve dedikodunun birbirine karıştığı Nalınlar, gülümsetirken düşündüren; köyün küçük dünyasından insan ilişkilerinin büyük meselelerine bakan Yeşilçam filmleri tadında kahkaha dolu bir komedi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nalinlar",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nalinlar",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Bisiklet Orkestrası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayapınar Kültür Merkezi Sahnesi",
+    "address": "Peyas Mahallesi, Belediye Caddesi No:3, 21070 Kayapınar/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Murat, Mete ve Rüzgar’ın okul gösterisine sadece 15 gün kalmıştır ama henüz şarkıları bile yoktur! Tam ne yapacaklarını düşünürken bisikletçi Çetin’in dükkanında ilginç bir keşif yaparlar: Bisiklet parçalarından müzik yapmak! Bir zamanlar müzisyen olan Çetin’inde katılmasıyla komik ve heyecanlı bir macera başlar. Peki kaybolan korna, yırtılan trampet ve sahne korkusuna rağmen çocuklar gösteride başarılı olabilecek mi? Unutmayın, bazen en güzel müzik hiç beklemediğimiz yerden çıkar!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bisiklet-orkestrasi-diyarbakir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bisiklet-orkestrasi",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Bisiklet Orkestrası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayapınar Kültür Merkezi Sahnesi",
+    "address": "Peyas Mahallesi, Belediye Caddesi No:3, 21070 Kayapınar/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Murat, Mete ve Rüzgar’ın okul gösterisine sadece 15 gün kalmıştır ama henüz şarkıları bile yoktur! Tam ne yapacaklarını düşünürken bisikletçi Çetin’in dükkanında ilginç bir keşif yaparlar: Bisiklet parçalarından müzik yapmak! Bir zamanlar müzisyen olan Çetin’inde katılmasıyla komik ve heyecanlı bir macera başlar. Peki kaybolan korna, yırtılan trampet ve sahne korkusuna rağmen çocuklar gösteride başarılı olabilecek mi? Unutmayın, bazen en güzel müzik hiç beklemediğimiz yerden çıkar!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bisiklet-orkestrasi-diyarbakir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bisiklet-orkestrasi",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Bisiklet Orkestrası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayapınar Kültür Merkezi Sahnesi",
+    "address": "Peyas Mahallesi, Belediye Caddesi No:3, 21070 Kayapınar/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Murat, Mete ve Rüzgar’ın okul gösterisine sadece 15 gün kalmıştır ama henüz şarkıları bile yoktur! Tam ne yapacaklarını düşünürken bisikletçi Çetin’in dükkanında ilginç bir keşif yaparlar: Bisiklet parçalarından müzik yapmak! Bir zamanlar müzisyen olan Çetin’inde katılmasıyla komik ve heyecanlı bir macera başlar. Peki kaybolan korna, yırtılan trampet ve sahne korkusuna rağmen çocuklar gösteride başarılı olabilecek mi? Unutmayın, bazen en güzel müzik hiç beklemediğimiz yerden çıkar!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bisiklet-orkestrasi-diyarbakir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bisiklet-orkestrasi",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Bisiklet Orkestrası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayapınar Kültür Merkezi Sahnesi",
+    "address": "Peyas Mahallesi, Belediye Caddesi No:3, 21070 Kayapınar/Diyarbakır"
+   },
+   "performers": [],
+   "description": "Murat, Mete ve Rüzgar’ın okul gösterisine sadece 15 gün kalmıştır ama henüz şarkıları bile yoktur! Tam ne yapacaklarını düşünürken bisikletçi Çetin’in dükkanında ilginç bir keşif yaparlar: Bisiklet parçalarından müzik yapmak! Bir zamanlar müzisyen olan Çetin’inde katılmasıyla komik ve heyecanlı bir macera başlar. Peki kaybolan korna, yırtılan trampet ve sahne korkusuna rağmen çocuklar gösteride başarılı olabilecek mi? Unutmayın, bazen en güzel müzik hiç beklemediğimiz yerden çıkar!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bisiklet-orkestrasi-diyarbakir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bisiklet-orkestrasi",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "family"
+  }
+ ]
+}

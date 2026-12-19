@@ -1,0 +1,457 @@
+{
+ "schemaVersion": 1,
+ "city": "samsun",
+ "source": "Devlet Opera ve Balesi",
+ "generatedAt": "2026-12-19T21:22:09Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1479/afis/internet_sitesi_-findikkiran.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147331&Signature=XRw300PE81spjw%2Bbs3xf6a4KJMI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-1479",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "PİNOKYO",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3177/afis/internet_sitesi_afis_formu-ornek.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147331&Signature=WpBoFIBwfCOmFgoDIIzW5RYW8FY%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/pinokyo-3177",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "PİNOKYO",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3177/afis/internet_sitesi_afis_formu-ornek.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147331&Signature=WpBoFIBwfCOmFgoDIIzW5RYW8FY%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/pinokyo-3177",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "YENİ YIL KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/659/afis/whatsapp_image_2026-12-12_at_14.47.12.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147332&Signature=169bFlarE7sZnyH0eWNU6suZRDI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/yeni-yil-konseri-659",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "YENİ YIL KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/659/afis/whatsapp_image_2026-12-12_at_14.47.12.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147332&Signature=169bFlarE7sZnyH0eWNU6suZRDI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/yeni-yil-konseri-659",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "HANIM OLAN HİZMETÇİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ZEHRA YILDIZ SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3306/afis/img-20260311-wa0001.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147333&Signature=61hLZZPmFpsTGuz9xmbf%2B3gte3U%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/hanim-olan-hizmetci-3306",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1479/afis/internet_sitesi_-findikkiran.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147331&Signature=XRw300PE81spjw%2Bbs3xf6a4KJMI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-1479",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-11T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1479/afis/internet_sitesi_-findikkiran.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147331&Signature=XRw300PE81spjw%2Bbs3xf6a4KJMI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-1479",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "LA BOHEME (2026)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3402/afis/internet_sitesi_afis_formu-ornek.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147334&Signature=HPH8X5w6DBwCpgAxd4JpJtjDSC8%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/la-boheme-2026-3402",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "LA BOHEME (2026)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-18T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3402/afis/internet_sitesi_afis_formu-ornek.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147334&Signature=HPH8X5w6DBwCpgAxd4JpJtjDSC8%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/la-boheme-2026-3402",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "SİHİRBAZ OZ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ZEHRA YILDIZ SALONU"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/sihirbaz-oz-661",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "SİHİRBAZ OZ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ZEHRA YILDIZ SALONU"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/sihirbaz-oz-661",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1479/afis/internet_sitesi_-findikkiran.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147331&Signature=XRw300PE81spjw%2Bbs3xf6a4KJMI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-1479",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1479/afis/internet_sitesi_-findikkiran.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147331&Signature=XRw300PE81spjw%2Bbs3xf6a4KJMI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-1479",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "SİHİRBAZ OZ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ZEHRA YILDIZ SALONU"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/sihirbaz-oz-661",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AYDIN GÜN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1479/afis/internet_sitesi_-findikkiran.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147331&Signature=XRw300PE81spjw%2Bbs3xf6a4KJMI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-1479",
+     "fetchedAt": "2026-12-20T00:22:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:09+03:00",
+   "categoryHint": "classical"
+  }
+ ]
+}

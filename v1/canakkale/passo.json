@@ -1,0 +1,234 @@
+{
+ "schemaVersion": 1,
+ "city": "canakkale",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:47Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "canakkale",
+   "title": "7 Kocalı Hürmüz | Çanakkale",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "endsAt": "2026-12-25T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çomü İçdaş Kongre Merkezi",
+    "address": "Barbaros Mahallesi, No:, Çanakkale - İzmir Asfaltı No:78, 17020",
+    "lat": 40.1249246,
+    "lng": 26.418859
+   },
+   "performers": [],
+   "description": "7 Kocalı Hürmüz tiyatro oyunu , Şek organizasyonuyla 25 Aralık 2026 Cuma akşamı İçdaş Kongre Merkezi sahnesi'nde. 7 Kocalı Hürmüz tiyatro biletleri Passo’da satışta.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11112026181532-7kocalihurmuz_1920x1080.jpg",
+   "priceMin": 1350.0,
+   "priceMax": 5850.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-comu-icdas-kongre-merkezi-canakkale-biletleri/14031323",
+     "priceMin": 1350.0,
+     "priceMax": 5850.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-comu-icdas-kongre-merkezi-canakkale-biletleri/14031323",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "canakkale",
+   "title": "Seninle Evlenir miyim? | Çanakkale",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "endsAt": "2027-01-08T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Turhan Mildon Kültür ve Sanat Merkezi - Çanakkale",
+    "address": "Cumhuriyet, Sahil Yolu Cd., 17110 Kepez/Çanakkale Merkez/Çanakkale",
+    "lat": 40.099433,
+    "lng": 26.3869608
+   },
+   "performers": [],
+   "description": "Haldun Dormen süpervizörlüğünde uzun yıllar sahnelenen ödüllü komedi sahnede. Melda Gür ve Barbaros Uzunöner’in rol aldığı mizah dozu yüksek komedi. Tanışma, sevgili olma, evlenme kararı alma, düğün hazırlıkları, düğün, evlilik hayatı gibi konuların işlendiği bir ilişkiler komedisi. Türkiye’nin en çok sahnelenen oyunlarından biri olan SENİNLE EVLENİR MİYİM? güldürmeye devam ediyor. FREUD’UN İNSANLARI, ETİK ALKOL, BOŞANMA TEKLİFİ oyunlarının yazarı Barbaros Uzunöner’in yazıp yönettiği oyun, sahneleniş tarzı ve kurgusu ile çok eğlendiriyor. “Çok güzel yazılmış, harika bir komedi. Herkesin…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22112026153703-seninle-evlenirmiyim-tiyatro-bileti-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-turhan-mildon-kultur-sanat-merkezi-canakkale-passo/14205321",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-turhan-mildon-kultur-sanat-merkezi-canakkale-passo/14205321",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "canakkale",
+   "title": "Baba | Çanakkale",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T20:00:00+03:00",
+   "endsAt": "2027-01-10T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çanakkale Belediyesi Kültür Merkezi"
+   },
+   "performers": [],
+   "description": "Baba (Tek perde) Zamanın akışı giderek çözülürken, hafızanın ince çizgileri silikleşti; tanıdık yüzler yabancılaştı; bildik olanın sınırları kayboldu. Gerçek ile hayal, dün ile bugün, baba kız arasındaki bağın içinde eriyip birbirine karıştı. \"Baba\", hatırlamanın ve unutmanın arasında salınan bu yolculuğa dair bir deneyim sunarak zamanın karşısında insan olmanın anlamını yeniden düşündürüyor. 12 yaş ve üzeri seyirciler için uygundur. Orijinal Adı: Le Père Yazan: Florian Zeller Çeviren: Ezgi Coşkun Yöneten: Muharrem Özcan Dekor Tasarımı: Kerem Çetinel Kostüm Tasarımı: Makbule Mercan Hareket…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/02102026155130-babapasso.jpg",
+   "priceMin": 3360.0,
+   "priceMax": 3360.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "sold_out",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-canakkale-belediyesi-kultur-merkezi/13351319",
+     "priceMin": 3360.0,
+     "priceMax": 3360.0,
+     "currency": "TRY",
+     "soldOut": true
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-canakkale-belediyesi-kultur-merkezi/13351319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "canakkale",
+   "title": "Salih Bademci Sesler | Çanakkale",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-27T20:30:00+03:00",
+   "endsAt": "2027-01-27T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çomü İçdaş Kongre Merkezi",
+    "address": "Barbaros Mahallesi, No:, Çanakkale - İzmir Asfaltı No:78, 17020",
+    "lat": 40.1249246,
+    "lng": 26.418859
+   },
+   "performers": [],
+   "description": "Salih Bademci’den “Sesler” başlıyor! Tek kişilik muhteşem bir performans sezon boyunca izleyici karşısında. Hafızanıza kaydettiğiniz, unutamadığınız ilk sesi hatırlıyor musunuz? Koku gibidir ses… Hafızası vardır. Evet sesin hafızası vardır. Ağlamak, gülmek, hıçkırmak, kahkaha atmak, bağırmak veya susmak! Sessizlikte çok güçlü bir sestir aslında. Kendi içinde bir çığlıktır hatta, sen yeter ki duymayı bil. Geçmiş, şimdi ve gelecekteki binlerce, onbirlerce sesi sadece duymayı bil. Salih Bademci’nin tek kişilik performansının 3 Nisan’da prömiyer yapacağı oyun, yılın en iddialı oyunları arasında…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/02122026171005-1920x1080_copy.jpg",
+   "priceMin": 850.0,
+   "priceMax": 1800.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/salih-bademci-sesler-comu-icdas-kongre-merkezi-canakkale-biletleri/14371320",
+     "priceMin": 850.0,
+     "priceMax": 1800.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/salih-bademci-sesler-comu-icdas-kongre-merkezi-canakkale-biletleri/14371320",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "canakkale",
+   "title": "Kirli Sepeti | Çanakkale",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-19T21:00:00+03:00",
+   "endsAt": "2027-02-19T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çomü İçdaş Kongre Merkezi",
+    "address": "Barbaros Mahallesi, No:, Çanakkale - İzmir Asfaltı No:78, 17020",
+    "lat": 40.1249246,
+    "lng": 26.418859
+   },
+   "performers": [],
+   "description": "Kirli Sepeti Bugüne kadar onlarca filmde, dizide ve skeçte yüzlerce karaktere hayat verdiler. Ama şimdi sahne onların! Kendi hikayelerini anlatacaklar... Üstelik bugüne kadar kimseye anlatmadıkları, en ‘gerzek’ ama bir o kadar gerçek anılarını canlandıracaklar. Kirli sepeti açıldığında kahkahalar havada uçuşacak. Eğer bu sırların döküldüğü anı kaçırmak istemiyorsan, yerini al. Kirli sepeti gerzek hikayelerden uyarlanmıştır. Biletleri Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/26112026135920-1920x1080_kirli_sepeti.jpg",
+   "priceMin": 850.0,
+   "priceMax": 1800.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kirli-sepeti-comu-icdas-kongre-merkezi-canakkale-biletleri/14274322",
+     "priceMin": 850.0,
+     "priceMax": 1800.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kirli-sepeti-comu-icdas-kongre-merkezi-canakkale-biletleri/14274322",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

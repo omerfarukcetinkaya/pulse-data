@@ -1,0 +1,502 @@
+{
+ "schemaVersion": 1,
+ "city": "kayseri",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-19T21:21:41Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Ağustos Parkı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri DT Fuaye",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Filozof Çocuklar Projesi bünyesinde kaleme alınan Ağustos Parkı oyunu, okul öncesi çocuklar ile birlikte Ağustos Böceği ve Karınca masalını interaktif olarak yeniden düşünmeye davet ediyor! Orhan M. Arıburnu’nun o ünlü şiirinde de ifade ettiği gibi: “Karıncalar atlara binmiş Arılar bal yapıyor kovanda Bir sağır dünya üzeri Herkes kendi avında Sen sadece şiir yaz Aziz böcek, Ağustosböceği”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/agustos-parki-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/agustos-parki",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Yanlış Pencere",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Akşamüstü kahvemizi yudumlarken penceremizden manzarayı seyretmeyi hepimiz severiz… ama… seyrettiğimiz manzara komşularımızın evleriyse… ve… o evlerden birinde hiç de tekin olmayan olaylar oluyorsa… başımıza neler gelir acaba?! Billy Van Zandt ve Jane Milmore’un Alfred Hitchcook’un “Arka Pencere” filminden ilham alarak yazdıkları ve pek çok Hitchcook filmine atıfta bulunan bu polisiye komediyle bizden de Hitchcook’a sonsuz sevgiler… saygılar… ve… dahası…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yanlis-pencere-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yanlis-pencere",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Yanlış Pencere",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Akşamüstü kahvemizi yudumlarken penceremizden manzarayı seyretmeyi hepimiz severiz… ama… seyrettiğimiz manzara komşularımızın evleriyse… ve… o evlerden birinde hiç de tekin olmayan olaylar oluyorsa… başımıza neler gelir acaba?! Billy Van Zandt ve Jane Milmore’un Alfred Hitchcook’un “Arka Pencere” filminden ilham alarak yazdıkları ve pek çok Hitchcook filmine atıfta bulunan bu polisiye komediyle bizden de Hitchcook’a sonsuz sevgiler… saygılar… ve… dahası…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yanlis-pencere-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yanlis-pencere",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Yanlış Pencere",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Akşamüstü kahvemizi yudumlarken penceremizden manzarayı seyretmeyi hepimiz severiz… ama… seyrettiğimiz manzara komşularımızın evleriyse… ve… o evlerden birinde hiç de tekin olmayan olaylar oluyorsa… başımıza neler gelir acaba?! Billy Van Zandt ve Jane Milmore’un Alfred Hitchcook’un “Arka Pencere” filminden ilham alarak yazdıkları ve pek çok Hitchcook filmine atıfta bulunan bu polisiye komediyle bizden de Hitchcook’a sonsuz sevgiler… saygılar… ve… dahası…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yanlis-pencere-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yanlis-pencere",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Yanlış Pencere",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Akşamüstü kahvemizi yudumlarken penceremizden manzarayı seyretmeyi hepimiz severiz… ama… seyrettiğimiz manzara komşularımızın evleriyse… ve… o evlerden birinde hiç de tekin olmayan olaylar oluyorsa… başımıza neler gelir acaba?! Billy Van Zandt ve Jane Milmore’un Alfred Hitchcook’un “Arka Pencere” filminden ilham alarak yazdıkları ve pek çok Hitchcook filmine atıfta bulunan bu polisiye komediyle bizden de Hitchcook’a sonsuz sevgiler… saygılar… ve… dahası…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yanlis-pencere-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yanlis-pencere",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Yanlış Pencere",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Akşamüstü kahvemizi yudumlarken penceremizden manzarayı seyretmeyi hepimiz severiz… ama… seyrettiğimiz manzara komşularımızın evleriyse… ve… o evlerden birinde hiç de tekin olmayan olaylar oluyorsa… başımıza neler gelir acaba?! Billy Van Zandt ve Jane Milmore’un Alfred Hitchcook’un “Arka Pencere” filminden ilham alarak yazdıkları ve pek çok Hitchcook filmine atıfta bulunan bu polisiye komediyle bizden de Hitchcook’a sonsuz sevgiler… saygılar… ve… dahası…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yanlis-pencere-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yanlis-pencere",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Yanlış Pencere",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Akşamüstü kahvemizi yudumlarken penceremizden manzarayı seyretmeyi hepimiz severiz… ama… seyrettiğimiz manzara komşularımızın evleriyse… ve… o evlerden birinde hiç de tekin olmayan olaylar oluyorsa… başımıza neler gelir acaba?! Billy Van Zandt ve Jane Milmore’un Alfred Hitchcook’un “Arka Pencere” filminden ilham alarak yazdıkları ve pek çok Hitchcook filmine atıfta bulunan bu polisiye komediyle bizden de Hitchcook’a sonsuz sevgiler… saygılar… ve… dahası…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yanlis-pencere-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yanlis-pencere",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Kayıp Renkler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Dünyanın renklere, renklerin de birbirine ihtiyacı var. Ama Çılgın Profesör renk özlerini alıp sadece kendi dünyası renkli olsun ister. Renkler ise özlerini geri almak için hep birlikte maceralı bir yolculuğa çıkar. Bakalım kayıp renkler, dünyalarını tekrar renklendirebilecekler mi?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/kayip-renkler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kayip-renkler",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Kafesten Bir Kuş Uçtu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Denedim… Hiç olmazsa denedim.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Kafesten Bir Kuş Uçtu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Denedim… Hiç olmazsa denedim.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Kafesten Bir Kuş Uçtu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Denedim… Hiç olmazsa denedim.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Kafesten Bir Kuş Uçtu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Denedim… Hiç olmazsa denedim.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Kafesten Bir Kuş Uçtu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Denedim… Hiç olmazsa denedim.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Kafesten Bir Kuş Uçtu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi",
+    "address": "Sahabiye Mahallesi, İstasyon Caddesi No:22/A, Kocasinan/Kayseri"
+   },
+   "performers": [],
+   "description": "Denedim… Hiç olmazsa denedim.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

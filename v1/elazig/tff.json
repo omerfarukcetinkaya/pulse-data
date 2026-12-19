@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "city": "elazig",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:21:06Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "elazig",
+   "title": "Seza Çimento Elazığspor - Adana Demirspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Elazığ Atatürk Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318550",
+     "fetchedAt": "2026-12-20T00:21:06+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:06+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "elazig",
+   "title": "Seza Çimento Elazığspor - Güzide Gebze SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Elazığ Atatürk Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318572",
+     "fetchedAt": "2026-12-20T00:21:06+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:06+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

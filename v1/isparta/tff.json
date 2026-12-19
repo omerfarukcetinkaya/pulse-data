@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "city": "isparta",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:21:16Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "isparta",
+   "title": "Isbaş Isparta 32 SK - Aliağa Futbol",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Isparta Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318549",
+     "fetchedAt": "2026-12-20T00:21:16+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:16+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "isparta",
+   "title": "Isbaş Isparta 32 SK - Çorlu Spor 1947",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Isparta Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318573",
+     "fetchedAt": "2026-12-20T00:21:16+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:16+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "schemaVersion": 1,
+ "city": "bursa",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:20:58Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bursaspor - Mısırlıcomtr Fatih Karagümrük",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Atatürk Spor Kompleksi Matlı Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318301",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bursaspor - Metro Holding Kayserispor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Atatürk Spor Kompleksi Matlı Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318313",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bursaspor - Manisa FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-14T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Atatürk Spor Kompleksi Matlı Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318336",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "İnegöl Kafkas SK - Efor Çay Erbaaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İbrahim Yazıcı Nilüfer Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318536",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "İnegöl Kafkas SK - Menemen FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İnegöl İlçe Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318541",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "İnegöl Kafkas SK - 68 Aksaray Belediye Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İnegöl İlçe Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318563",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Sultan Su İnegölspor - Serik Spor Futbol",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İnegöl İlçe Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318848",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Karacabey Belediye Spor - Sultan Su İnegölspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karacabey M.fehmi Gerçeker Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318856",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Karacabey Belediye Spor - Fethiyespor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-13T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karacabey M.fehmi Gerçeker Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318873",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Sultan Su İnegölspor - Mke Ankaragücü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-14T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İnegöl İlçe Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318872",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Gemlik Sümerbey Futbol Spor - 1922 Akşehir SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Gemlik Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319626",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bursa Yıldırım SK - Denizli İdmanyurdu 1959 SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Minareli Çavuş Spor Tesisleri"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319634",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Gemlik Sümerbey Futbol Spor - Altay",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Gemlik Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319644",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bursa Yıldırım SK - Gemlik Sümerbey Futbol Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Minareli Çavuş Spor Tesisleri"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319648",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Gemlik Sümerbey Futbol Spor - Gaziemir G.o.g. Spor Yat.",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Gemlik Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319661",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bursa Soğanlı Spor - Eskişehirspor Kulübü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Gülbahçe Spor Sahası"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374921",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bursa Soğanlı Spor - Tekirdağ Gençlik Ve SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Gülbahçe Spor Sahası"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374930",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

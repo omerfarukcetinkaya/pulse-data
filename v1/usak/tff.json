@@ -1,0 +1,152 @@
+{
+ "schemaVersion": 1,
+ "city": "usak",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:22:27Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "usak",
+   "title": "Uşak Spor - Bigaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Uşak 1 Eylül"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319629",
+     "fetchedAt": "2026-12-20T00:22:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "usak",
+   "title": "Uşak Spor - Balıkesirspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Uşak 1 Eylül"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319645",
+     "fetchedAt": "2026-12-20T00:22:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "usak",
+   "title": "Uşak Spor - Etimesgut SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Uşak 1 Eylül"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319364",
+     "fetchedAt": "2026-12-20T00:22:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "usak",
+   "title": "Uşak 64 Belediye Gençlik Spor - Akıncılar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Uşak Altyapı Tesisleri"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374956",
+     "fetchedAt": "2026-12-20T00:22:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "usak",
+   "title": "Uşak 64 Belediye Gençlik Spor - Denizli Sultanlar Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Uşak Altyapı Tesisleri"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374959",
+     "fetchedAt": "2026-12-20T00:22:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:27+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

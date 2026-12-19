@@ -1,0 +1,236 @@
+{
+ "schemaVersion": 1,
+ "city": "mardin",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:21:51Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Mardin 1969 Spor - Orfa Yapı Pendikspor Futbol",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T17:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "21 Kasım Şehir Std."
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318278",
+     "fetchedAt": "2026-12-20T00:21:51+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:51+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Mardin 1969 Spor - Boluspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "21 Kasım Şehir Std."
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318306",
+     "fetchedAt": "2026-12-20T00:21:51+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:51+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Mardin 1969 Spor - Ekenler Beton Sivasspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "21 Kasım Şehir Std."
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318328",
+     "fetchedAt": "2026-12-20T00:21:51+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:51+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Mardin 1969 Spor - Alagöz Holding Iğdır FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-17T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "21 Kasım Şehir Std."
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318340",
+     "fetchedAt": "2026-12-20T00:21:51+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:51+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Eti Gübre Mazıdağı Fosfat Spor - Açıkalın Erciyes 38 Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kızıltepe İlçe"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319931",
+     "fetchedAt": "2026-12-20T00:21:51+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:51+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Eti Gübre Mazıdağı Fosfat Spor - Yeni Mersin İdmanyurdu Futbol",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kızıltepe İlçe"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319939",
+     "fetchedAt": "2026-12-20T00:21:51+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:51+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Eti Gübre Mazıdağı Fosfat Spor - Kırıkkale FK SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kızıltepe İlçe"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319958",
+     "fetchedAt": "2026-12-20T00:21:51+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:51+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Eti Gübre Mazıdağı Fosfat Spor - Adanaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kızıltepe İlçe"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319677",
+     "fetchedAt": "2026-12-20T00:21:51+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:51+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

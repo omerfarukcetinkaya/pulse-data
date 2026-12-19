@@ -1,0 +1,236 @@
+{
+ "schemaVersion": 1,
+ "city": "mugla",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:22:01Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Muğlaspor Kulübü - Keçtaş Ankara Keçiörengücü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T19:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Muğla Atatürk Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318279",
+     "fetchedAt": "2026-12-20T00:22:01+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:01+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Muğlaspor Kulübü - Bodrum FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Muğla Atatürk Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318309",
+     "fetchedAt": "2026-12-20T00:22:01+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:01+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Bodrum FK - Manisa FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Bodrum İlçe Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318316",
+     "fetchedAt": "2026-12-20T00:22:01+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:01+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Muğlaspor Kulübü - Eminevim Ümraniyespor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Muğla Atatürk Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318325",
+     "fetchedAt": "2026-12-20T00:22:01+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:01+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Bodrum FK - Mardin 1969 Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-14T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Bodrum İlçe Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318338",
+     "fetchedAt": "2026-12-20T00:22:01+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:01+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Muğlaspor Kulübü - Ekenler Beton Sivasspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-17T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Muğla Atatürk Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318348",
+     "fetchedAt": "2026-12-20T00:22:01+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:01+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Fethiyespor - Ankara Demirspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Fethiye İlçe"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318854",
+     "fetchedAt": "2026-12-20T00:22:01+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:01+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Fethiyespor - Serik Spor Futbol",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Fethiye İlçe"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318864",
+     "fetchedAt": "2026-12-20T00:22:01+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:01+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

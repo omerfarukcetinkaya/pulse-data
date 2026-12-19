@@ -1,0 +1,628 @@
+{
+ "schemaVersion": 1,
+ "city": "ankara",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:20:27Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Alagöz Holding Iğdır FK - Artı Değer Van Spor FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Aktepe Stadı"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318270",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Keçtaş Ankara Keçiörengücü - Bandırma Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Aktepe Stadı"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318303",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Keçtaş Ankara Keçiörengücü - Boluspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Aktepe Stadı"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318326",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Keçtaş Ankara Keçiörengücü - Artı Değer Van Spor FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-17T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Aktepe Stadı"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318347",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Ankaraspor - Seza Çimento Elazığspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Sincan 15 Temmuz Milli Birlik Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318530",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Ankaraspor - Kızılkaya Tarım Şanlıurfaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Sincan 15 Temmuz Milli Birlik Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318540",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Ankaraspor - Menemen FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Sincan 15 Temmuz Milli Birlik Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318557",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Ankaraspor - 68 Aksaray Belediye Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-14T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Sincan 15 Temmuz Milli Birlik Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318576",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Ankara Demirspor - Sultan Su İnegölspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Etimesgut Belediyesi Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318838",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "12 Bingöl Spor - Sultan Su İnegölspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Osmanlı Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318841",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Mke Ankaragücü - 12 Bingöl Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T19:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Eryaman Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318855",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "12 Bingöl Spor - Fethiyespor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Osmanlı Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318858",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Mke Ankaragücü - Karacabey Belediye Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Eryaman Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318865",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "12 Bingöl Spor - Adana 01 FK SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-13T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Osmanlı Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318875",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Etimesgut SK - Gemlik Sümerbey Futbol Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Etimesgut Belediyesi Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319633",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Etimesgut SK - Alanya 1221 Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Etimesgut Belediyesi Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319655",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Ankara Büyükşehir Belediyesi Fomget SK - Bakırköy Kadın Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Abb Fomget Batıkent Futbol Sahası"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320707",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Haymana SK - Ankara Büyükşehir Belediyesi Fomget SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-08T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haymana İlçe Stadı"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320811",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Ankara Büyükşehir Belediyesi Fomget SK - Yüksekova SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-13T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Abb Fomget Batıkent Futbol Sahası"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320817",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Haymana SK - Hakkarigücü Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-23T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haymana İlçe Stadı"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320825",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Yakacık Genç Erlerbirliği Spor - Kılıçaslan Yıldızspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Batıkent Ali Öcal Stadı Ankara Yenimahalle"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374971",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Yakacık Genç Erlerbirliği Spor - Samsun Yabancılar Pazarı SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Batıkent Ali Öcal Stadı Ankara Yenimahalle"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374980",
+     "fetchedAt": "2026-12-20T00:20:27+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:27+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

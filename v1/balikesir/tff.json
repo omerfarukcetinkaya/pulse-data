@@ -1,0 +1,208 @@
+{
+ "schemaVersion": 1,
+ "city": "balikesir",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:20:49Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "balikesir",
+   "title": "Bandırma Spor - Orfa Yapı Pendikspor Futbol",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Bandırma 17 Eylül"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318311",
+     "fetchedAt": "2026-12-20T00:20:49+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:49+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "balikesir",
+   "title": "Bandırma Spor - SMS Grup Sarıyer",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-17T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Bandırma 17 Eylül"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318344",
+     "fetchedAt": "2026-12-20T00:20:49+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:49+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "balikesir",
+   "title": "Ayvalıkgücü Belediyespor - Gaziemir G.o.g. Spor Yat.",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ayvalık Hüsnü Uğural"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319624",
+     "fetchedAt": "2026-12-20T00:20:49+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:49+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "balikesir",
+   "title": "Balıkesirspor - Alanya 1221 Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Balıkesir Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319631",
+     "fetchedAt": "2026-12-20T00:20:49+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:49+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "balikesir",
+   "title": "Ayvalıkgücü Belediyespor - Eskişehir Anadolu Spor Faaliyetleri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ayvalık Hüsnü Uğural"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319646",
+     "fetchedAt": "2026-12-20T00:20:49+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:49+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "balikesir",
+   "title": "Balıkesirspor - Eskişehirspor Kulübü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Balıkesir Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319650",
+     "fetchedAt": "2026-12-20T00:20:49+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:49+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "balikesir",
+   "title": "Balıkesirspor - Bigaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Balıkesir Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319660",
+     "fetchedAt": "2026-12-20T00:20:49+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:49+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

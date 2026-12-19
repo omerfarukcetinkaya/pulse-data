@@ -1,0 +1,124 @@
+{
+ "schemaVersion": 1,
+ "city": "konya",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:21:47Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "1922 Akşehir SK - Bucaspor 1928",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akşehir Nasrettin Hoca Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319632",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "1922 Akşehir SK - Uşak Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akşehir Nasrettin Hoca Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319656",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Genç Ülküm SK - Şırnak Kadın SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Selçuk Belediyesi Sentetik Saha"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 1. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=350169",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Genç Ülküm SK - Afyonkarahisar Anadolu Gücü Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Dumlupınar Sentetik Sahası"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 1. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=350178",
+     "fetchedAt": "2026-12-20T00:21:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:47+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

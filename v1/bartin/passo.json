@@ -1,0 +1,96 @@
+{
+ "schemaVersion": 1,
+ "city": "bartin",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:46Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bartin",
+   "title": "Seninle Evlenir miyim? | Bartın",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T20:00:00+03:00",
+   "endsAt": "2026-12-19T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bartın Kültür Merkezi"
+   },
+   "performers": [],
+   "description": "Haldun Dormen süpervizörlüğünde uzun yıllar sahnelenen ödüllü komedi sahnede. Melda Gür ve Barbaros Uzunöner’in rol aldığı mizah dozu yüksek komedi. Tanışma, sevgili olma, evlenme kararı alma, düğün hazırlıkları, düğün, evlilik hayatı gibi konuların işlendiği bir ilişkiler komedisi. Türkiye’nin en çok sahnelenen oyunlarından biri olan SENİNLE EVLENİR MİYİM? güldürmeye devam ediyor. FREUD’UN İNSANLARI, ETİK ALKOL, BOŞANMA TEKLİFİ oyunlarının yazarı Barbaros Uzunöner’in yazıp yönettiği oyun, sahneleniş tarzı ve kurgusu ile çok eğlendiriyor. “Çok güzel yazılmış, harika bir komedi. Herkesin…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/12112026134355-seninle-evlenirmiyim-tiyatro-bileti-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "sold_out",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-bartin-kultur-merkezi-passo/14063319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": true
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-bartin-kultur-merkezi-passo/14063319",
+     "fetchedAt": "2026-12-19T10:17:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:46+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bartin",
+   "title": "Boşanma Teklifi | Bartın",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:30:00+03:00",
+   "endsAt": "2026-12-22T20:40:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bartın Kültür Merkezi"
+   },
+   "performers": [],
+   "description": "Tek Celse Komedi Merve Sevi ve Barbaros Uzunöner’den harika bir komedi.. İktidarı destekleyen bir adam ile muhalefeti destekleyen bir kadının ilişkisi tüm komik ayrıntıları ile sahnede. Farklı partilerin insanları birbirlerini severek bir koalisyon oluşturuyorlar. Adı evlilik olan bir koalisyon. Bu evlilikten istikrar bekleniyor ama pek beklendiği gibi olmuyor. Tartışmaların fitili tanıştıkları anda ateşleniyor ve o ateş hiç sönmüyor. Düğün gününü bile boş geçmiyorlar. Böyle bir evliliğin sonunda haliyle birbirlerine soruyorlar, “Benimle boşanır mısın?” SENİNLE EVLENİR MİYİM?, FREUD’UN…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/12112026134158-bosanma-teklifi-2025-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "sold_out",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-bartin-kultur-merkezi-passo/14062319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": true
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-bartin-kultur-merkezi-passo/14062319",
+     "fetchedAt": "2026-12-19T10:17:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:46+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

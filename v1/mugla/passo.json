@@ -1,0 +1,143 @@
+{
+ "schemaVersion": 1,
+ "city": "mugla",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:11Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Muğlaspor - K. Ankara Keçiörengücü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T19:00:00+03:00",
+   "endsAt": "2026-12-20T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Muğla Atatürk Stadyumu",
+    "address": "Emirbeyazıt Mahallesi Zübeyde hanım caddesi Muğla Atatürk Stadyumu Menteşe / MUĞLA",
+    "lat": 37.2118209,
+    "lng": 28.3633267
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig 19. Hafta Karşılaşması 20 Aralık 2026 Pazar , Saat 19:00 MÜSABAKA İLE İLGİLİ BİLGİLER BİLET SATIŞ LOGO KISITI · Muğlaspor biletleri, Misafir takım logolu kartlar hariç, diğer tüm Passo Taraftar Kartlar ile satın alınabilir. · Misafir takım logolu kartlar sadece misafir tribünden bilet alabileceklerdir. BİLET KOMBİNE TRANSFER KISITI · Bilet/kombine transfer kısıtları, bilet satış logo kısıtları ile aynıdır. Muğlaspor bilet/kombine sahipleri, Misafir takım logolu kartlar hariç, diğer tüm Passo Taraftar Kartlara biletlerini maçlık olarak transfer edebilirler. · Misafir Takım…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/12122026103702-14557319.jpg",
+   "priceMin": 148.0,
+   "priceMax": 148.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/futbol-muglaspor-ankara-keciorengucu-mac-bileti-mugla-ataturk-stadyumu-passo/14557319",
+     "priceMin": 148.0,
+     "priceMax": 148.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/futbol-muglaspor-ankara-keciorengucu-mac-bileti-mugla-ataturk-stadyumu-passo/14557319",
+     "fetchedAt": "2026-12-19T10:18:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:11+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Soytarılar | Muğla",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-11T20:30:00+03:00",
+   "endsAt": "2027-01-11T20:40:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Marmaris Armutalan Kültür Merkezi",
+    "address": "Armutalan Merkez Mah. Belediye Cd. No:8 Ofis No: 4-5 MARMARİS / Muğla"
+   },
+   "performers": [],
+   "description": "Bir zamanların ünlü sahne sanatçıları, Palyaçolar Suat ve Sami, artık unutulmuş olmanın hüznünü yaşarken, yalnızlıkları da onlar için çok ağır bir yüktür. Yeniden sahnelere dönmek istemektedirler ve bunun için olur olmaz her yere haber salmışlardır. Tam bu sırada, hiç çalmayan kapıları çalar, yalnız ve köhne evlerine beklenmedik bir misafir gelir. Gelen misafir kimdir? Acaba Suat ve Sami’nin yalnızlıkları sona erecek midir? Ya da sahnelere yeniden dönebilecekler midir? SOYTARILAR, çağımızın vebası olan yalnızlığa değinirken, iki eski palyaçonun renkli ve neşeli hayatları ile seyirciyi hem…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/16092026181128-soytarilar-tiyatro-bilet-passo.jpg",
+   "priceMin": 1300.0,
+   "priceMax": 1300.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/soytarilar-tiyatro-bileti-armutalan-kultur-merkezi-mugla-passo/13019321",
+     "priceMin": 1300.0,
+     "priceMax": 1300.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/soytarilar-tiyatro-bileti-armutalan-kultur-merkezi-mugla-passo/13019321",
+     "fetchedAt": "2026-12-19T10:18:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:11+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Kocamın Karısı | Muğla",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-26T20:30:00+03:00",
+   "endsAt": "2027-02-26T20:40:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Fethiye Belediyesi Özer Olgun Kültür Merkezi",
+    "address": "Cumhuriyet, 48870 Fethiye/Muğla"
+   },
+   "performers": [],
+   "description": "Ege'nin iki yakası arasında kaptanlık yapan bir gemi kaptanı, Ali Kaptan... Bir tarafta Leyla ile kurduğu bir hayat... Diğer tarafta Leda ile kurduğu bir hayat... Birbirlerinden habersiz olan Leda ve Leyla, bir araya gelip gerçeği öğrenince ortalık fena karışacak... Kocamın Karısı, ortaya çıkan durumun komedisi ile seyirciye kahkaha dolu anlar yaşatacak... Hikaye: Leda Sotirios Uyarlayan ve Yöneten: Serkan Budak Oyuncular: Selda Özbek Orpak – Ebru Karanfilci ve Hakkı Ergök Yönetmen Yardımcısı: Demet Altuner Işık Tasarım: Oğuzhan Alparslan Kostüm Tasarım: Nuray Cevrioğlu Dekor: Sırrı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/10122026092359-kocamin-karisi-tiyatro-bilet-passo.jpg",
+   "priceMin": 1404.0,
+   "priceMax": 1404.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kocamin-karisi-tiyatro-bileti-fethiye-belediyesi-ozer-olgun-kultur-merkezi-mugla-passo/14521319",
+     "priceMin": 1404.0,
+     "priceMax": 1404.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kocamin-karisi-tiyatro-bileti-fethiye-belediyesi-ozer-olgun-kultur-merkezi-mugla-passo/14521319",
+     "fetchedAt": "2026-12-19T10:18:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:11+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

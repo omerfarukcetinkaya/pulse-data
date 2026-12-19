@@ -1,0 +1,712 @@
+{
+ "schemaVersion": 1,
+ "city": "trabzon",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-19T21:22:25Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Eldivenlerimi Kim Aldı?",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Moli’nin eldivenleri yine kayıptır. Bir gece, rüya ile gerçek arasında açılan büyülü bir kapıdan geçerek kaybolan eldivenlerinin izini sürer. Bu yolculukta, eldivenleri alanın kötü niyetli biri değil, soğuktan korunmak isteyen küçük bir fare olduğunu öğrenir. Eldivenlerimi Kim Aldı?, küçük bir kaybın içinden büyüyen büyük bir duyguyu; sorumluluğu ve paylaşmayı, çocukların dünyasına yakın, sıcak ve şiirsel bir dille anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/21khkb-eldivenlerimi-kim-aldi-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Eldivenlerimi Kim Aldı?",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Moli’nin eldivenleri yine kayıptır. Bir gece, rüya ile gerçek arasında açılan büyülü bir kapıdan geçerek kaybolan eldivenlerinin izini sürer. Bu yolculukta, eldivenleri alanın kötü niyetli biri değil, soğuktan korunmak isteyen küçük bir fare olduğunu öğrenir. Eldivenlerimi Kim Aldı?, küçük bir kaybın içinden büyüyen büyük bir duyguyu; sorumluluğu ve paylaşmayı, çocukların dünyasına yakın, sıcak ve şiirsel bir dille anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/21khkb-eldivenlerimi-kim-aldi-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Eldivenlerimi Kim Aldı?",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T10:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Moli’nin eldivenleri yine kayıptır. Bir gece, rüya ile gerçek arasında açılan büyülü bir kapıdan geçerek kaybolan eldivenlerinin izini sürer. Bu yolculukta, eldivenleri alanın kötü niyetli biri değil, soğuktan korunmak isteyen küçük bir fare olduğunu öğrenir. Eldivenlerimi Kim Aldı?, küçük bir kaybın içinden büyüyen büyük bir duyguyu; sorumluluğu ve paylaşmayı, çocukların dünyasına yakın, sıcak ve şiirsel bir dille anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/21khkb-eldivenlerimi-kim-aldi-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Eldivenlerimi Kim Aldı?",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Moli’nin eldivenleri yine kayıptır. Bir gece, rüya ile gerçek arasında açılan büyülü bir kapıdan geçerek kaybolan eldivenlerinin izini sürer. Bu yolculukta, eldivenleri alanın kötü niyetli biri değil, soğuktan korunmak isteyen küçük bir fare olduğunu öğrenir. Eldivenlerimi Kim Aldı?, küçük bir kaybın içinden büyüyen büyük bir duyguyu; sorumluluğu ve paylaşmayı, çocukların dünyasına yakın, sıcak ve şiirsel bir dille anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/21khkb-eldivenlerimi-kim-aldi-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Eldivenlerimi Kim Aldı?",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T10:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Moli’nin eldivenleri yine kayıptır. Bir gece, rüya ile gerçek arasında açılan büyülü bir kapıdan geçerek kaybolan eldivenlerinin izini sürer. Bu yolculukta, eldivenleri alanın kötü niyetli biri değil, soğuktan korunmak isteyen küçük bir fare olduğunu öğrenir. Eldivenlerimi Kim Aldı?, küçük bir kaybın içinden büyüyen büyük bir duyguyu; sorumluluğu ve paylaşmayı, çocukların dünyasına yakın, sıcak ve şiirsel bir dille anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/21khkb-eldivenlerimi-kim-aldi-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sıradan Kasabası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Sıradan Kasabası; renksiz, cansız, uyuşuk, asık suratlı, sıkıcı mı sıkıcı bir kasabadır. Daha önce kimse bu kasabadan ayrılmamıştır. Buna rağmen -veya tam da bu yüzden- kasabalıların dış dünyaya dair yalan yanlış önyargıları vardır. Kasabalılar kendi yaşam biçimlerinin “en iyisi” olduğuna inanırken dış dünyayı, başka kasabaları ve farklı yaşamları merak etmezler. Ancak kasabada yaşayan on iki yaşındaki Ronya, kasabalılardan tamamen farklıdır; meraklıdır, canlıdır, neşelidir. Ronya bir gün ormanda gezerken kaybolur. Eve dönüş yolunu bulmaya çalışırken karşısına Oburlar Şehri, Meşguller Şehri…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/siradan-kasabasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sıradan Kasabası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Sıradan Kasabası; renksiz, cansız, uyuşuk, asık suratlı, sıkıcı mı sıkıcı bir kasabadır. Daha önce kimse bu kasabadan ayrılmamıştır. Buna rağmen -veya tam da bu yüzden- kasabalıların dış dünyaya dair yalan yanlış önyargıları vardır. Kasabalılar kendi yaşam biçimlerinin “en iyisi” olduğuna inanırken dış dünyayı, başka kasabaları ve farklı yaşamları merak etmezler. Ancak kasabada yaşayan on iki yaşındaki Ronya, kasabalılardan tamamen farklıdır; meraklıdır, canlıdır, neşelidir. Ronya bir gün ormanda gezerken kaybolur. Eve dönüş yolunu bulmaya çalışırken karşısına Oburlar Şehri, Meşguller Şehri…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/siradan-kasabasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sıradan Kasabası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Sıradan Kasabası; renksiz, cansız, uyuşuk, asık suratlı, sıkıcı mı sıkıcı bir kasabadır. Daha önce kimse bu kasabadan ayrılmamıştır. Buna rağmen -veya tam da bu yüzden- kasabalıların dış dünyaya dair yalan yanlış önyargıları vardır. Kasabalılar kendi yaşam biçimlerinin “en iyisi” olduğuna inanırken dış dünyayı, başka kasabaları ve farklı yaşamları merak etmezler. Ancak kasabada yaşayan on iki yaşındaki Ronya, kasabalılardan tamamen farklıdır; meraklıdır, canlıdır, neşelidir. Ronya bir gün ormanda gezerken kaybolur. Eve dönüş yolunu bulmaya çalışırken karşısına Oburlar Şehri, Meşguller Şehri…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/siradan-kasabasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sıradan Kasabası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Sıradan Kasabası; renksiz, cansız, uyuşuk, asık suratlı, sıkıcı mı sıkıcı bir kasabadır. Daha önce kimse bu kasabadan ayrılmamıştır. Buna rağmen -veya tam da bu yüzden- kasabalıların dış dünyaya dair yalan yanlış önyargıları vardır. Kasabalılar kendi yaşam biçimlerinin “en iyisi” olduğuna inanırken dış dünyayı, başka kasabaları ve farklı yaşamları merak etmezler. Ancak kasabada yaşayan on iki yaşındaki Ronya, kasabalılardan tamamen farklıdır; meraklıdır, canlıdır, neşelidir. Ronya bir gün ormanda gezerken kaybolur. Eve dönüş yolunu bulmaya çalışırken karşısına Oburlar Şehri, Meşguller Şehri…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/siradan-kasabasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sıradan Kasabası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Sıradan Kasabası; renksiz, cansız, uyuşuk, asık suratlı, sıkıcı mı sıkıcı bir kasabadır. Daha önce kimse bu kasabadan ayrılmamıştır. Buna rağmen -veya tam da bu yüzden- kasabalıların dış dünyaya dair yalan yanlış önyargıları vardır. Kasabalılar kendi yaşam biçimlerinin “en iyisi” olduğuna inanırken dış dünyayı, başka kasabaları ve farklı yaşamları merak etmezler. Ancak kasabada yaşayan on iki yaşındaki Ronya, kasabalılardan tamamen farklıdır; meraklıdır, canlıdır, neşelidir. Ronya bir gün ormanda gezerken kaybolur. Eve dönüş yolunu bulmaya çalışırken karşısına Oburlar Şehri, Meşguller Şehri…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/siradan-kasabasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2026-12-20T00:22:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:25+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "schemaVersion": 1,
+ "city": "diyarbakir",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:47Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "7 Kocalı Hürmüz | Diyarbakır",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T20:00:00+03:00",
+   "endsAt": "2026-12-19T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Diyarbakır Sezai Karakoç Kültür Merkezi",
+    "address": "Şehitlik, Istasyon Cd No:65, 21010 Yenişehir/Diyarbakır",
+    "lat": 37.91141,
+    "lng": 40.224117
+   },
+   "performers": [],
+   "description": "7 Kocalı Hürmüz tiyatro oyunu , Şek organizasyonuyla 19 Aralık 2026 Cumartesi akşamı Sezai Karakoç Kültür ve Kongre sahnesi'nde. 7 Kocalı Hürmüz tiyatro biletleri Passo’da satışta.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11112026181500-7kocalihurmuz_1920x1080.jpg",
+   "priceMin": 1350.0,
+   "priceMax": 5850.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-diyarbakir-sezai-kararkoc-kultur-merkezi-passo/14039322",
+     "priceMin": 1350.0,
+     "priceMax": 5850.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-diyarbakir-sezai-kararkoc-kultur-merkezi-passo/14039322",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Teoman | Diyarbakır",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T21:00:00+03:00",
+   "endsAt": "2027-01-14T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Diyarbakır Sezai Karakoç Kültür Merkezi",
+    "address": "Şehitlik, Istasyon Cd No:65, 21010 Yenişehir/Diyarbakır",
+    "lat": 37.91141,
+    "lng": 40.224117
+   },
+   "performers": [],
+   "description": "TEOMAN DİYARBAKIR'DA SAHNE ALIYOR! Teoman, Bayhan Müzik organizasyonuyla Türkiye turnesine Diyarbakır'da devam ediyor. Türk rock müziğinin en sevilen isimlerinden Teoman, 14 Ocak 2027 Perşembe akşamı Diyarbakır Sezai Karakoç Kültür Merkezi'nde hayranlarıyla buluşmaya hazırlanıyor. Kendine özgü yorumu, güçlü sahne performansı ve kuşaklar boyunca dinlenmeye devam eden şarkılarıyla geniş bir hayran kitlesine ulaşan sanatçı, Diyarbakır'da unutulmaz bir konser gecesine imza atacak. “N'apim Tabiatım Böyle”, “Kalbin Yok Mu?”, “İstanbul'da Sonbahar”, “Koma Hali”, “Duş”, “Ruhun Sarışın”, “Paramparça”…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/26102026125906-teoman.jpg",
+   "priceMin": 1000.0,
+   "priceMax": 3000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/teoman-diyarbakir-sezai-karakoc-kultur-merkezi/13784319",
+     "priceMin": 1000.0,
+     "priceMax": 3000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/teoman-diyarbakir-sezai-karakoc-kultur-merkezi/13784319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Baba | Diyarbakır",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-11T20:00:00+03:00",
+   "endsAt": "2027-02-11T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Diyarbakır Sezai Karakoç Kültür Merkezi",
+    "address": "Şehitlik, Istasyon Cd No:65, 21010 Yenişehir/Diyarbakır",
+    "lat": 37.91141,
+    "lng": 40.224117
+   },
+   "performers": [],
+   "description": "Baba (Tek perde) Zamanın akışı giderek çözülürken, hafızanın ince çizgileri silikleşti; tanıdık yüzler yabancılaştı; bildik olanın sınırları kayboldu. Gerçek ile hayal, dün ile bugün, baba kız arasındaki bağın içinde eriyip birbirine karıştı. \"Baba\", hatırlamanın ve unutmanın arasında salınan bu yolculuğa dair bir deneyim sunarak zamanın karşısında insan olmanın anlamını yeniden düşündürüyor. 12 yaş ve üzeri seyirciler için uygundur. Orijinal Adı: Le Père Yazan: Florian Zeller Çeviren: Ezgi Coşkun Yöneten: Muharrem Özcan Dekor Tasarımı: Kerem Çetinel Kostüm Tasarımı: Makbule Mercan Hareket…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/06112026131258-babayeni.jpg",
+   "priceMin": 3360.0,
+   "priceMax": 3360.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-diyarbakir-sezai-karakoc-kultur-merkezi/13974319",
+     "priceMin": 3360.0,
+     "priceMax": 3360.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-diyarbakir-sezai-karakoc-kultur-merkezi/13974319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Kirli Sepeti | Diyarbakır",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-19T20:00:00+03:00",
+   "endsAt": "2027-03-19T21:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Diyarbakır Sezai Karakoç Kültür Merkezi",
+    "address": "Şehitlik, Istasyon Cd No:65, 21010 Yenişehir/Diyarbakır",
+    "lat": 37.91141,
+    "lng": 40.224117
+   },
+   "performers": [],
+   "description": "Kirli Sepeti Bugüne kadar onlarca filmde, dizide ve skeçte yüzlerce karaktere hayat verdiler. Ama şimdi sahne onların! Kendi hikayelerini anlatacaklar... Üstelik bugüne kadar kimseye anlatmadıkları, en ‘gerzek’ ama bir o kadar gerçek anılarını canlandıracaklar. Kirli sepeti açıldığında kahkahalar havada uçuşacak. Eğer bu sırların döküldüğü anı kaçırmak istemiyorsan, yerini al. Kirli sepeti gerzek hikayelerden uyarlanmıştır. Biletleri Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/23112026114413-1920x1080_kirli_sepeti.jpg",
+   "priceMin": 900.0,
+   "priceMax": 1800.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kirli-sepeti-diyarbakir-sezai-karakoc-kultur-merkezi-biletleri/14148343",
+     "priceMin": 900.0,
+     "priceMax": 1800.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kirli-sepeti-diyarbakir-sezai-karakoc-kultur-merkezi-biletleri/14148343",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

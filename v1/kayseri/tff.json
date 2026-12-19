@@ -1,0 +1,264 @@
+{
+ "schemaVersion": 1,
+ "city": "kayseri",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:21:41Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Metro Holding Kayserispor - Alagöz Holding Iğdır FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Kayseri Büyükşehir Belediyesi Kadir Has Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318300",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Metro Holding Kayserispor - Mısırlıcomtr Fatih Karagümrük",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Kayseri Büyükşehir Belediyesi Kadir Has Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318321",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Metro Holding Kayserispor - Turka Esenler Erokspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-14T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Kayseri Büyükşehir Belediyesi Kadir Has Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318335",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Açıkalın Erciyes 38 Futbol SK - Ağrı 1970 SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Atatürk Spor Komp.yan Açık Saha"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319940",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Açıkalın Erciyes 38 Futbol SK - Diyarbekir Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Atatürk Spor Komp.yan Açık Saha"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319956",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Açıkalın Erciyes 38 Futbol SK - Ayos Osmaniyespor FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Atatürk Spor Komp.yan Açık Saha"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319678",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Karademir Grup Kayseri Kadın FK - Bakırköy Kadın Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-08T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Sümer 1 No.lu Saha"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320815",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Karademir Grup Kayseri Kadın FK - Trabzonspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-23T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Sümer 1 No.lu Saha"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320826",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Kılıçaslan Yıldızspor - Rusumat-4 Gençlik Ve Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Sümer 1 No.lu Saha"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374975",
+     "fetchedAt": "2026-12-20T00:21:41+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:41+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

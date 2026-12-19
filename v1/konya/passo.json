@@ -1,0 +1,618 @@
+{
+ "schemaVersion": 1,
+ "city": "konya",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:03Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Tümosan Konyaspor - Eyüpspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T13:30:00+03:00",
+   "endsAt": "2026-12-19T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Medaş Konya Büyükşehir Stadyumu",
+    "address": "KONYA BÜYÜKŞEHİR BELEDİYE STADYUMU, Parsana, Pars until Maher, Kaletaş Cd., 42250 Selçuklu/Konya",
+    "lat": 37.94626,
+    "lng": 32.48833
+   },
+   "performers": [],
+   "description": "Trendyol Süper Lig 16. Hafta Karşılaşması 19 Aralık 2026 Cumartesi , Saat 13:30 MÜSABAKA İLE İLGİLİ BİLGİLER ÖNEMLİ BİLGİLENDİRME BİLET SATIŞ LOGO KISITI · T.Konyaspor biletleri, Misafir logolu kartlar hariç, diğer tüm Passo Taraftar Kartlar ile satın alınabilir. BİLET KOMBİNE TRANSFER KISITI · Bilet/kombine transfer kısıtları, bilet satış logo kısıtları ile aynıdır. T.Konyaspor bilet/kombine sahipleri, Misafir takım passo taraftar kartlar hariç, diğer tüm Passo Taraftar Kartlara biletlerini maçlık olarak transfer edebilirler. ENGELLİ TRİBÜN BİLETLERİ · Engelli tribün biletleri engelli tribün…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/15122026212954-14601320.jpg",
+   "priceMin": 42.0,
+   "priceMax": 342.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/konyaspor-eyupspor-mac-bileti-passo/14601320",
+     "priceMin": 42.0,
+     "priceMax": 342.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/konyaspor-eyupspor-mac-bileti-passo/14601320",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 19 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T20:00:00+03:00",
+   "endsAt": "2026-12-19T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383348",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383348",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 20 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T20:00:00+03:00",
+   "endsAt": "2026-12-20T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383349",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383349",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 21 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T20:00:00+03:00",
+   "endsAt": "2026-12-21T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383350",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383350",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 22 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "endsAt": "2026-12-22T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383351",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383351",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 23 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "endsAt": "2026-12-23T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383352",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383352",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 24 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "endsAt": "2026-12-24T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383353",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383353",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 25 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "endsAt": "2026-12-25T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383354",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383354",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 26 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "endsAt": "2026-12-26T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383355",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383355",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 27 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T20:00:00+03:00",
+   "endsAt": "2026-12-27T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383356",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383356",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 28 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-28T20:00:00+03:00",
+   "endsAt": "2026-12-28T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383357",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383357",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 29 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "endsAt": "2026-12-29T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383358",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383358",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "Ruhi Sema Ceramony - 30 Aralık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "endsAt": "2026-12-30T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İrfan Medeniyeti Araştırma ve Kültür Merkezi",
+    "address": "Aziziye, Aslanlı Kışla Cd., 42030 Karatay/Konya"
+   },
+   "performers": [],
+   "description": "Sema töreni, birbiriyle bütünlük içinde farklı tasavvufi anlamlar içeren naat, ney taksimi, peşrev, devr-i veledi ve dört selam bölümlerinden oluşmaktadır",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14052026083857-irfa_3_jpg.jpeg",
+   "priceMin": 1250.0,
+   "priceMax": 1250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383359",
+     "priceMin": 1250.0,
+     "priceMax": 1250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ruhi-sema-ceramony-biletleri/14383359",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "konya",
+   "title": "7 Kocalı Hürmüz | Konya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-03T20:00:00+03:00",
+   "endsAt": "2027-04-03T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Selçuklu Kongre Merkezi - Konya",
+    "address": "Horozluhan Mahallesi, Yeni İstanbul Caddesi, No: 62/1 42110 Selçuklu/Konya, Türkiye",
+    "lat": 37.936844,
+    "lng": 32.510612
+   },
+   "performers": [],
+   "description": "Türk mizahının önemli isimlerinden Sadık Şendil’in kaleme aldığı, farklı meslek ve tiplerden 6 kocası olan Hürmüz’ün yedinci kocasıyla evlenmesiyle yaşanan olayları mizahi bir dille anlatan “7 Kocalı Hürmüz” müzikali, Anadolu Ateşi Koreografisi ile iddialı kadrosuyla yeniden sahneye taşınıyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/08122026104111-28112026235333-7kocalihurmuz_1920x1080.jpg",
+   "priceMin": 1350.0,
+   "priceMax": 5850.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-konya-selcuklu-kongre-merkezi-biletleri/14489319",
+     "priceMin": 1350.0,
+     "priceMax": 5850.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-konya-selcuklu-kongre-merkezi-biletleri/14489319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

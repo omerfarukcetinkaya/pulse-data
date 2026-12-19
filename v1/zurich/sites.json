@@ -1,0 +1,11 @@
+{
+ "schemaVersion": 1,
+ "city": "zurich",
+ "source": "Sites",
+ "generatedAt": "2026-12-19T21:22:31Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": []
+}

@@ -1,0 +1,908 @@
+{
+ "schemaVersion": 1,
+ "city": "istanbul",
+ "source": "Devlet Opera ve Balesi",
+ "generatedAt": "2026-12-19T21:21:17Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "DELİRİYUM",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3142/afis/deliriyum_afis_26-27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147279&Signature=9KgDtc0ykzzLTgRiHFyNMP62gd8%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/deliriyum-3142",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "TEHLİKELİ OYUN-DELİ DUMRUL",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3225/afis/web_son_tehlikeli_oyun_deli_dumrul_afis_2026_27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147280&Signature=3cT%2Bp8sbAXXihCIPsblbG5…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/tehlikeli-oyun-deli-dumrul-3225",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "FAUST",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TÜRK TELEKOM OPERA SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1648/afis/faust_afis_2026_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147280&Signature=klEmjw5VTc01FwvXwsxQweJ%2BAzM%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/faust-1648",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "FAUST",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TÜRK TELEKOM OPERA SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1648/afis/faust_afis_2026_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147280&Signature=klEmjw5VTc01FwvXwsxQweJ%2BAzM%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/faust-1648",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "DELİRİYUM",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3142/afis/deliriyum_afis_26-27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147279&Signature=9KgDtc0ykzzLTgRiHFyNMP62gd8%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/deliriyum-3142",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "FAUST",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TÜRK TELEKOM OPERA SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1648/afis/faust_afis_2026_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147280&Signature=klEmjw5VTc01FwvXwsxQweJ%2BAzM%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/faust-1648",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "KÜÇÜK PRENS",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3354/afis/kucuk_prens_afis_(akm_logolu)_(1).webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147281&Signature=6l0t949A2cTQxljHyOhWVc9dB0o%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/kucuk-prens-3354",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "TEHLİKELİ OYUN-DELİ DUMRUL",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3225/afis/web_son_tehlikeli_oyun_deli_dumrul_afis_2026_27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147280&Signature=3cT%2Bp8sbAXXihCIPsblbG5…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/tehlikeli-oyun-deli-dumrul-3225",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "RÜZGAR AĞACI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TİYATRO SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3365/afis/ruzgar_agaci_afis-_2.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147281&Signature=B4JP3qL%2BY8Hc1QGhb9%2BHU6VFRoA%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/ruzgar-agaci-3365",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "YENİ YIL KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TÜRK TELEKOM OPERA SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/186/afis/yeni_yil_konseri_afis_26-27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147281&Signature=eexreuzTguZJ%2BzbfqURIvb5w9pk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/yeni-yil-konseri-186",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "YENİ YIL KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TÜRK TELEKOM OPERA SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/186/afis/yeni_yil_konseri_afis_26-27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147281&Signature=eexreuzTguZJ%2BzbfqURIvb5w9pk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/yeni-yil-konseri-186",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "PİNOKYO.EXE",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3257/afis/pinokyo_afis.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147282&Signature=P8hwAbDNc6vypco0temWFiYEu50%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/pinokyoexe-3257",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "LUCIA DI LAMMERMOOR",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TÜRK TELEKOM OPERA SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3341/afis/lucia_di_lammermoor_afis_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147282&Signature=Lg43igGFhqrVaI3%2F9T3t0jYFF8w%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/lucia-di-lammermoor-3341",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "AFİFE",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TÜRK TELEKOM OPERA SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1126/afis/afife_afis_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147282&Signature=IkHM7%2FmOYXb54WSBt5f%2BVXeM5Y4%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/afife-1126",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "TEHLİKELİ OYUN-DELİ DUMRUL",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3225/afis/web_son_tehlikeli_oyun_deli_dumrul_afis_2026_27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147280&Signature=3cT%2Bp8sbAXXihCIPsblbG5…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/tehlikeli-oyun-deli-dumrul-3225",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "LUCIA DI LAMMERMOOR",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TÜRK TELEKOM OPERA SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3341/afis/lucia_di_lammermoor_afis_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147282&Signature=Lg43igGFhqrVaI3%2F9T3t0jYFF8w%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/lucia-di-lammermoor-3341",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "PİNOKYO.EXE",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-11T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3257/afis/pinokyo_afis.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147282&Signature=P8hwAbDNc6vypco0temWFiYEu50%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/pinokyoexe-3257",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "TEHLİKELİ OYUN-DELİ DUMRUL",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3225/afis/web_son_tehlikeli_oyun_deli_dumrul_afis_2026_27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147280&Signature=3cT%2Bp8sbAXXihCIPsblbG5…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/tehlikeli-oyun-deli-dumrul-3225",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "AFİFE",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TÜRK TELEKOM OPERA SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1126/afis/afife_afis_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147282&Signature=IkHM7%2FmOYXb54WSBt5f%2BVXeM5Y4%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/afife-1126",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "AFİFE",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TÜRK TELEKOM OPERA SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1126/afis/afife_afis_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147282&Signature=IkHM7%2FmOYXb54WSBt5f%2BVXeM5Y4%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/afife-1126",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "PİNOKYO.EXE",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3257/afis/pinokyo_afis.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147282&Signature=P8hwAbDNc6vypco0temWFiYEu50%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/pinokyoexe-3257",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "AFİFE",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TÜRK TELEKOM OPERA SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1126/afis/afife_afis_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147282&Signature=IkHM7%2FmOYXb54WSBt5f%2BVXeM5Y4%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/afife-1126",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "FALSTAFF",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1949/afis/falstaff_2026-2027_afis_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147283&Signature=lGoskfaVueKMwzlwECILUpetcPc%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/falstaff-1949",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "FALSTAFF",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1949/afis/falstaff_2026-2027_afis_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147283&Signature=lGoskfaVueKMwzlwECILUpetcPc%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/falstaff-1949",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "MOMENTUM",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3277/afis/web_son_momentum_afis_2026_27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147283&Signature=h6z2XngyeIzLPjCXo4xXBu0bK40%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/momentum-3277",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "KÜLKEDİSİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3187/afis/web_son_kulkedisi_afis_2026-27_.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147283&Signature=dVNX8XgThb5%2B%2B8m0WmVE%2FNcoLtM%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/kulkedisi-3187",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "RÜZGAR AĞACI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM TİYATRO SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3365/afis/ruzgar_agaci_afis-_2.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147281&Signature=B4JP3qL%2BY8Hc1QGhb9%2BHU6VFRoA%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/ruzgar-agaci-3365",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "MOMENTUM",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3277/afis/web_son_momentum_afis_2026_27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147283&Signature=h6z2XngyeIzLPjCXo4xXBu0bK40%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/momentum-3277",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "FALSTAFF",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1949/afis/falstaff_2026-2027_afis_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147283&Signature=lGoskfaVueKMwzlwECILUpetcPc%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/falstaff-1949",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "FALSTAFF",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-27T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1949/afis/falstaff_2026-2027_afis_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147283&Signature=lGoskfaVueKMwzlwECILUpetcPc%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/falstaff-1949",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "MOMENTUM",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3277/afis/web_son_momentum_afis_2026_27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147283&Signature=h6z2XngyeIzLPjCXo4xXBu0bK40%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/momentum-3277",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "MOMENTUM",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3277/afis/web_son_momentum_afis_2026_27.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147283&Signature=h6z2XngyeIzLPjCXo4xXBu0bK40%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/momentum-3277",
+     "fetchedAt": "2026-12-20T00:21:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:17+03:00",
+   "categoryHint": "classical"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "schemaVersion": 1,
+ "city": "sakarya",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:22:08Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sakarya",
+   "title": "Sakaryaspor - Fethiyespor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yeni Sakarya Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318836",
+     "fetchedAt": "2026-12-20T00:22:08+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:08+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sakarya",
+   "title": "Sakaryaspor - KCT 1461 Trabzon FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yeni Sakarya Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318844",
+     "fetchedAt": "2026-12-20T00:22:08+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:08+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sakarya",
+   "title": "Sakaryaspor - Akedaş Kahramanmaraş İstiklal Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yeni Sakarya Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318861",
+     "fetchedAt": "2026-12-20T00:22:08+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:08+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sakarya",
+   "title": "Sakaryaspor - Kırklarelispor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-13T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yeni Sakarya Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318878",
+     "fetchedAt": "2026-12-20T00:22:08+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:08+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sakarya",
+   "title": "Seymenoğlu Sakarya Kadın Futbol SK - Kocaeli Bayan FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T14:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erenler Atatürk Stadı 2.nolu Saha"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 1. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=350112",
+     "fetchedAt": "2026-12-20T00:22:08+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:08+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sakarya",
+   "title": "Seymenoğlu Sakarya Kadın Futbol SK - Dudullu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erenler Atatürk Stadı 2.nolu Saha"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 1. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=350119",
+     "fetchedAt": "2026-12-20T00:22:08+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:08+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

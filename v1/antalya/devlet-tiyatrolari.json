@@ -1,0 +1,922 @@
+{
+ "schemaVersion": 1,
+ "city": "antalya",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-19T21:20:38Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Yoldan Çıkan Oyun",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Bin dokuz yüz yirmilerde yaşanan bir cinayet hikayesi, Cornley Polytechnic Drama Topluluğu tarafından sahneye taşınıyor. Yönetmen, kusursuz bir oyun hayal ederken, oyun içinde yaşananlar oyun karakterlerinin başına bir türlü bitmek tükenmek bilmeyen terslikler getiriyor ve oyun geri döndürülemez aksiliklerle yoldan çıkıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yoldan-cikan-oyun-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yoldan-cikan-oyun",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Yoldan Çıkan Oyun",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Bin dokuz yüz yirmilerde yaşanan bir cinayet hikayesi, Cornley Polytechnic Drama Topluluğu tarafından sahneye taşınıyor. Yönetmen, kusursuz bir oyun hayal ederken, oyun içinde yaşananlar oyun karakterlerinin başına bir türlü bitmek tükenmek bilmeyen terslikler getiriyor ve oyun geri döndürülemez aksiliklerle yoldan çıkıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yoldan-cikan-oyun-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yoldan-cikan-oyun",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Yoldan Çıkan Oyun",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Bin dokuz yüz yirmilerde yaşanan bir cinayet hikayesi, Cornley Polytechnic Drama Topluluğu tarafından sahneye taşınıyor. Yönetmen, kusursuz bir oyun hayal ederken, oyun içinde yaşananlar oyun karakterlerinin başına bir türlü bitmek tükenmek bilmeyen terslikler getiriyor ve oyun geri döndürülemez aksiliklerle yoldan çıkıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yoldan-cikan-oyun-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yoldan-cikan-oyun",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Yoldan Çıkan Oyun",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Bin dokuz yüz yirmilerde yaşanan bir cinayet hikayesi, Cornley Polytechnic Drama Topluluğu tarafından sahneye taşınıyor. Yönetmen, kusursuz bir oyun hayal ederken, oyun içinde yaşananlar oyun karakterlerinin başına bir türlü bitmek tükenmek bilmeyen terslikler getiriyor ve oyun geri döndürülemez aksiliklerle yoldan çıkıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yoldan-cikan-oyun-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yoldan-cikan-oyun",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Yoldan Çıkan Oyun",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Bin dokuz yüz yirmilerde yaşanan bir cinayet hikayesi, Cornley Polytechnic Drama Topluluğu tarafından sahneye taşınıyor. Yönetmen, kusursuz bir oyun hayal ederken, oyun içinde yaşananlar oyun karakterlerinin başına bir türlü bitmek tükenmek bilmeyen terslikler getiriyor ve oyun geri döndürülemez aksiliklerle yoldan çıkıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/yoldan-cikan-oyun-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yoldan-cikan-oyun",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Üç Kedi Bir Dilek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "H.i.k.m. Sanat Galerisi",
+    "address": "Muratpaşa Mah. Evliya Çelebi Cad. No:55, Muratpaşa/ ANTALYA"
+   },
+   "performers": [],
+   "description": "Bir yaz gecesi, üç kafadar Piti, Pati ve Pus gökyüzünü izlerken yıldızlar hakkında sohbet ediyor. Ancak Piti yıldızlara o kadar dalıyor ki arkadaşlarıyla oynamayı bile unutuyor. Gökyüzünde yıldızlar mı kayıyor yoksa bu üçlü yine bir şeyler mi karıştırıyor? Onunla yeniden oynamak isteyen Pati ve Pus, Piti’nin merakını gidermek için ne yapabilir? Bunu birlikte keşfetmeye ne dersiniz çocuklar?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Üç Kedi Bir Dilek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "H.i.k.m. Sanat Galerisi",
+    "address": "Muratpaşa Mah. Evliya Çelebi Cad. No:55, Muratpaşa/ ANTALYA"
+   },
+   "performers": [],
+   "description": "Bir yaz gecesi, üç kafadar Piti, Pati ve Pus gökyüzünü izlerken yıldızlar hakkında sohbet ediyor. Ancak Piti yıldızlara o kadar dalıyor ki arkadaşlarıyla oynamayı bile unutuyor. Gökyüzünde yıldızlar mı kayıyor yoksa bu üçlü yine bir şeyler mi karıştırıyor? Onunla yeniden oynamak isteyen Pati ve Pus, Piti’nin merakını gidermek için ne yapabilir? Bunu birlikte keşfetmeye ne dersiniz çocuklar?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Üç Kedi Bir Dilek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "H.i.k.m. Sanat Galerisi",
+    "address": "Muratpaşa Mah. Evliya Çelebi Cad. No:55, Muratpaşa/ ANTALYA"
+   },
+   "performers": [],
+   "description": "Bir yaz gecesi, üç kafadar Piti, Pati ve Pus gökyüzünü izlerken yıldızlar hakkında sohbet ediyor. Ancak Piti yıldızlara o kadar dalıyor ki arkadaşlarıyla oynamayı bile unutuyor. Gökyüzünde yıldızlar mı kayıyor yoksa bu üçlü yine bir şeyler mi karıştırıyor? Onunla yeniden oynamak isteyen Pati ve Pus, Piti’nin merakını gidermek için ne yapabilir? Bunu birlikte keşfetmeye ne dersiniz çocuklar?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Üç Kedi Bir Dilek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "H.i.k.m. Sanat Galerisi",
+    "address": "Muratpaşa Mah. Evliya Çelebi Cad. No:55, Muratpaşa/ ANTALYA"
+   },
+   "performers": [],
+   "description": "Bir yaz gecesi, üç kafadar Piti, Pati ve Pus gökyüzünü izlerken yıldızlar hakkında sohbet ediyor. Ancak Piti yıldızlara o kadar dalıyor ki arkadaşlarıyla oynamayı bile unutuyor. Gökyüzünde yıldızlar mı kayıyor yoksa bu üçlü yine bir şeyler mi karıştırıyor? Onunla yeniden oynamak isteyen Pati ve Pus, Piti’nin merakını gidermek için ne yapabilir? Bunu birlikte keşfetmeye ne dersiniz çocuklar?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Üç Kedi Bir Dilek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "H.i.k.m. Sanat Galerisi",
+    "address": "Muratpaşa Mah. Evliya Çelebi Cad. No:55, Muratpaşa/ ANTALYA"
+   },
+   "performers": [],
+   "description": "Bir yaz gecesi, üç kafadar Piti, Pati ve Pus gökyüzünü izlerken yıldızlar hakkında sohbet ediyor. Ancak Piti yıldızlara o kadar dalıyor ki arkadaşlarıyla oynamayı bile unutuyor. Gökyüzünde yıldızlar mı kayıyor yoksa bu üçlü yine bir şeyler mi karıştırıyor? Onunla yeniden oynamak isteyen Pati ve Pus, Piti’nin merakını gidermek için ne yapabilir? Bunu birlikte keşfetmeye ne dersiniz çocuklar?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Üç Kedi Bir Dilek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "H.i.k.m. Sanat Galerisi",
+    "address": "Muratpaşa Mah. Evliya Çelebi Cad. No:55, Muratpaşa/ ANTALYA"
+   },
+   "performers": [],
+   "description": "Bir yaz gecesi, üç kafadar Piti, Pati ve Pus gökyüzünü izlerken yıldızlar hakkında sohbet ediyor. Ancak Piti yıldızlara o kadar dalıyor ki arkadaşlarıyla oynamayı bile unutuyor. Gökyüzünde yıldızlar mı kayıyor yoksa bu üçlü yine bir şeyler mi karıştırıyor? Onunla yeniden oynamak isteyen Pati ve Pus, Piti’nin merakını gidermek için ne yapabilir? Bunu birlikte keşfetmeye ne dersiniz çocuklar?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Üç Kedi Bir Dilek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "H.i.k.m. Sanat Galerisi",
+    "address": "Muratpaşa Mah. Evliya Çelebi Cad. No:55, Muratpaşa/ ANTALYA"
+   },
+   "performers": [],
+   "description": "Bir yaz gecesi, üç kafadar Piti, Pati ve Pus gökyüzünü izlerken yıldızlar hakkında sohbet ediyor. Ancak Piti yıldızlara o kadar dalıyor ki arkadaşlarıyla oynamayı bile unutuyor. Gökyüzünde yıldızlar mı kayıyor yoksa bu üçlü yine bir şeyler mi karıştırıyor? Onunla yeniden oynamak isteyen Pati ve Pus, Piti’nin merakını gidermek için ne yapabilir? Bunu birlikte keşfetmeye ne dersiniz çocuklar?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Üç Kedi Bir Dilek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "H.i.k.m. Sanat Galerisi",
+    "address": "Muratpaşa Mah. Evliya Çelebi Cad. No:55, Muratpaşa/ ANTALYA"
+   },
+   "performers": [],
+   "description": "Bir yaz gecesi, üç kafadar Piti, Pati ve Pus gökyüzünü izlerken yıldızlar hakkında sohbet ediyor. Ancak Piti yıldızlara o kadar dalıyor ki arkadaşlarıyla oynamayı bile unutuyor. Gökyüzünde yıldızlar mı kayıyor yoksa bu üçlü yine bir şeyler mi karıştırıyor? Onunla yeniden oynamak isteyen Pati ve Pus, Piti’nin merakını gidermek için ne yapabilir? Bunu birlikte keşfetmeye ne dersiniz çocuklar?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Üç Kedi Bir Dilek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "H.i.k.m. Sanat Galerisi",
+    "address": "Muratpaşa Mah. Evliya Çelebi Cad. No:55, Muratpaşa/ ANTALYA"
+   },
+   "performers": [],
+   "description": "Bir yaz gecesi, üç kafadar Piti, Pati ve Pus gökyüzünü izlerken yıldızlar hakkında sohbet ediyor. Ancak Piti yıldızlara o kadar dalıyor ki arkadaşlarıyla oynamayı bile unutuyor. Gökyüzünde yıldızlar mı kayıyor yoksa bu üçlü yine bir şeyler mi karıştırıyor? Onunla yeniden oynamak isteyen Pati ve Pus, Piti’nin merakını gidermek için ne yapabilir? Bunu birlikte keşfetmeye ne dersiniz çocuklar?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Üç Kedi Bir Dilek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "H.i.k.m. Sanat Galerisi",
+    "address": "Muratpaşa Mah. Evliya Çelebi Cad. No:55, Muratpaşa/ ANTALYA"
+   },
+   "performers": [],
+   "description": "Bir yaz gecesi, üç kafadar Piti, Pati ve Pus gökyüzünü izlerken yıldızlar hakkında sohbet ediyor. Ancak Piti yıldızlara o kadar dalıyor ki arkadaşlarıyla oynamayı bile unutuyor. Gökyüzünde yıldızlar mı kayıyor yoksa bu üçlü yine bir şeyler mi karıştırıyor? Onunla yeniden oynamak isteyen Pati ve Pus, Piti’nin merakını gidermek için ne yapabilir? Bunu birlikte keşfetmeye ne dersiniz çocuklar?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Kuşlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Aristophanes’in Kuşlar’ı, insanların daha iyi yaşam arayışını hiciv ve hayal gücüyle harmanlayan bir komedidir. Oyunda Atina’dan sıkılmış iki dost, “Güvendost ve Umutlugil”, insan yaşamının haksızlıklarından sistemin yozlaşmasından bunalmışlardır. Toplumun baskılarına karşı çareyi, kuşların üstlenebileceği yeni bir düzen kurmakta bulurlar. Bu fikirle kuşların yanına gider, onları ikna eder ve “Havakukukuşya” şehrini inşa ederler. Bu şehir tanrılarla insanlar arasında “ufuk çizgisinde” konumlanır. Kuşlar yeni bir düzenin kurucusu olurlar. Aristophanes, dönemin Atina’sına taşlamalar yapar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kuslar-antalya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kuslar",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Kuşlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Aristophanes’in Kuşlar’ı, insanların daha iyi yaşam arayışını hiciv ve hayal gücüyle harmanlayan bir komedidir. Oyunda Atina’dan sıkılmış iki dost, “Güvendost ve Umutlugil”, insan yaşamının haksızlıklarından sistemin yozlaşmasından bunalmışlardır. Toplumun baskılarına karşı çareyi, kuşların üstlenebileceği yeni bir düzen kurmakta bulurlar. Bu fikirle kuşların yanına gider, onları ikna eder ve “Havakukukuşya” şehrini inşa ederler. Bu şehir tanrılarla insanlar arasında “ufuk çizgisinde” konumlanır. Kuşlar yeni bir düzenin kurucusu olurlar. Aristophanes, dönemin Atina’sına taşlamalar yapar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kuslar-antalya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kuslar",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Kuşlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Aristophanes’in Kuşlar’ı, insanların daha iyi yaşam arayışını hiciv ve hayal gücüyle harmanlayan bir komedidir. Oyunda Atina’dan sıkılmış iki dost, “Güvendost ve Umutlugil”, insan yaşamının haksızlıklarından sistemin yozlaşmasından bunalmışlardır. Toplumun baskılarına karşı çareyi, kuşların üstlenebileceği yeni bir düzen kurmakta bulurlar. Bu fikirle kuşların yanına gider, onları ikna eder ve “Havakukukuşya” şehrini inşa ederler. Bu şehir tanrılarla insanlar arasında “ufuk çizgisinde” konumlanır. Kuşlar yeni bir düzenin kurucusu olurlar. Aristophanes, dönemin Atina’sına taşlamalar yapar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kuslar-antalya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kuslar",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Kırmızı Cüce",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Bana benzemeyeni de sevebilir miyim? Oyun oynamayı çok seven yalnız bir Prens ile gökyüzünden düşmüş, farklılığıyla dikkat çeken neşeli yıldız Kırmızı Cüce’nin dostluk hikayesi… Anlatıcı’nın eşliğinde çocuklar oyun oynarken; paylaşmayı, empatiyi ve farklılıkların aslında bir zenginlik olduğunu keşfediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kirmizi-cuce",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-cuce",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Kırmızı Cüce",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Bana benzemeyeni de sevebilir miyim? Oyun oynamayı çok seven yalnız bir Prens ile gökyüzünden düşmüş, farklılığıyla dikkat çeken neşeli yıldız Kırmızı Cüce’nin dostluk hikayesi… Anlatıcı’nın eşliğinde çocuklar oyun oynarken; paylaşmayı, empatiyi ve farklılıkların aslında bir zenginlik olduğunu keşfediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kirmizi-cuce",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-cuce",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Kırmızı Cüce",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Bana benzemeyeni de sevebilir miyim? Oyun oynamayı çok seven yalnız bir Prens ile gökyüzünden düşmüş, farklılığıyla dikkat çeken neşeli yıldız Kırmızı Cüce’nin dostluk hikayesi… Anlatıcı’nın eşliğinde çocuklar oyun oynarken; paylaşmayı, empatiyi ve farklılıkların aslında bir zenginlik olduğunu keşfediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kirmizi-cuce",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-cuce",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Kent yaşamını dönüştürecek kaplıcalarda ortaya çıkan sağlık riski, doktor Tomas Stockmann için çözülmesi gereken açık bir gerçektir; ama kentin geri kalanı için işler hiç de öyle değildir. Aile bağlarının, eski dostlukların ve ortak kabullerin sınandığı bu hikâyede, olayları eşi Katrine’in gözünden ve anlatımından izliyoruz. Üç oyuncu ve seyircinin katılımıyla canlanan oyun, gerçeği söylemenin gündelik hayattaki karşılığını yalın ve etkileyici bir dille sahneye taşıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karisina-gore-bir-halk-dusmani-antalya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Kent yaşamını dönüştürecek kaplıcalarda ortaya çıkan sağlık riski, doktor Tomas Stockmann için çözülmesi gereken açık bir gerçektir; ama kentin geri kalanı için işler hiç de öyle değildir. Aile bağlarının, eski dostlukların ve ortak kabullerin sınandığı bu hikâyede, olayları eşi Katrine’in gözünden ve anlatımından izliyoruz. Üç oyuncu ve seyircinin katılımıyla canlanan oyun, gerçeği söylemenin gündelik hayattaki karşılığını yalın ve etkileyici bir dille sahneye taşıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karisina-gore-bir-halk-dusmani-antalya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Kent yaşamını dönüştürecek kaplıcalarda ortaya çıkan sağlık riski, doktor Tomas Stockmann için çözülmesi gereken açık bir gerçektir; ama kentin geri kalanı için işler hiç de öyle değildir. Aile bağlarının, eski dostlukların ve ortak kabullerin sınandığı bu hikâyede, olayları eşi Katrine’in gözünden ve anlatımından izliyoruz. Üç oyuncu ve seyircinin katılımıyla canlanan oyun, gerçeği söylemenin gündelik hayattaki karşılığını yalın ve etkileyici bir dille sahneye taşıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karisina-gore-bir-halk-dusmani-antalya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Kent yaşamını dönüştürecek kaplıcalarda ortaya çıkan sağlık riski, doktor Tomas Stockmann için çözülmesi gereken açık bir gerçektir; ama kentin geri kalanı için işler hiç de öyle değildir. Aile bağlarının, eski dostlukların ve ortak kabullerin sınandığı bu hikâyede, olayları eşi Katrine’in gözünden ve anlatımından izliyoruz. Üç oyuncu ve seyircinin katılımıyla canlanan oyun, gerçeği söylemenin gündelik hayattaki karşılığını yalın ve etkileyici bir dille sahneye taşıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karisina-gore-bir-halk-dusmani-antalya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haşim İşcan Kültür Merkezi DT Sahnesi",
+    "address": "Muratpaşa Mahallesi, Evliya Çelebi Caddesi No:55, Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "Kent yaşamını dönüştürecek kaplıcalarda ortaya çıkan sağlık riski, doktor Tomas Stockmann için çözülmesi gereken açık bir gerçektir; ama kentin geri kalanı için işler hiç de öyle değildir. Aile bağlarının, eski dostlukların ve ortak kabullerin sınandığı bu hikâyede, olayları eşi Katrine’in gözünden ve anlatımından izliyoruz. Üç oyuncu ve seyircinin katılımıyla canlanan oyun, gerçeği söylemenin gündelik hayattaki karşılığını yalın ve etkileyici bir dille sahneye taşıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karisina-gore-bir-halk-dusmani-antalya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi",
+     "fetchedAt": "2026-12-20T00:20:38+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:38+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

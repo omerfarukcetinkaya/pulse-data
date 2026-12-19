@@ -1,0 +1,96 @@
+{
+ "schemaVersion": 1,
+ "city": "kirklareli",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:21:44Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kirklareli",
+   "title": "Kırklarelispor - Kütahyaspor Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kırklareli Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318832",
+     "fetchedAt": "2026-12-20T00:21:44+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:44+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kirklareli",
+   "title": "Kırklarelispor - Ekinciler İskenderunspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kırklareli Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318849",
+     "fetchedAt": "2026-12-20T00:21:44+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:44+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kirklareli",
+   "title": "Kırklarelispor - Erzincan Futbol Yatırımları",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kırklareli Atatürk"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318867",
+     "fetchedAt": "2026-12-20T00:21:44+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:44+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

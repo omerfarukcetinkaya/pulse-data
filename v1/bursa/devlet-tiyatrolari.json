@@ -1,0 +1,922 @@
+{
+ "schemaVersion": 1,
+ "city": "bursa",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-19T21:20:58Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mükemmel Partner",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, modern bir kadın ile modern dünyanın yarattığı “mükemmel erkek” arasındaki ilişki ve ilişkinin doğurduğu çelişkileri konu alıyor. Beraber olduğu partnerinden memnun olmayan iş kadını Tina, her kadının hayalini kurduğu mükemmel erkeği yani android David’i yaratan bilim insanı Barbara ile tanışır ve macera başlar... Peki aradığı mükemmel partner gerçekten mükemmel midir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mukemmel-partner-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mukemmel-partner",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mükemmel Partner",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, modern bir kadın ile modern dünyanın yarattığı “mükemmel erkek” arasındaki ilişki ve ilişkinin doğurduğu çelişkileri konu alıyor. Beraber olduğu partnerinden memnun olmayan iş kadını Tina, her kadının hayalini kurduğu mükemmel erkeği yani android David’i yaratan bilim insanı Barbara ile tanışır ve macera başlar... Peki aradığı mükemmel partner gerçekten mükemmel midir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mukemmel-partner-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mukemmel-partner",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mükemmel Partner",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, modern bir kadın ile modern dünyanın yarattığı “mükemmel erkek” arasındaki ilişki ve ilişkinin doğurduğu çelişkileri konu alıyor. Beraber olduğu partnerinden memnun olmayan iş kadını Tina, her kadının hayalini kurduğu mükemmel erkeği yani android David’i yaratan bilim insanı Barbara ile tanışır ve macera başlar... Peki aradığı mükemmel partner gerçekten mükemmel midir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mukemmel-partner-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mukemmel-partner",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bir Yaşdönümü Rüyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir gece. Bir bavul. İki kadın. Feride ve Şirin… Biri anne, diğeri kız. Ama bu annelik kan bağıyla değil, seçimle, kabulle ve sevgiyle işlenen bir bağ. Şirin Feride’nin karnından değil, hayatından doğmuş bir evlat. Anne-kız olmak için aynı bedende başlamış bir hikâyeye mi ihtiyaç vardır, yoksa birlikte yürünmüş yollar daha mı güçlüdür? Feride yıllarca sessiz kaldığı hatıralarıyla, Şirin ise kendi köklerini anlamaya çalışarak bir bavulun içinde savrulur. Birbirlerine ne kadar yakın olduklarını ve ne kadar yabancı kaldıklarını aynı anda keşfederler. Çünkü, bazen en büyük mesafeler kan bağları…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bir-yas-donumu-ruyas-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bir-yasdonumu-ruyasi",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bir Yaşdönümü Rüyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir gece. Bir bavul. İki kadın. Feride ve Şirin… Biri anne, diğeri kız. Ama bu annelik kan bağıyla değil, seçimle, kabulle ve sevgiyle işlenen bir bağ. Şirin Feride’nin karnından değil, hayatından doğmuş bir evlat. Anne-kız olmak için aynı bedende başlamış bir hikâyeye mi ihtiyaç vardır, yoksa birlikte yürünmüş yollar daha mı güçlüdür? Feride yıllarca sessiz kaldığı hatıralarıyla, Şirin ise kendi köklerini anlamaya çalışarak bir bavulun içinde savrulur. Birbirlerine ne kadar yakın olduklarını ve ne kadar yabancı kaldıklarını aynı anda keşfederler. Çünkü, bazen en büyük mesafeler kan bağları…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bir-yas-donumu-ruyas-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bir-yasdonumu-ruyasi",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bir Yaşdönümü Rüyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir gece. Bir bavul. İki kadın. Feride ve Şirin… Biri anne, diğeri kız. Ama bu annelik kan bağıyla değil, seçimle, kabulle ve sevgiyle işlenen bir bağ. Şirin Feride’nin karnından değil, hayatından doğmuş bir evlat. Anne-kız olmak için aynı bedende başlamış bir hikâyeye mi ihtiyaç vardır, yoksa birlikte yürünmüş yollar daha mı güçlüdür? Feride yıllarca sessiz kaldığı hatıralarıyla, Şirin ise kendi köklerini anlamaya çalışarak bir bavulun içinde savrulur. Birbirlerine ne kadar yakın olduklarını ve ne kadar yabancı kaldıklarını aynı anda keşfederler. Çünkü, bazen en büyük mesafeler kan bağları…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bir-yas-donumu-ruyas-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bir-yasdonumu-ruyasi",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Barış Adası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Aynı gemide çalışan iki miço, saf ama iyi kalpli Miço Miçi ile zeki fakat bencil Miço Kiçi, fırtınada gemileri batınca birbirlerini kurtarıp ıssız bir adaya sığınırlar. Sonra adayı paylaşmaya çalışırlar hatta ada başkanlığı seçimi yaparlar... Barış Adası, küçük bir ada üzerinden çocuklara büyük bir mesaj verir: Kavga yerine oyun, savaş yerine barış, yalnızlık yerine arkadaşlık.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/baris-adasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/baris-adasi",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-04T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Çınarın Gölgesinde",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Osman Gazi’nin gördüğü çınar rüyasıyla başlayan hikâye, Bursa’nın fethine giden yolu anlatır. Sabır, dua ve mücadeleyle geçen uzun kuşatma sürecinde Osmanlılar yalnızca bir şehri değil, gönülleri de kazanmayı hedefler. Oyun, Osman Gazi’den Orhan Gazi’ye uzanan bu yolculukta Bursa’nın bir rüyanın ve yeni bir devletin doğuşuna dönüşmesini anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cinarin-golgesinde-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cinarin-golgesinde",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Çınarın Gölgesinde",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Osman Gazi’nin gördüğü çınar rüyasıyla başlayan hikâye, Bursa’nın fethine giden yolu anlatır. Sabır, dua ve mücadeleyle geçen uzun kuşatma sürecinde Osmanlılar yalnızca bir şehri değil, gönülleri de kazanmayı hedefler. Oyun, Osman Gazi’den Orhan Gazi’ye uzanan bu yolculukta Bursa’nın bir rüyanın ve yeni bir devletin doğuşuna dönüşmesini anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cinarin-golgesinde-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cinarin-golgesinde",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Çınarın Gölgesinde",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Osman Gazi’nin gördüğü çınar rüyasıyla başlayan hikâye, Bursa’nın fethine giden yolu anlatır. Sabır, dua ve mücadeleyle geçen uzun kuşatma sürecinde Osmanlılar yalnızca bir şehri değil, gönülleri de kazanmayı hedefler. Oyun, Osman Gazi’den Orhan Gazi’ye uzanan bu yolculukta Bursa’nın bir rüyanın ve yeni bir devletin doğuşuna dönüşmesini anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cinarin-golgesinde-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cinarin-golgesinde",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Çınarın Gölgesinde",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Osman Gazi’nin gördüğü çınar rüyasıyla başlayan hikâye, Bursa’nın fethine giden yolu anlatır. Sabır, dua ve mücadeleyle geçen uzun kuşatma sürecinde Osmanlılar yalnızca bir şehri değil, gönülleri de kazanmayı hedefler. Oyun, Osman Gazi’den Orhan Gazi’ye uzanan bu yolculukta Bursa’nın bir rüyanın ve yeni bir devletin doğuşuna dönüşmesini anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cinarin-golgesinde-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cinarin-golgesinde",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Çınarın Gölgesinde",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Osman Gazi’nin gördüğü çınar rüyasıyla başlayan hikâye, Bursa’nın fethine giden yolu anlatır. Sabır, dua ve mücadeleyle geçen uzun kuşatma sürecinde Osmanlılar yalnızca bir şehri değil, gönülleri de kazanmayı hedefler. Oyun, Osman Gazi’den Orhan Gazi’ye uzanan bu yolculukta Bursa’nın bir rüyanın ve yeni bir devletin doğuşuna dönüşmesini anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cinarin-golgesinde-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cinarin-golgesinde",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Çınarın Gölgesinde",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Osman Gazi’nin gördüğü çınar rüyasıyla başlayan hikâye, Bursa’nın fethine giden yolu anlatır. Sabır, dua ve mücadeleyle geçen uzun kuşatma sürecinde Osmanlılar yalnızca bir şehri değil, gönülleri de kazanmayı hedefler. Oyun, Osman Gazi’den Orhan Gazi’ye uzanan bu yolculukta Bursa’nın bir rüyanın ve yeni bir devletin doğuşuna dönüşmesini anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cinarin-golgesinde-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cinarin-golgesinde",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek, güzellik, gençlik ve kusursuz görünme arzusunun ruhunda açtığı karanlığın içinde ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek, güzellik, gençlik ve kusursuz görünme arzusunun ruhunda açtığı karanlığın içinde ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek, güzellik, gençlik ve kusursuz görünme arzusunun ruhunda açtığı karanlığın içinde ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek, güzellik, gençlik ve kusursuz görünme arzusunun ruhunda açtığı karanlığın içinde ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek, güzellik, gençlik ve kusursuz görünme arzusunun ruhunda açtığı karanlığın içinde ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek, güzellik, gençlik ve kusursuz görünme arzusunun ruhunda açtığı karanlığın içinde ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2026-12-20T00:20:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:58+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

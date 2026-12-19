@@ -1,0 +1,124 @@
+{
+ "schemaVersion": 1,
+ "city": "kahramanmaras",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:21:36Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kahramanmaras",
+   "title": "Akedaş Kahramanmaraş İstiklal Spor - Erzincan Futbol Yatırımları",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akdo Park Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318851",
+     "fetchedAt": "2026-12-20T00:21:36+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:36+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kahramanmaras",
+   "title": "Akedaş Kahramanmaraş İstiklal Spor - 52 Orduspor FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akdo Park Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318869",
+     "fetchedAt": "2026-12-20T00:21:36+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:36+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kahramanmaras",
+   "title": "Kahramanmaraş Anadolu SK - Aile Ve Sosyal Politikalar Gençlik Ve Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mehmet Dizibüyük Stadı"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374998",
+     "fetchedAt": "2026-12-20T00:21:36+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:36+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kahramanmaras",
+   "title": "Kahramanmaraş Anadolu SK - Defne Belediye SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mehmet Dizibüyük Stadı"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=375002",
+     "fetchedAt": "2026-12-20T00:21:36+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:36+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

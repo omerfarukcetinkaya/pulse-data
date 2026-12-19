@@ -1,0 +1,40 @@
+{
+ "schemaVersion": 1,
+ "city": "afyonkarahisar",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:20:23Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "afyonkarahisar",
+   "title": "Afyonkarahisar Anadolu Gücü Spor - Horozkent SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Zafer Stadı (Kocatepe)"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 1. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=350174",
+     "fetchedAt": "2026-12-20T00:20:23+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:20:23+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

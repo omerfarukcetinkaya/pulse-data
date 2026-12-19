@@ -1,0 +1,513 @@
+{
+ "schemaVersion": 1,
+ "city": "sivas",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-19T21:22:22Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Kral Olmak İstemeyen Aslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "Babası Aslan Kral'ın tacını devralmaya hazırlanan Teo bu göreve pek de istekli değil. Onun gönlünde çok daha başka bir dilek yatıyor. Karamela Ormanı'nın bir başka sakini olan Maymun Momo ise Aslan Teo'nun istemediği bu görevi almaya can atıyor. Ne dersiniz, ikisi bir anlaşma yapıp görevlerini değiştirebilir mi?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kral-olmak-istemeyen-aslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kral-olmak-istemeyen-aslan",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Kral Olmak İstemeyen Aslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "Babası Aslan Kral'ın tacını devralmaya hazırlanan Teo bu göreve pek de istekli değil. Onun gönlünde çok daha başka bir dilek yatıyor. Karamela Ormanı'nın bir başka sakini olan Maymun Momo ise Aslan Teo'nun istemediği bu görevi almaya can atıyor. Ne dersiniz, ikisi bir anlaşma yapıp görevlerini değiştirebilir mi?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kral-olmak-istemeyen-aslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kral-olmak-istemeyen-aslan",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Kral Olmak İstemeyen Aslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "Babası Aslan Kral'ın tacını devralmaya hazırlanan Teo bu göreve pek de istekli değil. Onun gönlünde çok daha başka bir dilek yatıyor. Karamela Ormanı'nın bir başka sakini olan Maymun Momo ise Aslan Teo'nun istemediği bu görevi almaya can atıyor. Ne dersiniz, ikisi bir anlaşma yapıp görevlerini değiştirebilir mi?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kral-olmak-istemeyen-aslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kral-olmak-istemeyen-aslan",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Kral Olmak İstemeyen Aslan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "Babası Aslan Kral'ın tacını devralmaya hazırlanan Teo bu göreve pek de istekli değil. Onun gönlünde çok daha başka bir dilek yatıyor. Karamela Ormanı'nın bir başka sakini olan Maymun Momo ise Aslan Teo'nun istemediği bu görevi almaya can atıyor. Ne dersiniz, ikisi bir anlaşma yapıp görevlerini değiştirebilir mi?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kral-olmak-istemeyen-aslan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kral-olmak-istemeyen-aslan",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Başıboş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "Her zamanki gibi teslimatlarına devam eden Teddy, kargosunu getirdiği ev sahibi tarafından beklenmedik bir teklif ile karşılanır. Agorafobisi nedeniyle dış dünya ile sınırlı iletişim kuran Celia, Teddy’yi akşam yemeğine davet eder. Teklifi kabul eden Teddy, bunun yeni evindeki ilk akşam olacağının farkında değildir. Kendini tüm sosyal dinamiklerden izole ederek yaşamına devam eden Celia, yalnızlığını yeni ev arkadaşı Teddy ile paylaşmaya başlamışken, kapıda davetsiz bir misafir belirir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/basibos-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/basibos",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Başıboş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "Her zamanki gibi teslimatlarına devam eden Teddy, kargosunu getirdiği ev sahibi tarafından beklenmedik bir teklif ile karşılanır. Agorafobisi nedeniyle dış dünya ile sınırlı iletişim kuran Celia, Teddy’yi akşam yemeğine davet eder. Teklifi kabul eden Teddy, bunun yeni evindeki ilk akşam olacağının farkında değildir. Kendini tüm sosyal dinamiklerden izole ederek yaşamına devam eden Celia, yalnızlığını yeni ev arkadaşı Teddy ile paylaşmaya başlamışken, kapıda davetsiz bir misafir belirir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/basibos-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/basibos",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Berlin Berlin (Duvarın Gölgesinde Bir Komedi)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "“Berlin Berlin”, Soğuk Savaş yıllarının en son döneminde, Berlin Duvarı’nın Doğu Almanya tarafının gölgesinde geçen müthiş komik talihsizliklerle dolu bir kaçış hikayesi. Emma ve Ludwig, Berlin’in Doğu tarafında yaşayan yeni evli ve idealist genç bir çifttir. Doğu Almanya’nın baskıcı komünist düzeninden bıkmış olan kahramanlarımız, kapitalist dünyayı temsil eden Batı tarafına geçerek hayatlarını özgürce yaşamanın hayalini kurmaktadırlar. Emma, Berlin Duvarı’nın dibindeki bir evde yaşayan yaşlı ve yatalak hasta bir kadına bakmak için işe girer. Ama asıl plan, evin salonundaki gizli kapıyı…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/berlin-berlin-duvarin-golgesinde-bir-komedi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/berlin-berlin-duvarin-golgesinde-bir-komedi",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Berlin Berlin (Duvarın Gölgesinde Bir Komedi)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "“Berlin Berlin”, Soğuk Savaş yıllarının en son döneminde, Berlin Duvarı’nın Doğu Almanya tarafının gölgesinde geçen müthiş komik talihsizliklerle dolu bir kaçış hikayesi. Emma ve Ludwig, Berlin’in Doğu tarafında yaşayan yeni evli ve idealist genç bir çifttir. Doğu Almanya’nın baskıcı komünist düzeninden bıkmış olan kahramanlarımız, kapitalist dünyayı temsil eden Batı tarafına geçerek hayatlarını özgürce yaşamanın hayalini kurmaktadırlar. Emma, Berlin Duvarı’nın dibindeki bir evde yaşayan yaşlı ve yatalak hasta bir kadına bakmak için işe girer. Ama asıl plan, evin salonundaki gizli kapıyı…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/berlin-berlin-duvarin-golgesinde-bir-komedi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/berlin-berlin-duvarin-golgesinde-bir-komedi",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Berlin Berlin (Duvarın Gölgesinde Bir Komedi)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "“Berlin Berlin”, Soğuk Savaş yıllarının en son döneminde, Berlin Duvarı’nın Doğu Almanya tarafının gölgesinde geçen müthiş komik talihsizliklerle dolu bir kaçış hikayesi. Emma ve Ludwig, Berlin’in Doğu tarafında yaşayan yeni evli ve idealist genç bir çifttir. Doğu Almanya’nın baskıcı komünist düzeninden bıkmış olan kahramanlarımız, kapitalist dünyayı temsil eden Batı tarafına geçerek hayatlarını özgürce yaşamanın hayalini kurmaktadırlar. Emma, Berlin Duvarı’nın dibindeki bir evde yaşayan yaşlı ve yatalak hasta bir kadına bakmak için işe girer. Ama asıl plan, evin salonundaki gizli kapıyı…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/berlin-berlin-duvarin-golgesinde-bir-komedi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/berlin-berlin-duvarin-golgesinde-bir-komedi",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Berlin Berlin (Duvarın Gölgesinde Bir Komedi)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "“Berlin Berlin”, Soğuk Savaş yıllarının en son döneminde, Berlin Duvarı’nın Doğu Almanya tarafının gölgesinde geçen müthiş komik talihsizliklerle dolu bir kaçış hikayesi. Emma ve Ludwig, Berlin’in Doğu tarafında yaşayan yeni evli ve idealist genç bir çifttir. Doğu Almanya’nın baskıcı komünist düzeninden bıkmış olan kahramanlarımız, kapitalist dünyayı temsil eden Batı tarafına geçerek hayatlarını özgürce yaşamanın hayalini kurmaktadırlar. Emma, Berlin Duvarı’nın dibindeki bir evde yaşayan yaşlı ve yatalak hasta bir kadına bakmak için işe girer. Ama asıl plan, evin salonundaki gizli kapıyı…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/berlin-berlin-duvarin-golgesinde-bir-komedi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/berlin-berlin-duvarin-golgesinde-bir-komedi",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Çayırın En Tuhaf Yuvası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Sivas DT Fuaye",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "“Çayırın En Tuhaf Yuvası”, çalışkan Minik Serçe’nin birbirinden farklı dostlarıyla kurduğu sıcacık bir yuvayı konu ediniyor. Sizce hiç birbirine benzemeyen kuşlar ve bir sincap aynı yuvada mutlu olabilir mi? Hadi gelin, bu tuhaf ama sevgi dolu ailenin hikâyesini, bizi yaprakların arasından izleyen Tırtıl’dan dinleyelim!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cayirin-en-tuhaf-yuvasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Sivas'ta 108 Gün",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "Her şeyin bittiği söylenirken, bir insanın ve bir milletin yeniden ayağa kalkmasını ne sağlar? “Sivas’ta 108 Gün”, Mustafa Kemal Paşa’nın İstanbul’dan Anadolu’ya uzanan zorlu yolculuğunu ve Sivas’ta bir milletin ortak iradesine dönüşen bağımsızlık mücadelesini sahneye taşıyor. Seyirciyi kurtuluşun henüz bir ihtimal olduğu günlere davet ediyor. Dönemin Sivas Valisi Reşit Paşa’nın hatıralarından beslenen oyun; işgalin, yoksulluğun ve siyasi baskıların ortasında alınan kararları, yaşanan tereddütleri ve ödenen bedelleri anlatıyor. Mustafa Kemal’in kararlılığına, bir valinin vicdani hesaplaşması…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sivasta-108-gun",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Sivas'ta 108 Gün",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "Her şeyin bittiği söylenirken, bir insanın ve bir milletin yeniden ayağa kalkmasını ne sağlar? “Sivas’ta 108 Gün”, Mustafa Kemal Paşa’nın İstanbul’dan Anadolu’ya uzanan zorlu yolculuğunu ve Sivas’ta bir milletin ortak iradesine dönüşen bağımsızlık mücadelesini sahneye taşıyor. Seyirciyi kurtuluşun henüz bir ihtimal olduğu günlere davet ediyor. Dönemin Sivas Valisi Reşit Paşa’nın hatıralarından beslenen oyun; işgalin, yoksulluğun ve siyasi baskıların ortasında alınan kararları, yaşanan tereddütleri ve ödenen bedelleri anlatıyor. Mustafa Kemal’in kararlılığına, bir valinin vicdani hesaplaşması…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sivasta-108-gun",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Sivas'ta 108 Gün",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "Her şeyin bittiği söylenirken, bir insanın ve bir milletin yeniden ayağa kalkmasını ne sağlar? “Sivas’ta 108 Gün”, Mustafa Kemal Paşa’nın İstanbul’dan Anadolu’ya uzanan zorlu yolculuğunu ve Sivas’ta bir milletin ortak iradesine dönüşen bağımsızlık mücadelesini sahneye taşıyor. Seyirciyi kurtuluşun henüz bir ihtimal olduğu günlere davet ediyor. Dönemin Sivas Valisi Reşit Paşa’nın hatıralarından beslenen oyun; işgalin, yoksulluğun ve siyasi baskıların ortasında alınan kararları, yaşanan tereddütleri ve ödenen bedelleri anlatıyor. Mustafa Kemal’in kararlılığına, bir valinin vicdani hesaplaşması…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sivasta-108-gun",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sivas",
+   "title": "Sivas'ta 108 Gün",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Atatürk Kültür Merkezi Sahnesi",
+    "address": "Halil Rıfat Paşa Mahallesi, Mumbaba Caddesi, 58040 Merkez/Sivas"
+   },
+   "performers": [],
+   "description": "Her şeyin bittiği söylenirken, bir insanın ve bir milletin yeniden ayağa kalkmasını ne sağlar? “Sivas’ta 108 Gün”, Mustafa Kemal Paşa’nın İstanbul’dan Anadolu’ya uzanan zorlu yolculuğunu ve Sivas’ta bir milletin ortak iradesine dönüşen bağımsızlık mücadelesini sahneye taşıyor. Seyirciyi kurtuluşun henüz bir ihtimal olduğu günlere davet ediyor. Dönemin Sivas Valisi Reşit Paşa’nın hatıralarından beslenen oyun; işgalin, yoksulluğun ve siyasi baskıların ortasında alınan kararları, yaşanan tereddütleri ve ödenen bedelleri anlatıyor. Mustafa Kemal’in kararlılığına, bir valinin vicdani hesaplaşması…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sivasta-108-gun",
+     "fetchedAt": "2026-12-20T00:22:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:22+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

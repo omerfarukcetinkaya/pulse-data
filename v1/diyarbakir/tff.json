@@ -1,0 +1,152 @@
+{
+ "schemaVersion": 1,
+ "city": "diyarbakir",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:21:03Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Diyarbekir Spor - Eti Gübre Mazıdağı Fosfat Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Seyrantepe 2 Nolu Çim Saha"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319942",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Diyarbekir Spor - Yeni Mersin İdmanyurdu Futbol",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Seyrantepe 2 Nolu Çim Saha"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319961",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Diyarbekir Spor - Ağrı 1970 SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Seyrantepe 2 Nolu Çim Saha"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319674",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Amed Sportif Faaliyetler - Beşiktaş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Seyrantepe 1 Nolu Çim Saha Diyarbakır"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320710",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "diyarbakir",
+   "title": "Amed Sportif Faaliyetler - Safi MCL Bentonit Ünye Kadın SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-13T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Seyrantepe 1 Nolu Çim Saha Diyarbakır"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320818",
+     "fetchedAt": "2026-12-20T00:21:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:03+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

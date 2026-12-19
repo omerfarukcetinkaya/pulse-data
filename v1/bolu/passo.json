@@ -1,0 +1,417 @@
+{
+ "schemaVersion": 1,
+ "city": "bolu",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:47Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bolu",
+   "title": "Discman 90’lar & 2000’ler Türkçe Pop Gecesi | Bolu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T22:00:00+03:00",
+   "endsAt": "2026-12-27T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "6:45 KK Bolu",
+    "address": "Paşaköy, 14100 Bolu Merkez/Bolu",
+    "lat": 40.731746,
+    "lng": 31.565108
+   },
+   "performers": [],
+   "description": "90’lar ve 2000’ler Türkçe popunun hafızalara kazınan şarkıları Discman gecesinde yeniden hayat buluyor. İmge Yapım organizasyonuyla 6:45 KK Bolu’da gerçekleşecek etkinlikte nostalji ve dans bir araya geliyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/13082026100544-disc.jpg",
+   "priceMin": 350.0,
+   "priceMax": 400.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/discman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/13680323",
+     "priceMin": 350.0,
+     "priceMax": 400.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/discman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/13680323",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bolu",
+   "title": "Discman 90’lar & 2000’ler Türkçe Pop Gecesi | Bolu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T22:00:00+03:00",
+   "endsAt": "2027-01-17T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "6:45 KK Bolu",
+    "address": "Paşaköy, 14100 Bolu Merkez/Bolu",
+    "lat": 40.731746,
+    "lng": 31.565108
+   },
+   "performers": [],
+   "description": "90’lar ve 2000’ler Türkçe popunun hafızalara kazınan şarkıları Discman gecesinde yeniden hayat buluyor. İmge Yapım organizasyonuyla 6:45 KK Bolu’da gerçekleşecek etkinlikte nostalji ve dans bir araya geliyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/13082026100544-disc.jpg",
+   "priceMin": 400.0,
+   "priceMax": 500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/discman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/14592319",
+     "priceMin": 400.0,
+     "priceMax": 500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/discman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/14592319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bolu",
+   "title": "Walkman | Bolu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T22:00:00+03:00",
+   "endsAt": "2027-01-24T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "6:45 KK Bolu",
+    "address": "Paşaköy, 14100 Bolu Merkez/Bolu",
+    "lat": 40.731746,
+    "lng": 31.565108
+   },
+   "performers": [],
+   "description": "Walkman – 90'lar & 2000'ler Türkçe Pop Gecesi, İmge Yapım organizasyonuyla 23 Ocak 2027 Cumartesi akşamı 6:45 KK Bolu'da müzikseverlerle buluşuyor. Biletler Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/15122026130320-walkman.png",
+   "priceMin": 400.0,
+   "priceMax": 500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/walkman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/14596319",
+     "priceMin": 400.0,
+     "priceMax": 500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/walkman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/14596319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bolu",
+   "title": "Discman 90’lar & 2000’ler Türkçe Pop Gecesi | Bolu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-27T22:00:00+03:00",
+   "endsAt": "2027-03-28T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "6:45 KK Bolu",
+    "address": "Paşaköy, 14100 Bolu Merkez/Bolu",
+    "lat": 40.731746,
+    "lng": 31.565108
+   },
+   "performers": [],
+   "description": "90’lar ve 2000’ler Türkçe popunun hafızalara kazınan şarkıları Discman gecesinde yeniden hayat buluyor. İmge Yapım organizasyonuyla 6:45 KK Bolu’da gerçekleşecek etkinlikte nostalji ve dans bir araya geliyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/13082026100544-disc.jpg",
+   "priceMin": 400.0,
+   "priceMax": 500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/discman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/14593319",
+     "priceMin": 400.0,
+     "priceMax": 500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/discman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/14593319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bolu",
+   "title": "Flashback 90'lar Türkçe Pop Gecesi | Bolu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-10T22:00:00+03:00",
+   "endsAt": "2027-04-11T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "6:45 KK Bolu",
+    "address": "Paşaköy, 14100 Bolu Merkez/Bolu",
+    "lat": 40.731746,
+    "lng": 31.565108
+   },
+   "performers": [],
+   "description": "90’lar Türkçe popunun hafızalara kazınan şarkıları Flashback 90'lar Türkçe Pop gecesinde yeniden hayat buluyor. İmge Yapım organizasyonuyla 6:45 KK Bolu’da gerçekleşecek etkinlikte nostalji ve dans bir araya geliyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/16112026160130-img_2884.png",
+   "priceMin": 400.0,
+   "priceMax": 500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/flashback-90lar-turkce-pop-gecesi-645-kk-bolu/14591319",
+     "priceMin": 400.0,
+     "priceMax": 500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/flashback-90lar-turkce-pop-gecesi-645-kk-bolu/14591319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bolu",
+   "title": "Happy Girls Night | Bolu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-17T22:00:00+03:00",
+   "endsAt": "2027-04-18T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "6:45 KK Bolu",
+    "address": "Paşaköy, 14100 Bolu Merkez/Bolu",
+    "lat": 40.731746,
+    "lng": 31.565108
+   },
+   "performers": [],
+   "description": "Müzik, dans ve eğlence Happy Girls Night’ta bir araya geliyor! İmge Yapım organizasyonuyl a 6:45 KK Bolu’da gerçekleşecek gecede enerjisi yüksek şarkılar ve eğlence dolu saatler sizleri bekliyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11082026182817-img_2895.png",
+   "priceMin": 400.0,
+   "priceMax": 491.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/happy-girls-night-645-kk-bolu/14595319",
+     "priceMin": 400.0,
+     "priceMax": 491.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/happy-girls-night-645-kk-bolu/14595319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bolu",
+   "title": "Walkman | Bolu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-22T22:00:00+03:00",
+   "endsAt": "2027-04-23T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "6:45 KK Bolu",
+    "address": "Paşaköy, 14100 Bolu Merkez/Bolu",
+    "lat": 40.731746,
+    "lng": 31.565108
+   },
+   "performers": [],
+   "description": "Walkman – 90'lar & 2000'ler Türkçe Pop Gecesi, İmge Yapım organizasyonuyla 22 Nisan 2027 Perşembe akşamı 6:45 KK Bolu'da müzikseverlerle buluşuyor. Biletler Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/15122026130320-walkman.png",
+   "priceMin": 400.0,
+   "priceMax": 500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/walkman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/14597319",
+     "priceMin": 400.0,
+     "priceMax": 500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/walkman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/14597319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bolu",
+   "title": "Discman 90’lar & 2000’ler Türkçe Pop Gecesi | Bolu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-08T22:00:00+03:00",
+   "endsAt": "2027-05-09T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "6:45 KK Bolu",
+    "address": "Paşaköy, 14100 Bolu Merkez/Bolu",
+    "lat": 40.731746,
+    "lng": 31.565108
+   },
+   "performers": [],
+   "description": "90’lar ve 2000’ler Türkçe popunun hafızalara kazınan şarkıları Discman gecesinde yeniden hayat buluyor. İmge Yapım organizasyonuyla 6:45 KK Bolu’da gerçekleşecek etkinlikte nostalji ve dans bir araya geliyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/13082026100544-disc.jpg",
+   "priceMin": 400.0,
+   "priceMax": 500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/discman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/14594319",
+     "priceMin": 400.0,
+     "priceMax": 500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/discman-90lar-2000ler-turkce-pop-gecesi-645-kk-bolu/14594319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bolu",
+   "title": "Flashback 90'lar Türkçe Pop Gecesi | Bolu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-22T22:00:00+03:00",
+   "endsAt": "2027-05-23T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "6:45 KK Bolu",
+    "address": "Paşaköy, 14100 Bolu Merkez/Bolu",
+    "lat": 40.731746,
+    "lng": 31.565108
+   },
+   "performers": [],
+   "description": "90’lar Türkçe popunun hafızalara kazınan şarkıları Flashback 90'lar Türkçe Pop gecesinde yeniden hayat buluyor. İmge Yapım organizasyonuyla 6:45 KK Bolu’da gerçekleşecek etkinlikte nostalji ve dans bir araya geliyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/16112026160130-img_2884.png",
+   "priceMin": 400.0,
+   "priceMax": 500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/flashback-90lar-turkce-pop-gecesi-645-kk-bolu/14591320",
+     "priceMin": 400.0,
+     "priceMax": 500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/flashback-90lar-turkce-pop-gecesi-645-kk-bolu/14591320",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

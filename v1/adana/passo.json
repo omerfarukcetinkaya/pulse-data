@@ -1,0 +1,192 @@
+{
+ "schemaVersion": 1,
+ "city": "adana",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T06:30:09Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Olağanüstü Bir Gece | Adana",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T20:00:00+03:00",
+   "endsAt": "2027-01-10T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Adana Büyükşehir Belediyesi Şehir Tiyatrosu Salonu",
+    "address": "Reşatbey, Atatürk Cd. No:1, 01120 Seyhan/Adana",
+    "lat": 36.993141,
+    "lng": 35.323449
+   },
+   "performers": [],
+   "description": "Stefan Zweig’ın insan ruhunun en derin köşelerine dokunan başyapıtlarından “Olağanüstü Bir Gece” sahnede. Bir gecede değişen bir hayatın hikâyesini anlatan bu özel oyun; insanın yalnızlığına, tutkularına, kaybettiklerine ve yeniden hissetme arzusuna çarpıcı bir şekilde ışık tutuyor. Stefan Zweig’ın zamansız anlatımı; sahnede kimi zaman duygusal, kimi zaman ironik, kimi zaman da şaşırtıcı derecede eğlenceli bir atmosfer yaratıyor. Tek kişilik performansıyla Barbaros Uzunöner, seyirciyi sıradan bir gecenin içinde başlayan olağanüstü bir yolculuğa davet ediyor. İç dünyamızın karanlık ve tuhaf…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22112026152657-olaganustu-bir-gece-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-adana-buyuksehir-belediyesi-tiyatro-salonu-passo/14205320",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-adana-buyuksehir-belediyesi-tiyatro-salonu-passo/14205320",
+     "fetchedAt": "2026-12-19T09:30:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T09:30:09+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Evlilikte Ufak Tefek Cinayetler | Adana",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:00:00+03:00",
+   "endsAt": "2027-01-30T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "01 Burda PGM - Adana",
+    "address": "Ahmet Remzi Yüreğir Mah. Erdal Acet Cad.NO:1 Seyhan/Adana",
+    "lat": 36.993573,
+    "lng": 35.307268
+   },
+   "performers": [],
+   "description": "Evlilikte Ufak Tefek Cinayetler, Dolunay Soysert ve Bülent İnal’ın çarpıcı performanslarıyla, sırların, yalanların ve tehlikeli oyunların gölgesinde evlilik kurumunun çatışmalarla örülü yüzünü sahneye taşıyor. Eric-Emmanuel Schmitt’in oyunu, Ersin Umut Güler’in rejisiyle, bir çiftin geçmişi ve gerçekleri arasında soluksuz bir hesaplaşmaya dönüşüyor. Estetik soyutlamalardan ve çağdaş sanat pratiklerinden ilham alan sahneleme bilinçdışının kaygan zemini üzerinde evliliği bir ritüel, bir labirent ve eksik parçalarını arayan bir deneyime dönüştürüyor. Gerçek ile temsil arasındaki sınırların…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/07122026093719-eutccc.png",
+   "priceMin": 1680.0,
+   "priceMax": 1680.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/evlilikte-ufak-tefek-cinayetler-tiyatro-bileti-01-burda-pgm-adana/14470319",
+     "priceMin": 1680.0,
+     "priceMax": 1680.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/evlilikte-ufak-tefek-cinayetler-tiyatro-bileti-01-burda-pgm-adana/14470319",
+     "fetchedAt": "2026-12-19T09:30:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T09:30:09+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Seninle Evlenir miyim? | Adana",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T20:00:00+03:00",
+   "endsAt": "2027-02-07T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Adana Büyükşehir Belediyesi Şehir Tiyatrosu Salonu",
+    "address": "Reşatbey, Atatürk Cd. No:1, 01120 Seyhan/Adana",
+    "lat": 36.993141,
+    "lng": 35.323449
+   },
+   "performers": [],
+   "description": "Haldun Dormen süpervizörlüğünde uzun yıllar sahnelenen ödüllü komedi sahnede. Melda Gür ve Barbaros Uzunöner’in rol aldığı mizah dozu yüksek komedi. Tanışma, sevgili olma, evlenme kararı alma, düğün hazırlıkları, düğün, evlilik hayatı gibi konuların işlendiği bir ilişkiler komedisi. Türkiye’nin en çok sahnelenen oyunlarından biri olan SENİNLE EVLENİR MİYİM? güldürmeye devam ediyor. FREUD’UN İNSANLARI, ETİK ALKOL, BOŞANMA TEKLİFİ oyunlarının yazarı Barbaros Uzunöner’in yazıp yönettiği oyun, sahneleniş tarzı ve kurgusu ile çok eğlendiriyor. “Çok güzel yazılmış, harika bir komedi. Herkesin…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026194141-bosanma-teklifi-2025-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-adana-buyuksehir-belediyesi-tiyatro-salonu-passo/14573319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-adana-buyuksehir-belediyesi-tiyatro-salonu-passo/14573319",
+     "fetchedAt": "2026-12-19T09:30:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T09:30:09+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Baba | Adana",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-16T20:00:00+03:00",
+   "endsAt": "2027-02-16T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "01 Burda PGM - Adana",
+    "address": "Ahmet Remzi Yüreğir Mah. Erdal Acet Cad.NO:1 Seyhan/Adana",
+    "lat": 36.993573,
+    "lng": 35.307268
+   },
+   "performers": [],
+   "description": "Baba (Tek perde) Zamanın akışı giderek çözülürken, hafızanın ince çizgileri silikleşti; tanıdık yüzler yabancılaştı; bildik olanın sınırları kayboldu. Gerçek ile hayal, dün ile bugün, baba kız arasındaki bağın içinde eriyip birbirine karıştı. \"Baba\", hatırlamanın ve unutmanın arasında salınan bu yolculuğa dair bir deneyim sunarak zamanın karşısında insan olmanın anlamını yeniden düşündürüyor. 12 yaş ve üzeri seyirciler için uygundur. Orijinal Adı: Le Père Yazan: Florian Zeller Çeviren: Ezgi Coşkun Yöneten: Muharrem Özcan Dekor Tasarımı: Kerem Çetinel Kostüm Tasarımı: Makbule Mercan Hareket…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/07122026165825-babapasso.jpg",
+   "priceMin": 3696.0,
+   "priceMax": 3696.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-tiyatro-bileti-01-burda-pgm-adana/14468321",
+     "priceMin": 3696.0,
+     "priceMax": 3696.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-tiyatro-bileti-01-burda-pgm-adana/14468321",
+     "fetchedAt": "2026-12-19T09:30:09+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T09:30:09+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

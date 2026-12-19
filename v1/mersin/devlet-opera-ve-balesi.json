@@ -1,0 +1,567 @@
+{
+ "schemaVersion": 1,
+ "city": "mersin",
+ "source": "Devlet Opera ve Balesi",
+ "generatedAt": "2026-12-19T21:21:52Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "KONSER",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "TARSUS MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2270/afis/aralik_deniz_muzesi.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147314&Signature=P3%2FRc2fp%2Bf%2BCRBAAtntu9bso%2BgI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/konser-2270",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "KONSER",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN DENİZ MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2270/afis/aralik_deniz_muzesi.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147314&Signature=P3%2FRc2fp%2Bf%2BCRBAAtntu9bso%2BgI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/konser-2270",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1409/afis/whatsapp_image_2026-12-11_at_14.33.40.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147315&Signature=ONzR%2FnO7%2FpkZZ800hQn%2BRzoB%2BF…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-1409",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "YENİ YIL KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/183/afis/whatsapp_image_2026-12-14_at_15.21.02.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147316&Signature=sX3Of9wx4pP0HQcuDA1gwjDbWtI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/yeni-yil-konseri-183",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "AKDENİZ’DE UYANIŞ 1922",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3265/afis/whatsapp_image_2026-12-16_at_16.25.27_(1).webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147316&Signature=LoJalaM3QKtt8f3WDSDl1ap1CNA%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/akdenizde-uyanis-1922-3265",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1409/afis/whatsapp_image_2026-12-11_at_14.33.40.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147315&Signature=ONzR%2FnO7%2FpkZZ800hQn%2BRzoB%2BF…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-1409",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1409/afis/whatsapp_image_2026-12-11_at_14.33.40.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147315&Signature=ONzR%2FnO7%2FpkZZ800hQn%2BRzoB%2BF…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-1409",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "AZERBAYCAN EZGİLERİYLE BİR AKŞAM",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN KÜLTÜR MERKEZİ ŞEREF SALONU"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/azerbaycan-ezgileriyle-bir-aksam-3427",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "MELODİLERLE YENİ YIL COŞKUSU",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN KÜLTÜR MERKEZİ ŞEREF SALONU"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/melodilerle-yeni-yil-coskusu-3429",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "KÜÇÜK BİR MUCİZE",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3428/afis/whatsapp_image_2026-12-07_at_14.43.23.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147317&Signature=OZpsmzYfDgJiaOK8cUhqFY%2FFkpQ%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/kucuk-bir-mucize-3428",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "KÜÇÜK BİR MUCİZE",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3428/afis/whatsapp_image_2026-12-07_at_14.43.23.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147317&Signature=OZpsmzYfDgJiaOK8cUhqFY%2FFkpQ%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/kucuk-bir-mucize-3428",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "KONSER",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN DENİZ MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2270/afis/aralik_deniz_muzesi.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147314&Signature=P3%2FRc2fp%2Bf%2BCRBAAtntu9bso%2BgI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/konser-2270",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1409/afis/whatsapp_image_2026-12-11_at_14.33.40.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147315&Signature=ONzR%2FnO7%2FpkZZ800hQn%2BRzoB%2BF…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-1409",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "KONSER",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "TARSUS MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2270/afis/aralik_deniz_muzesi.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147314&Signature=P3%2FRc2fp%2Bf%2BCRBAAtntu9bso%2BgI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/konser-2270",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1409/afis/whatsapp_image_2026-12-11_at_14.33.40.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147315&Signature=ONzR%2FnO7%2FpkZZ800hQn%2BRzoB%2BF…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-1409",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "ÜÇ TENOR",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-19T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN KÜLTÜR MERKEZİ ŞEREF SALONU"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/uc-tenor-3431",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "I PAGLIACCI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/i-pagliacci-3430",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "I PAGLIACCI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/i-pagliacci-3430",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "İTALYAN EZGİLERİYLE BİR AKŞAM",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN KÜLTÜR MERKEZİ ŞEREF SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3386/afis/whatsapp_image_2026-11-09_at_11.38.00.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147318&Signature=BQADzPbWtwupM4poZl1EcNHJdZA%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/italyan-ezgileriyle-bir-aksam-3386",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "KÜÇÜK BİR MUCİZE",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MERSİN OPERA BÜYÜK SAHNE"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3428/afis/whatsapp_image_2026-12-07_at_14.43.23.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798147317&Signature=OZpsmzYfDgJiaOK8cUhqFY%2FFkpQ%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/kucuk-bir-mucize-3428",
+     "fetchedAt": "2026-12-20T00:21:52+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:21:52+03:00",
+   "categoryHint": "classical"
+  }
+ ]
+}

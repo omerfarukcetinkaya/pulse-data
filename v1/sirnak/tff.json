@@ -1,0 +1,40 @@
+{
+ "schemaVersion": 1,
+ "city": "sirnak",
+ "source": "TFF",
+ "generatedAt": "2026-12-19T21:22:21Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sirnak",
+   "title": "Şırnak Kadın SK - Siverek Kadın SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Silopi İlçe"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 1. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=350172",
+     "fetchedAt": "2026-12-20T00:22:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-20T00:22:21+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}
