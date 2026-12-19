@@ -1,0 +1,586 @@
+{
+ "schemaVersion": 1,
+ "city": "denizli",
+ "source": "Sites",
+ "generatedAt": "2026-12-19T18:53:01Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "1f30a3c3b18e1f53",
+   "seriesId": "790e9c9762134a0c",
+   "city": "denizli",
+   "title": "Pangea",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/pangea",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/pangea",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "3a9a48143a5e1ac1",
+   "seriesId": "a72fe7913ccaf118",
+   "city": "denizli",
+   "title": "Blues Gecesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/blues-gecesi",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/blues-gecesi",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "cc5579eb471b593a",
+   "seriesId": "386f548d800c6826",
+   "city": "denizli",
+   "title": "Yerden Yüksek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/yerden-yuksek",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/yerden-yuksek",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "745087f4093b87d1",
+   "seriesId": "9a5f1fea03cf671b",
+   "city": "denizli",
+   "title": "Rotaband",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/rotaband",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/rotaband",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "abb17e31099bcad3",
+   "seriesId": "934d11591a107828",
+   "city": "denizli",
+   "title": "Necati ve Saykolar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/necati-ve-saykolar",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/necati-ve-saykolar",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "d68c2f421fbca0b2",
+   "seriesId": "c28d935cfc724c44",
+   "city": "denizli",
+   "title": "Yıl başı Temalı Broş Tasarım Atöliyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T11:00:00+03:00",
+   "timeTbd": false,
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/yil-basi-temali-bros-tasarim-atoliyesi",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/yil-basi-temali-bros-tasarim-atoliyesi",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "70fca5b1bd03fba9",
+   "seriesId": "208f6b4c47212c5f",
+   "city": "denizli",
+   "title": "Tekil-A",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/tekil-a",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/tekil-a",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "86f54c1d1d050cae",
+   "seriesId": "18649b5891e95595",
+   "city": "denizli",
+   "title": "Takıntılar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çatalçeşme Oda Tiyatrosu"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/takintilar-kopya",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/takintilar-kopya",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "9f6ad205248078f1",
+   "seriesId": "2aebbe86ce055d80",
+   "city": "denizli",
+   "title": "Kuaförde Bir Gün",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "T.C. Denizli Büyükşehir Belediyesi Kongre ve Kültür Merkezi - Fatma Yıldız Salonu"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/kuaforde-bir-gun-kopya",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/kuaforde-bir-gun-kopya",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "2237cefd99732702",
+   "seriesId": "6325c1bfa1c918b8",
+   "city": "denizli",
+   "title": "Eskidendi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/eskidendi",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/eskidendi",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "9dd872d70892c1f3",
+   "seriesId": "6eb5633500eff56e",
+   "city": "denizli",
+   "title": "Homeless",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/homeless",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/homeless",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "234b2733929a51dc",
+   "seriesId": "14d994af0894f037",
+   "city": "denizli",
+   "title": "Bedük",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/beduk",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/beduk",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "d35e043658ed1ee5",
+   "seriesId": "c0223bd9a3d157d0",
+   "city": "denizli",
+   "title": "YKFL Yankı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/ykfl-yanki",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/ykfl-yanki",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "1071f9b113deb376",
+   "seriesId": "9956c84d105fb327",
+   "city": "denizli",
+   "title": "Universal Groove Caravan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T17:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/universal-groove-caravan",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/universal-groove-caravan",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "fb60d612e9491032",
+   "seriesId": "291aaa0825026e04",
+   "city": "denizli",
+   "title": "Yeni Türkü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/yeni-turku",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/yeni-turku",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "5d2c17fa5472c9e4",
+   "seriesId": "e180cf684627619e",
+   "city": "denizli",
+   "title": "Komplex",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/komplex",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/komplex",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "509d39475665101a",
+   "seriesId": "f11953f2cb85af6a",
+   "city": "denizli",
+   "title": "Elif Buse Aşan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-31T19:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çamlık Bulvarı, Pamukkale / Denizli"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/elif-buse-asan",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/elif-buse-asan",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  },
+  {
+   "id": "1a3e9338645ea1ec",
+   "seriesId": "4b69f7a5294abb2a",
+   "city": "denizli",
+   "title": "Görkem Ağar Konseri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "T.C. Denizli Büyükşehir Belediyesi Kongre ve Kültür Merkezi - Mehmet Gazi Salonu"
+   },
+   "performers": [],
+   "description": "Anadolu'dan Dünyaya Tuşlanın Yolculuğu",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/gorkem-agar-konseri",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/gorkem-agar-konseri",
+     "fetchedAt": "2026-12-19T07:27:41Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T07:27:41Z"
+  }
+ ]
+}
