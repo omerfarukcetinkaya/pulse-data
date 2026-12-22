@@ -38,6 +38,8 @@ permissions:
 
 env:
   CODE_REPO: ${{ vars.PULSE_CODE_REPO || format('{0}/pulse', github.repository_owner) }}
+  # App Store mode (pipeline/pulse/store.py): set repo variable PULSE_STORE_MODE=1 to publish only store-safe sources
+  PULSE_STORE_MODE: ${{ vars.PULSE_STORE_MODE || '0' }}
   SHARDS: 6
 
 jobs:
@@ -224,6 +226,7 @@ jobs:
           fi
           echo "parts: ${parts[*]}" | tee -a "$GITHUB_STEP_SUMMARY"
           uv run pulse merge --out out "${parts[@]}"
+          uv run pulse store-tree --out out | tee -a "$GITHUB_STEP_SUMMARY"   # the App Store build's data
           uv run pulse stats --out out | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Publish
@@ -234,11 +237,14 @@ jobs:
           cp -R site/. out/
           touch out/.nojekyll
           cd out
-          rm -rf .git
-          git init -q -b gh-pages
+          # The tree keeps the shards that left the manifest for a while (pulse/retain.py: phones on the old
+          # manifest), so it is a few times the live data. Committing on top of the gh-pages checkout (a new
+          # root commit, not a fresh repo) lets the push send only the new shards; without a checkout, a fresh one.
+          [ -d .git ] || git init -q
+          git checkout -q --orphan pages-publish
           git config user.name "pulse-bot"
           git config user.email "pulse-bot@users.noreply.github.com"
           git add -A
           git commit -qm "Data $(date -u +%Y-%m-%dT%H:%MZ)"
           # Single-commit branch keeps the data repo small; history lives in the run logs.
-          git push -fq "https://x-access-token:${TOKEN}@github.com/${REPO}.git" gh-pages
+          git push -fq "https://x-access-token:${TOKEN}@github.com/${REPO}.git" HEAD:gh-pages
