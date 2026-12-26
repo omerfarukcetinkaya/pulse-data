@@ -1,0 +1,142 @@
+name: Quick Watcher publish
+
+# The Watcher's events (the `Sites` source: the home server's site crawls + the pages the owner saved in his own
+# browser) between two full crawls (owner, 2026-12-19). The home server (deploy/server/sites_quick.sh) force-pushes
+# only their feed files to branch sites-feed when they changed and the last publish is >= 2 h old; that push starts
+# this run, which replaces only the Sites events of the touched cities in the live data (`pulse quick-publish`,
+# pulse/quick.py: same dedupe, image rules, shards and manifest as the full crawl), carries every other source and
+# publishes. A push event reads the workflow from the pushed commit, so the feed commit carries this file.
+# Source of truth: deploy/pulse-data/ in the code repo.
+
+on:
+  push:
+    branches: [sites-feed]
+  workflow_dispatch:
+
+# A newer feed push replaces an older quick run; the gh-pages writer lock is the publish job's group below.
+concurrency:
+  group: pulse-quick
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  actions: read
+
+env:
+  CODE_REPO: ${{ vars.PULSE_CODE_REPO || format('{0}/pulse', github.repository_owner) }}
+  # App Store mode (pipeline/pulse/store.py): set repo variable PULSE_STORE_MODE=1 to publish only store-safe sources
+  PULSE_STORE_MODE: ${{ vars.PULSE_STORE_MODE || '0' }}
+
+jobs:
+  wait:
+    name: wait for a full crawl
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      # A full crawl in progress wins: this run waits until it has published (the crawl takes ~1.5 h), then
+      # skips when that crawl already carried newer Watcher data (the server's llm-feed push, which also writes
+      # the Sites files, came after this feed and a crawl started after it published).
+      - name: Wait while a full crawl runs
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+        run: |
+          active() {
+            for s in in_progress queued waiting pending requested; do
+              gh run list -R "$REPO" -w crawl.yml -s "$s" -L 5 --json databaseId --jq '.[].databaseId'
+            done | head -1
+          }
+          waited=0
+          while [ -n "$(active)" ]; do
+            [ "$waited" -ge 270 ] && { echo "a full crawl still runs after $waited min: skipping" | tee -a "$GITHUB_STEP_SUMMARY"; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; }
+            [ "$waited" -eq 0 ] && echo "a full crawl runs: waiting for it" | tee -a "$GITHUB_STEP_SUMMARY"
+            sleep 60; waited=$((waited + 1))
+          done
+          run=true
+          feed_at=$(gh api "repos/$REPO/commits/$SHA" --jq '.commit.committer.date' | xargs -I{} date -u -d {} +%s)
+          llm_at=$(gh api "repos/$REPO/commits/llm-feed" --jq '.commit.committer.date' | xargs -I{} date -u -d {} +%s || echo 0)
+          if [ "${llm_at:-0}" -gt "$feed_at" ]; then
+            ids=$(gh run list -R "$REPO" -w crawl.yml -s success -L 10 --json databaseId,startedAt \
+                  --jq ".[] | select((.startedAt | fromdateiso8601) > $llm_at) | .databaseId" || true)
+            for id in $ids; do
+              if gh run view "$id" -R "$REPO" --json jobs \
+                   --jq '.jobs[] | select(.name == "publish" and .conclusion == "success") | .name' | grep -q publish; then
+                echo "full crawl $id started after a newer llm-feed push and published: skipping" | tee -a "$GITHUB_STEP_SUMMARY"
+                run=false; break
+              fi
+            done
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
+  publish:
+    name: quick publish
+    needs: wait
+    if: needs.wait.outputs.run == 'true'
+    # One writer of gh-pages at a time: the full crawl's publish job holds the same group.
+    concurrency:
+      group: pulse-data-pages
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: code/pipeline
+    steps:
+      - name: Check out crawler code
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ env.CODE_REPO }}
+          ssh-key: ${{ secrets.PULSE_CODE_KEY }}
+          path: code
+
+      - name: Fetch published data
+        uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+          path: code/pipeline/out
+
+      - name: Fetch the Watcher feed
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          path: code/pipeline/sites-feed
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+          cache-dependency-glob: code/pipeline/uv.lock
+
+      - name: Test the quick merge
+        run: uv run --extra dev pytest -q tests/test_quick.py tests/test_storetree.py
+
+      - name: Replace the Sites events
+        id: merge
+        run: |
+          uv run pulse quick-publish --out out --feed sites-feed | tee quick.log
+          tail -1 quick.log >> "$GITHUB_STEP_SUMMARY"
+          if grep -q '^0 cities rewritten' quick.log; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+          uv run pulse store-tree --out out | tee -a "$GITHUB_STEP_SUMMARY"   # the App Store build's data
+
+      - name: Publish
+        if: steps.merge.outputs.changed == 'true'
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          cp -R site/. out/
+          touch out/.nojekyll
+          cd out
+          # The tree keeps the shards that left the manifest for a while (pulse/retain.py: phones on the old
+          # manifest), so it is a few times the live data. Committing on top of the gh-pages checkout (a new
+          # root commit, not a fresh repo) lets the push send only the new shards; without a checkout, a fresh one.
+          [ -d .git ] || git init -q
+          git checkout -q --orphan pages-publish
+          git config user.name "pulse-bot"
+          git config user.email "pulse-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Data $(date -u +%Y-%m-%dT%H:%MZ) (quick: Watcher)"
+          git push -fq "https://x-access-token:${TOKEN}@github.com/${REPO}.git" HEAD:gh-pages
