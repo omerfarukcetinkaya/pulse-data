@@ -1,0 +1,747 @@
+{
+ "schemaVersion": 1,
+ "city": "adana",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-26T12:36:00Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Şekerpare",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Komiser Ziver ve yardımcısı İt Hurşit, Galatalı esnafları haraca bağlayıp, halkı sömürmektedirler. Karakola yeni tayin olan saf bekçi Cumali ise Galata'nın namlı kızı Şekerpare’ye aşık olur. Ancak Ziver’in hem Cumali hem de tüm Galata için farklı planları vardır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sekerpare-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Şekerpare",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Komiser Ziver ve yardımcısı İt Hurşit, Galatalı esnafları haraca bağlayıp, halkı sömürmektedirler. Karakola yeni tayin olan saf bekçi Cumali ise Galata'nın namlı kızı Şekerpare’ye aşık olur. Ancak Ziver’in hem Cumali hem de tüm Galata için farklı planları vardır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sekerpare-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Şekerpare",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Komiser Ziver ve yardımcısı İt Hurşit, Galatalı esnafları haraca bağlayıp, halkı sömürmektedirler. Karakola yeni tayin olan saf bekçi Cumali ise Galata'nın namlı kızı Şekerpare’ye aşık olur. Ancak Ziver’in hem Cumali hem de tüm Galata için farklı planları vardır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sekerpare-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Şekerpare",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Komiser Ziver ve yardımcısı İt Hurşit, Galatalı esnafları haraca bağlayıp, halkı sömürmektedirler. Karakola yeni tayin olan saf bekçi Cumali ise Galata'nın namlı kızı Şekerpare’ye aşık olur. Ancak Ziver’in hem Cumali hem de tüm Galata için farklı planları vardır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sekerpare-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sekerpare",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Umudunu Yitirmeyen Sığırcık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Fuaye Sahnesi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "“Filozof Çocuklar Projesi’nin” üçüncü oyunu olarak kaleme alınan “Umudunu Yitirmeyen Sığırcık”, 3-6 yaş çocuklara özel interaktif anlatım biçimiyle, küçük bir sığırcık kuşunun uçmayı öğrenirken yaşadığı maceraları konu ediniyor. Sığırcık bir an önce gökyüzünde kanat çırpmak için ne yapmış olabilir çocuklar? Ormandaki yeni arkadaşlarıyla kurduğu hayalleri hep birlikte dinlemeye ne dersiniz? “-Cesaretimi topladığımı nasıl anlayacağım peki anne? -Bunların nasıl hissettirdiğini düşünmeden yapıyor olduğun zaman!”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/umudunu-yitirmeyen-sigircik-filozof-cocuklar-projesi-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/umudunu-yitirmeyen-sigircik",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Umudunu Yitirmeyen Sığırcık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Fuaye Sahnesi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "“Filozof Çocuklar Projesi’nin” üçüncü oyunu olarak kaleme alınan “Umudunu Yitirmeyen Sığırcık”, 3-6 yaş çocuklara özel interaktif anlatım biçimiyle, küçük bir sığırcık kuşunun uçmayı öğrenirken yaşadığı maceraları konu ediniyor. Sığırcık bir an önce gökyüzünde kanat çırpmak için ne yapmış olabilir çocuklar? Ormandaki yeni arkadaşlarıyla kurduğu hayalleri hep birlikte dinlemeye ne dersiniz? “-Cesaretimi topladığımı nasıl anlayacağım peki anne? -Bunların nasıl hissettirdiğini düşünmeden yapıyor olduğun zaman!”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/umudunu-yitirmeyen-sigircik-filozof-cocuklar-projesi-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/umudunu-yitirmeyen-sigircik",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Umudunu Yitirmeyen Sığırcık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Fuaye Sahnesi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "“Filozof Çocuklar Projesi’nin” üçüncü oyunu olarak kaleme alınan “Umudunu Yitirmeyen Sığırcık”, 3-6 yaş çocuklara özel interaktif anlatım biçimiyle, küçük bir sığırcık kuşunun uçmayı öğrenirken yaşadığı maceraları konu ediniyor. Sığırcık bir an önce gökyüzünde kanat çırpmak için ne yapmış olabilir çocuklar? Ormandaki yeni arkadaşlarıyla kurduğu hayalleri hep birlikte dinlemeye ne dersiniz? “-Cesaretimi topladığımı nasıl anlayacağım peki anne? -Bunların nasıl hissettirdiğini düşünmeden yapıyor olduğun zaman!”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/umudunu-yitirmeyen-sigircik-filozof-cocuklar-projesi-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/umudunu-yitirmeyen-sigircik",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Umudunu Yitirmeyen Sığırcık",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Fuaye Sahnesi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "“Filozof Çocuklar Projesi’nin” üçüncü oyunu olarak kaleme alınan “Umudunu Yitirmeyen Sığırcık”, 3-6 yaş çocuklara özel interaktif anlatım biçimiyle, küçük bir sığırcık kuşunun uçmayı öğrenirken yaşadığı maceraları konu ediniyor. Sığırcık bir an önce gökyüzünde kanat çırpmak için ne yapmış olabilir çocuklar? Ormandaki yeni arkadaşlarıyla kurduğu hayalleri hep birlikte dinlemeye ne dersiniz? “-Cesaretimi topladığımı nasıl anlayacağım peki anne? -Bunların nasıl hissettirdiğini düşünmeden yapıyor olduğun zaman!”",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/umudunu-yitirmeyen-sigircik-filozof-cocuklar-projesi-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/umudunu-yitirmeyen-sigircik",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "AIAS (Kahramanların Çöküşü)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "AIAS (Kahramanların Düşüşü), Sofokles’in antik tragedyasını günümüz dünyasına taşıyarak, savaşın ardından hayata dönmekte zorlanan bir askerin hikâyesini anlatır. Yunan savaşçılarının en güçlülerinden biri olan Aias, savaş sona erdiğinde kendisini yalnız, değersizleştirilmiş ve ait olduğu dünyadan kopmuş halde bulur. Oyun, savaşın yalnızca cephede değil, insanın zihninde, ailesinde ve toplumunda da devam ettiğini gösterir. Aias’ın hikâyesi üzerinden güç, onur, erkeklik ve şiddet kavramları sorgulanırken, savaşın geride bıraktığı travma, öfke ve çaresizlik görünür hale gelir. AIAS…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/aias-kahramanlarin-cokusu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/aias-kahramanlarin-cokusu",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "AIAS (Kahramanların Çöküşü)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "AIAS (Kahramanların Düşüşü), Sofokles’in antik tragedyasını günümüz dünyasına taşıyarak, savaşın ardından hayata dönmekte zorlanan bir askerin hikâyesini anlatır. Yunan savaşçılarının en güçlülerinden biri olan Aias, savaş sona erdiğinde kendisini yalnız, değersizleştirilmiş ve ait olduğu dünyadan kopmuş halde bulur. Oyun, savaşın yalnızca cephede değil, insanın zihninde, ailesinde ve toplumunda da devam ettiğini gösterir. Aias’ın hikâyesi üzerinden güç, onur, erkeklik ve şiddet kavramları sorgulanırken, savaşın geride bıraktığı travma, öfke ve çaresizlik görünür hale gelir. AIAS…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/aias-kahramanlarin-cokusu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/aias-kahramanlarin-cokusu",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "AIAS (Kahramanların Çöküşü)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "AIAS (Kahramanların Düşüşü), Sofokles’in antik tragedyasını günümüz dünyasına taşıyarak, savaşın ardından hayata dönmekte zorlanan bir askerin hikâyesini anlatır. Yunan savaşçılarının en güçlülerinden biri olan Aias, savaş sona erdiğinde kendisini yalnız, değersizleştirilmiş ve ait olduğu dünyadan kopmuş halde bulur. Oyun, savaşın yalnızca cephede değil, insanın zihninde, ailesinde ve toplumunda da devam ettiğini gösterir. Aias’ın hikâyesi üzerinden güç, onur, erkeklik ve şiddet kavramları sorgulanırken, savaşın geride bıraktığı travma, öfke ve çaresizlik görünür hale gelir. AIAS…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/aias-kahramanlarin-cokusu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/aias-kahramanlarin-cokusu",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "AIAS (Kahramanların Çöküşü)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "AIAS (Kahramanların Düşüşü), Sofokles’in antik tragedyasını günümüz dünyasına taşıyarak, savaşın ardından hayata dönmekte zorlanan bir askerin hikâyesini anlatır. Yunan savaşçılarının en güçlülerinden biri olan Aias, savaş sona erdiğinde kendisini yalnız, değersizleştirilmiş ve ait olduğu dünyadan kopmuş halde bulur. Oyun, savaşın yalnızca cephede değil, insanın zihninde, ailesinde ve toplumunda da devam ettiğini gösterir. Aias’ın hikâyesi üzerinden güç, onur, erkeklik ve şiddet kavramları sorgulanırken, savaşın geride bıraktığı travma, öfke ve çaresizlik görünür hale gelir. AIAS…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/aias-kahramanlarin-cokusu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/aias-kahramanlarin-cokusu",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Fareli Köyün Kavalcısı Peynir Kasabasında: Müziğin yasak olduğu Peynir Kasabası’nda, Peynir Festivali hazırlıkları sürerken Melodi ve arkadaşları özgürce şarkı söylemenin hayalini kurar. Müzik yaptıkları için kasabadan kovulan Çöp Çetesi ile yolları kesiştiğinde, farklı sesler aynı hayal etrafında birleşir. Festival için biriktirilen peynirlerin farelerin istilasına uğramasıyla kasabada işler değişir. Tam da bu sırada Fareli Köyün Kavalcısı’nın müziği herkesi ortak bir mücadele için bir araya getirir. Çocukların cesareti ve kurdukları dostluk yalnızca farelerle baş etmelerini değil, Başkan’ın…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/fareli-koyun-kavalcisi-peynir-kasabasinda-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Fareli Köyün Kavalcısı Peynir Kasabasında: Müziğin yasak olduğu Peynir Kasabası’nda, Peynir Festivali hazırlıkları sürerken Melodi ve arkadaşları özgürce şarkı söylemenin hayalini kurar. Müzik yaptıkları için kasabadan kovulan Çöp Çetesi ile yolları kesiştiğinde, farklı sesler aynı hayal etrafında birleşir. Festival için biriktirilen peynirlerin farelerin istilasına uğramasıyla kasabada işler değişir. Tam da bu sırada Fareli Köyün Kavalcısı’nın müziği herkesi ortak bir mücadele için bir araya getirir. Çocukların cesareti ve kurdukları dostluk yalnızca farelerle baş etmelerini değil, Başkan’ın…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/fareli-koyun-kavalcisi-peynir-kasabasinda-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Fareli Köyün Kavalcısı Peynir Kasabasında: Müziğin yasak olduğu Peynir Kasabası’nda, Peynir Festivali hazırlıkları sürerken Melodi ve arkadaşları özgürce şarkı söylemenin hayalini kurar. Müzik yaptıkları için kasabadan kovulan Çöp Çetesi ile yolları kesiştiğinde, farklı sesler aynı hayal etrafında birleşir. Festival için biriktirilen peynirlerin farelerin istilasına uğramasıyla kasabada işler değişir. Tam da bu sırada Fareli Köyün Kavalcısı’nın müziği herkesi ortak bir mücadele için bir araya getirir. Çocukların cesareti ve kurdukları dostluk yalnızca farelerle baş etmelerini değil, Başkan’ın…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/fareli-koyun-kavalcisi-peynir-kasabasinda-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Fareli Köyün Kavalcısı Peynir Kasabasında",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Fareli Köyün Kavalcısı Peynir Kasabasında: Müziğin yasak olduğu Peynir Kasabası’nda, Peynir Festivali hazırlıkları sürerken Melodi ve arkadaşları özgürce şarkı söylemenin hayalini kurar. Müzik yaptıkları için kasabadan kovulan Çöp Çetesi ile yolları kesiştiğinde, farklı sesler aynı hayal etrafında birleşir. Festival için biriktirilen peynirlerin farelerin istilasına uğramasıyla kasabada işler değişir. Tam da bu sırada Fareli Köyün Kavalcısı’nın müziği herkesi ortak bir mücadele için bir araya getirir. Çocukların cesareti ve kurdukları dostluk yalnızca farelerle baş etmelerini değil, Başkan’ın…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/fareli-koyun-kavalcisi-peynir-kasabasinda-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/fareli-koyun-kavalcisi-peynir-kasabasinda",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Müfettiş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Bir müfettişin kasabaya gizlice geleceğini öğrenen kaymakam, tüm bürokratlarını toplayarak hazırlıklara başlar. Bu sırada kasabada konaklayan Hlestakov, beklenen müfettiş sanılır. Oysa o, kumarda parasını kaybetmiş, uşağı Osip ile zor günler geçiren sıradan bir yolcudur. Kendisine gösterilen aşırı ilgi ve saygıyı fark eden Hlestakov, bu yanılgıdan yararlanmaya karar verir. Kasabanın yöneticilerinden hediyeler ve rüşvetler alarak onların beklentilerini kendi çıkarı için kullanır. Gerçek kimliği ortaya çıkmadan kasabadan ayrılır ve yaşadıklarını anlattığı bir mektup yazar. Ancak mektubun posta…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mufettis-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Müfettiş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Bir müfettişin kasabaya gizlice geleceğini öğrenen kaymakam, tüm bürokratlarını toplayarak hazırlıklara başlar. Bu sırada kasabada konaklayan Hlestakov, beklenen müfettiş sanılır. Oysa o, kumarda parasını kaybetmiş, uşağı Osip ile zor günler geçiren sıradan bir yolcudur. Kendisine gösterilen aşırı ilgi ve saygıyı fark eden Hlestakov, bu yanılgıdan yararlanmaya karar verir. Kasabanın yöneticilerinden hediyeler ve rüşvetler alarak onların beklentilerini kendi çıkarı için kullanır. Gerçek kimliği ortaya çıkmadan kasabadan ayrılır ve yaşadıklarını anlattığı bir mektup yazar. Ancak mektubun posta…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mufettis-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Müfettiş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Bir müfettişin kasabaya gizlice geleceğini öğrenen kaymakam, tüm bürokratlarını toplayarak hazırlıklara başlar. Bu sırada kasabada konaklayan Hlestakov, beklenen müfettiş sanılır. Oysa o, kumarda parasını kaybetmiş, uşağı Osip ile zor günler geçiren sıradan bir yolcudur. Kendisine gösterilen aşırı ilgi ve saygıyı fark eden Hlestakov, bu yanılgıdan yararlanmaya karar verir. Kasabanın yöneticilerinden hediyeler ve rüşvetler alarak onların beklentilerini kendi çıkarı için kullanır. Gerçek kimliği ortaya çıkmadan kasabadan ayrılır ve yaşadıklarını anlattığı bir mektup yazar. Ancak mektubun posta…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mufettis-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Müfettiş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Bir müfettişin kasabaya gizlice geleceğini öğrenen kaymakam, tüm bürokratlarını toplayarak hazırlıklara başlar. Bu sırada kasabada konaklayan Hlestakov, beklenen müfettiş sanılır. Oysa o, kumarda parasını kaybetmiş, uşağı Osip ile zor günler geçiren sıradan bir yolcudur. Kendisine gösterilen aşırı ilgi ve saygıyı fark eden Hlestakov, bu yanılgıdan yararlanmaya karar verir. Kasabanın yöneticilerinden hediyeler ve rüşvetler alarak onların beklentilerini kendi çıkarı için kullanır. Gerçek kimliği ortaya çıkmadan kasabadan ayrılır ve yaşadıklarını anlattığı bir mektup yazar. Ancak mektubun posta…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mufettis-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "adana",
+   "title": "Müfettiş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ramazanoğlu Kültür Merkezi",
+    "address": "Seyhan Mahallesi, 21 Sokak No:3, Yüreğir/Adana"
+   },
+   "performers": [],
+   "description": "Bir müfettişin kasabaya gizlice geleceğini öğrenen kaymakam, tüm bürokratlarını toplayarak hazırlıklara başlar. Bu sırada kasabada konaklayan Hlestakov, beklenen müfettiş sanılır. Oysa o, kumarda parasını kaybetmiş, uşağı Osip ile zor günler geçiren sıradan bir yolcudur. Kendisine gösterilen aşırı ilgi ve saygıyı fark eden Hlestakov, bu yanılgıdan yararlanmaya karar verir. Kasabanın yöneticilerinden hediyeler ve rüşvetler alarak onların beklentilerini kendi çıkarı için kullanır. Gerçek kimliği ortaya çıkmadan kasabadan ayrılır ve yaşadıklarını anlattığı bir mektup yazar. Ancak mektubun posta…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mufettis-adana-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mufettis",
+     "fetchedAt": "2026-12-26T15:36:00+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:36:00+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

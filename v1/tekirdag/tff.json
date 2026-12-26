@@ -1,0 +1,124 @@
+{
+ "schemaVersion": 1,
+ "city": "tekirdag",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:56:16Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "tekirdag",
+   "title": "Çorlu Spor 1947 - GMG Kastamonuspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "General Basri Saran"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318546",
+     "fetchedAt": "2026-12-26T15:56:16+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:16+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "tekirdag",
+   "title": "Çorlu Spor 1947 - Arkent Arnavutköy Belediyesi Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "General Basri Saran"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318562",
+     "fetchedAt": "2026-12-26T15:56:16+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:16+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "tekirdag",
+   "title": "Çorlu Spor 1947 - Seza Çimento Elazığspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-13T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "General Basri Saran"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318581",
+     "fetchedAt": "2026-12-26T15:56:16+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:16+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "tekirdag",
+   "title": "Tekirdağ Gençlik Ve SK - Tuzla Sahil Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "13 Kasım Stadı"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374920",
+     "fetchedAt": "2026-12-26T15:56:16+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:16+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

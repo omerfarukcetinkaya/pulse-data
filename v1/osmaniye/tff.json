@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "city": "osmaniye",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:56:01Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "osmaniye",
+   "title": "Ayos Osmaniyespor FK - Halil Bayram İnşaat Karaköprü Belediyespor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cevdetiye 1 Nolu Saha"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319944",
+     "fetchedAt": "2026-12-26T15:56:01+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:01+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "osmaniye",
+   "title": "Ayos Osmaniyespor FK - Eti Gübre Mazıdağı Fosfat Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cevdetiye 1 Nolu Saha"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319966",
+     "fetchedAt": "2026-12-26T15:56:01+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:01+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

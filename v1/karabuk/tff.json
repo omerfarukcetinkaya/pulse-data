@@ -1,0 +1,124 @@
+{
+ "schemaVersion": 1,
+ "city": "karabuk",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:55:35Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "karabuk",
+   "title": "Karabük İdmanyurdu Spor - Zonguldak Spor FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Dr.necmettin Şeyhoğlu"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319326",
+     "fetchedAt": "2026-12-26T15:55:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:35+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "karabuk",
+   "title": "Karabük İdmanyurdu Spor - Pazarspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Dr.necmettin Şeyhoğlu"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319344",
+     "fetchedAt": "2026-12-26T15:55:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:35+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "karabuk",
+   "title": "Karabük Gençlerbirliği Spor - Amasis SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T12:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Onur Futbol Sahası"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374969",
+     "fetchedAt": "2026-12-26T15:55:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:35+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "karabuk",
+   "title": "Karabük Gençlerbirliği Spor - Kılıçaslan Yıldızspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Onur Futbol Sahası"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374976",
+     "fetchedAt": "2026-12-26T15:55:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:35+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

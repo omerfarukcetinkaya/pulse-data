@@ -1,0 +1,2265 @@
+{
+ "schemaVersion": 1,
+ "city": "ankara",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:32Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Özcan Deniz | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T20:00:00+03:00",
+   "endsAt": "2026-12-19T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Günay Restaurant - Ankara",
+    "address": "İncek, Turgut Özal Blv. NO: 34, 06830 Gölbaşı/Ankara",
+    "lat": 39.80922,
+    "lng": 32.70303
+   },
+   "performers": [],
+   "description": "Özcan Deniz, muhteşem sahne performansıyla Günay Restaurant Ankara sahnesinde sevenleriyle buluşuyor!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/08122026134726-ozcan-deniz-gunay-ankara.jpg",
+   "priceMin": 12500.0,
+   "priceMax": 27500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ozcan-deniz-konser-bileti-gunay-restaurant-ankara-passo/14494320",
+     "priceMin": 12500.0,
+     "priceMax": 27500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ozcan-deniz-konser-bileti-gunay-restaurant-ankara-passo/14494320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Gençlerbirliği - Arca Çorum FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T13:30:00+03:00",
+   "endsAt": "2026-12-20T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Eryaman Stadyumu",
+    "address": "Eryaman Stadyumu, Eryaman, 259. Sk. No:4, 06824 Etimesgut/Ankara",
+    "lat": 39.9799387,
+    "lng": 32.6115266
+   },
+   "performers": [],
+   "description": "Gençlerbirliği - Arca Çorum FK Trendyol Süperlig 16 . Hafta Ankara / Eryaman Stadyumu 20 Aralık 2026 Saat 13:30 * Gençlerbirliği biletlerini Arca Çorum FK passo kartı hariç tüm passo kart sahipleri alabilecektir. * Arca Çorum FK biletleri passo.com.tr ve stadyum gişelerindem alınabilecektir. * Arca Çorum FK passo taraftar kartı sahipleri yalnızca misafir tribünden bilet alabilecektir. * Gençlerbirliği 26/27 Sezonu kombineleri müsabakada geçerlidir. * Müsabaka da Kombine ve bilet sahipleri, Gençlerbirliği kulübüne devir edebilirler ücretsiz olarak. Devir işlemlerinde puan kazanımı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/15122026100401-14586319.jpg",
+   "priceMin": 200.0,
+   "priceMax": 2000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/geclerbirligi-mac-bileti-passo/14586319",
+     "priceMin": 200.0,
+     "priceMax": 2000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/geclerbirligi-mac-bileti-passo/14586319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "The Nutcracker (Fındıkkıran Balesi) - State Ballet of Georgia | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T14:30:00+03:00",
+   "endsAt": "2026-12-20T17:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "The Nutcracker (Fındıkkıran Balesi) - State Ballet of Georgia yoğun talep üzerine yeni prodüksiyonuyla yeniden Ankara’ya geliyor! Sanat Yönetmeni & Koreograf - Nina Ananiashvili The Nutrcaker’ın sanat yönetmenliğini ve koreografisini, Bolshoi Ballet ve American Ballet Theatre’ın eski baş balerini, dünyaca ünlü efsanevi sanatçı Nina Ananiashvili üstleniyor. Bale dünyasının en önemli isimlerinden biri olarak kabul edilen Ananiashvili, 2004 yılından bu yana Gürcistan Devlet Balesi’nin sanat yönetmenliğini yürütüyor. Sahnedeki eşsiz kariyerini, klasik bale geleneğine getirdiği güçlü sanatsal…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/19112026165545-1920x1080-passo.jpg",
+   "priceMin": 1595.0,
+   "priceMax": 4995.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-nutcracker-ankara-congresium-biletleri/10378323",
+     "priceMin": 1595.0,
+     "priceMax": 4995.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-nutcracker-ankara-congresium-biletleri/10378323",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Alagöz Holding Iğdır FK - Artı Değer Van Spor FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T16:00:00+03:00",
+   "endsAt": "2026-12-20T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ankara Aktepe Stadyumu",
+    "address": "Keçiörengücü Aktepe Stadyumu, Adnan Menderes, 30, Şht. Hakan Ülger Sk., 06300 Keçiören/Ankara"
+   },
+   "performers": [],
+   "description": "Trendyol 1.Lig 19.Hafta Karşılaşması Alagöz Holding Iğdır FK - Artı Değer Van Spor FK Ankara / Aktepe Stadyumu 20 Aralık 2026 Saat 16:00 - Ev sahibi takım biletleri Artı Değer Van Spor FK passo taraftar kart hariç tüm passo taraftat kart sahipleri tarafından alınabilecektir. - Misafir takım biletleri yalnızca Artı Değer Van Spor FK passo taraftar üyeleri tarafından alınabilecektir. - Bilet transfer kısıtları, bilet satış logo kısıtları ile aynıdır. - Misafir takım logolu kartlar sadece misafir takım tribünden bilet alabileceklerdir, - Engelli biletleri stadyum gişesinden müsabaka günü sabahaı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/15122026101943-14587319.jpg",
+   "priceMin": 65.0,
+   "priceMax": 76.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/alagozholdingigdirfk-mac-bileti-passo/14587319",
+     "priceMin": 65.0,
+     "priceMax": 76.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/alagozholdingigdirfk-mac-bileti-passo/14587319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "The Nutcracker (Fındıkkıran Balesi) - State Ballet of Georgia | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T19:30:00+03:00",
+   "endsAt": "2026-12-20T21:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "The Nutcracker (Fındıkkıran Balesi) - State Ballet of Georgia yoğun talep üzerine yeni prodüksiyonuyla yeniden Ankara’ya geliyor! Sanat Yönetmeni & Koreograf - Nina Ananiashvili The Nutrcaker’ın sanat yönetmenliğini ve koreografisini, Bolshoi Ballet ve American Ballet Theatre’ın eski baş balerini, dünyaca ünlü efsanevi sanatçı Nina Ananiashvili üstleniyor. Bale dünyasının en önemli isimlerinden biri olarak kabul edilen Ananiashvili, 2004 yılından bu yana Gürcistan Devlet Balesi’nin sanat yönetmenliğini yürütüyor. Sahnedeki eşsiz kariyerini, klasik bale geleneğine getirdiği güçlü sanatsal…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/19112026165634-1920x1080-passo.jpg",
+   "priceMin": 1595.0,
+   "priceMax": 4995.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "sold_out",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-nutcracker-ankara-congresium-biletleri/10430319",
+     "priceMin": 1595.0,
+     "priceMax": 4995.0,
+     "currency": "TRY",
+     "soldOut": true
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-nutcracker-ankara-congresium-biletleri/10430319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Hakan Altun | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "endsAt": "2026-12-25T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Günay Restaurant - Ankara",
+    "address": "İncek, Turgut Özal Blv. NO: 34, 06830 Gölbaşı/Ankara",
+    "lat": 39.80922,
+    "lng": 32.70303
+   },
+   "performers": [],
+   "description": "Hakan Altun, muhteşem sahne performansıyla Günay Restaurant Ankara sahnesinde sevenleriyle buluşuyor!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/08122026133530-hakan-altun-gunay-ankara.jpg",
+   "priceMin": 12500.0,
+   "priceMax": 27500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/hakan-altun-konser-bileti-gunay-restaurant-ankara-passo/14490320",
+     "priceMin": 12500.0,
+     "priceMax": 27500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/hakan-altun-konser-bileti-gunay-restaurant-ankara-passo/14490320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Boşanma Teklifi | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:30:00+03:00",
+   "endsAt": "2026-12-25T20:40:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çayyolu Sahne - Ankara",
+    "address": "Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4 Çayyolu/Ankara"
+   },
+   "performers": [],
+   "description": "Tek Celse Komedi Merve Sevi ve Barbaros Uzunöner’den harika bir komedi.. İktidarı destekleyen bir adam ile muhalefeti destekleyen bir kadının ilişkisi tüm komik ayrıntıları ile sahnede. Farklı partilerin insanları birbirlerini severek bir koalisyon oluşturuyorlar. Adı evlilik olan bir koalisyon. Bu evlilikten istikrar bekleniyor ama pek beklendiği gibi olmuyor. Tartışmaların fitili tanıştıkları anda ateşleniyor ve o ateş hiç sönmüyor. Düğün gününü bile boş geçmiyorlar. Böyle bir evliliğin sonunda haliyle birbirlerine soruyorlar, “Benimle boşanır mısın?” SENİNLE EVLENİR MİYİM?, FREUD’UN…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11042026220034-bosanma-teklifi-2025-bilet-passo.jpg",
+   "priceMin": 650.0,
+   "priceMax": 650.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-cayyolu-sahne-ankara-passo/14011319",
+     "priceMin": 650.0,
+     "priceMax": 650.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-cayyolu-sahne-ankara-passo/14011319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Afife | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T21:00:00+03:00",
+   "endsAt": "2026-12-25T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "Afife Tiyatro ve Zorlu PSM ortaklığıyla, Ment Event organizasyonunda sezonun en iddialı oyunu ‘’Afife’’ seyircisiyle buluşuyor. “Bu dünyada kadın olmanın gereği… Var olmak istiyorsan yanman gerek. Yanarken peşinden gelenlerin yolunu aydınlatman gerek…” Kuşaklar boyunca tiyatroya ve kadınlara ilham olmuş bir ışık: Afife Jale. Afife’nin sahnede var olma mücadelesinden ilhamla kurgulanan bu özel tiyatro oyunu, işgal altındaki İstanbul’un karanlığında bir kumpanyanın sahne arkasını gözler önüne seriyor. Yasaklara, önyargılara ve korkulara karşı direnen bir kadının çağdaş yorumuna tanık olun…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/21102026112216-afife-1920x1080-px.png",
+   "priceMin": 2033.0,
+   "priceMax": 4066.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/afife-congresium-ankara-biletler-passo/13658338",
+     "priceMin": 2033.0,
+     "priceMax": 4066.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/afife-congresium-ankara-biletler-passo/13658338",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Musa Göçmen Senfoni Orkestrası Yeni Yıl Konseri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:30:00+03:00",
+   "endsAt": "2026-12-26T21:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Musa Göçmen Senfoni Orkestrası Konser Salonu - Ankara",
+    "address": "Prof. Dr. Ahmet Taner Kışlalı Alacaatlı Caddesi No:13 Çayyolu Çankaya",
+    "lat": 39.8703708,
+    "lng": 32.6857611
+   },
+   "performers": [],
+   "description": "26 Aralık 2026 günü saat 20:30'da \"Musa Göçmen Senfoni Orkestrası, Parti tadında yeni yıl konseri\" biletler Passo'da.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/10122026141401-6d89e6da-2a6e-4159-ad70-597fdb0c30c4.jpg",
+   "priceMin": 1100.0,
+   "priceMax": 1100.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/musa-gocmen-yeni-yil-konseri-musagocmensenfoniorkestrasikonsersalonu-ankara/14526319",
+     "priceMin": 1100.0,
+     "priceMax": 1100.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/musa-gocmen-yeni-yil-konseri-musagocmensenfoniorkestrasikonsersalonu-ankara/14526319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Afife | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T21:00:00+03:00",
+   "endsAt": "2026-12-26T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "Afife Tiyatro ve Zorlu PSM ortaklığıyla, Ment Event organizasyonunda sezonun en iddialı oyunu ‘’Afife’’ seyircisiyle buluşuyor. “Bu dünyada kadın olmanın gereği… Var olmak istiyorsan yanman gerek. Yanarken peşinden gelenlerin yolunu aydınlatman gerek…” Kuşaklar boyunca tiyatroya ve kadınlara ilham olmuş bir ışık: Afife Jale. Afife’nin sahnede var olma mücadelesinden ilhamla kurgulanan bu özel tiyatro oyunu, işgal altındaki İstanbul’un karanlığında bir kumpanyanın sahne arkasını gözler önüne seriyor. Yasaklara, önyargılara ve korkulara karşı direnen bir kadının çağdaş yorumuna tanık olun…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/21102026112303-afife-1920x1080-px.png",
+   "priceMin": 2033.0,
+   "priceMax": 4066.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/afife-congresium-ankara-biletler-passo/13666320",
+     "priceMin": 2033.0,
+     "priceMax": 4066.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/afife-congresium-ankara-biletler-passo/13666320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Emrah - Yılbaşı Özel | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-31T20:00:00+03:00",
+   "endsAt": "2026-12-31T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Günay Restaurant - Ankara",
+    "address": "İncek, Turgut Özal Blv. NO: 34, 06830 Gölbaşı/Ankara",
+    "lat": 39.80922,
+    "lng": 32.70303
+   },
+   "performers": [],
+   "description": "Emrah, muhteşem sahne performansıyla Günay Restaurant Ankara sahnesinde sevenleriyle buluşuyor!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/08122026134438-emrah-gunay-ankara-yilbasi-ozel.jpg",
+   "priceMin": 12500.0,
+   "priceMax": 27500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/emrah-konser-bileti-gunay-restaurant-ankara-passo/14500319",
+     "priceMin": 12500.0,
+     "priceMax": 27500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/emrah-konser-bileti-gunay-restaurant-ankara-passo/14500319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Seninle Evlenir miyim? | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "endsAt": "2027-01-09T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çayyolu Sahne - Ankara",
+    "address": "Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4 Çayyolu/Ankara"
+   },
+   "performers": [],
+   "description": "Haldun Dormen süpervizörlüğünde uzun yıllar sahnelenen ödüllü komedi sahnede. Melda Gür ve Barbaros Uzunöner’in rol aldığı mizah dozu yüksek komedi. Tanışma, sevgili olma, evlenme kararı alma, düğün hazırlıkları, düğün, evlilik hayatı gibi konuların işlendiği bir ilişkiler komedisi. Türkiye’nin en çok sahnelenen oyunlarından biri olan SENİNLE EVLENİR MİYİM? güldürmeye devam ediyor. FREUD’UN İNSANLARI, ETİK ALKOL, BOŞANMA TEKLİFİ oyunlarının yazarı Barbaros Uzunöner’in yazıp yönettiği oyun, sahneleniş tarzı ve kurgusu ile çok eğlendiriyor. “Çok güzel yazılmış, harika bir komedi. Herkesin…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11112026092447-seninle-evlenirmiyim-tiyatro-bileti-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-cayyolu-sahne-ankara-passo/14050320",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-cayyolu-sahne-ankara-passo/14050320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Aida Garifullina & Murat Karahan: Yeni Yıl Konseri | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T21:00:00+03:00",
+   "endsAt": "2027-01-10T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "AIDA GARIFULLINA & MURAT KARAHAN DÜNYANIN EN PRESTİJLİ SAHNELERİNDEN İSTANBUL VE ANKARA’YA! İki dünya yıldızı, tek sahne! 2027’ye muhteşem bir müzik şöleniyle merhaba deyin! New York Metropolitan Opera’dan Milano La Scala’ya, Londra Royal Opera House’dan dünyanın en görkemli opera festivallerine uzanan iki olağanüstü kariyer, yeni yılın ilk günlerinde Türkiye’de buluşuyor! Dünyaca ünlü soprano Aida Garifullina ve uluslararası opera sahnelerinin gurur veren tenorlarından Murat Karahan, 8 Ocak 2027’de İstanbul Turkcell Basketbol Gelişim Merkezi’nde, 10 Ocak 2027’de Ankara ATO Congresium’da…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/19102026152632-aida_ank_191026.jpg",
+   "priceMin": 1695.0,
+   "priceMax": 6995.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/aida-garifullina-murat-karahan-ankara-congresium-biletleri/13598319",
+     "priceMin": 1695.0,
+     "priceMax": 6995.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/aida-garifullina-murat-karahan-ankara-congresium-biletleri/13598319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Seda Bağcan Yeni Yıl Konseri | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-11T20:00:00+03:00",
+   "endsAt": "2027-01-11T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MEB Şura Salonu - Ankara",
+    "address": "Emniyet, Gazeteci Yazar Muammer Yaşar Bostancı Cd Milli Eğitim Bakanlığı Beşevler Kampüsü, 06560 Yenimahalle/Ankara",
+    "lat": 39.936023,
+    "lng": 32.82518
+   },
+   "performers": [],
+   "description": "Bolluk Bereket Mantraları ile 2027’ye Merhaba Yeni bir yıl, yeni niyetler, sonsuz olasılıklar… Uluslararası mantra müziği sanatçısı, besteci ve Amoroso Korolarının kurucusu Seda Bağcan, 2027 yılını bolluk, bereket, sevgi, sağlık ve huzur niyetleriyle karşılamak üzere Ankaralı müzikseverlerle buluşuyor. Kadim mantraları çağdaş müzikle harmanlayan sanatçı, farklı kültürlerin spiritüel bilgeliğini müziğin evrensel diliyle buluşturarak dinleyicilerini eşsiz bir içsel yolculuğa davet ediyor. Bu özel gecede Asatoma, Gayatri, Aap Sahaae, Ra Ma Da Sa ve Lakshmi Kubera gibi kadim mantraların yanı sıra…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/07122026125629-seda-bagcan-yeni-yil-konseri-bileti-ankara-meb-sura-salonu-passo.jpg",
+   "priceMin": 1555.0,
+   "priceMax": 1888.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seda-bagcan-yeni-yil-konseri-bileti-ankara-meb-sura-salonu-passo/14470321",
+     "priceMin": 1555.0,
+     "priceMax": 1888.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seda-bagcan-yeni-yil-konseri-bileti-ankara-meb-sura-salonu-passo/14470321",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Baba | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "endsAt": "2027-01-14T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MEB Şura Salonu - Ankara",
+    "address": "Emniyet, Gazeteci Yazar Muammer Yaşar Bostancı Cd Milli Eğitim Bakanlığı Beşevler Kampüsü, 06560 Yenimahalle/Ankara",
+    "lat": 39.936023,
+    "lng": 32.82518
+   },
+   "performers": [],
+   "description": "Baba (Tek perde) Zamanın akışı giderek çözülürken, hafızanın ince çizgileri silikleşti; tanıdık yüzler yabancılaştı; bildik olanın sınırları kayboldu. Gerçek ile hayal, dün ile bugün, baba kız arasındaki bağın içinde eriyip birbirine karıştı. \"Baba\", hatırlamanın ve unutmanın arasında salınan bu yolculuğa dair bir deneyim sunarak zamanın karşısında insan olmanın anlamını yeniden düşündürüyor. 12 yaş ve üzeri seyirciler için uygundur. Orijinal Adı: Le Père Yazan: Florian Zeller Çeviren: Ezgi Coşkun Yöneten: Muharrem Özcan Dekor Tasarımı: Kerem Çetinel Kostüm Tasarımı: Makbule Mercan Hareket…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/19092025151614-babaet.jpg",
+   "priceMin": 3360.0,
+   "priceMax": 3360.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-mebsura-ankara-bilet/13965322",
+     "priceMin": 3360.0,
+     "priceMax": 3360.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-mebsura-ankara-bilet/13965322",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Hande Bizi Sezen'e Götür | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T21:00:00+03:00",
+   "endsAt": "2027-01-14T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "Hande Yener, Türk müziğinin efsane ismi Sezen Aksu’nun unutulmaz şarkılarını bu kez senfonik bir orkestra eşliğinde seslendirecek. “Hande Bizi Sezen’e Götür” konseri, Hande Yener’in güçlü yorumuyla Sezen Aksu’nun duygulu dünyasını bir araya getiriyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/13112026163916-hande_sezen_240226.jpg",
+   "priceMin": 1568.0,
+   "priceMax": 8960.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/hande-bizi-sezene-gotur-ankara-congresium-biletleri/14070321",
+     "priceMin": 1568.0,
+     "priceMax": 8960.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/hande-bizi-sezene-gotur-ankara-congresium-biletleri/14070321",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Taha Ercoşkun - Stand-up | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "endsAt": "2027-01-15T20:15:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Fade Stage & Coffee",
+    "address": "Güvenevler, Cinnah Caddesi, Farabi Sk. 39/A, 06690 ÇANKAYA / Ankara"
+   },
+   "performers": [],
+   "description": "Taha Ercoşkun, İngilizce sahnelerde başlayıp Rusça sahnelerde devam ettirdiği stand-up yolculuğunda Bolulu olduğunu hatırlayıp Türkçe sahnelerde çıkmaya başladı. Boğaziçi Üniversitesi'nde okudu, yetmedi, bir daha okuyor. BKM Mutfak, Standup Turkey ve Boğaziçi Komedi Kulübü gösterilerinde sahne alan Taha, tek kişilik politik stand-up gösterisiyle sahnede! * Gösteri 18 yaş üzeri seyirci kitlesine yöneliktir. Biletleri Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/04112026142237-taha.jpg",
+   "priceMin": 440.0,
+   "priceMax": 440.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/taha-ercoskun-stand-up-etkinlik-biletleri/13923321",
+     "priceMin": 440.0,
+     "priceMax": 440.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/taha-ercoskun-stand-up-etkinlik-biletleri/13923321",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "comedy"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Swan Lake (Kuğu Gölü Balesi) - State Ballet of Georgia | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T20:00:00+03:00",
+   "endsAt": "2027-01-17T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "Swan Lake (Kuğu Gölü Balesi) – State Ballet of Georgia Klasik balenin ölümsüz başyapıtı Swan Lake (Kuğu Gölü Balesi), Gürcistan Devlet Balesi’nin büyüleyici yorumuyla Ankara’da sahnede! Tchaikovsky’nin unutulmaz müzikleriyle hayat bulan Swan Lake; aşk, büyü, ihanet ve kaderi buluşturan zamansız hikâyesiyle yaklaşık 150 yıldır dünyanın en önemli sahnelerinde izleyicileri büyülüyor. İlk kez 1877 yılında Moskova’daki Bolshoi Tiyatrosu’nda sahnelenen eser, bugün klasik balenin en ikonik yapıtlarından biri olarak kabul ediliyor. Kötü büyücü Rothbart’ın lanetiyle kuğuya dönüştürülen Prenses Odette…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/07092026141615-swan_ankara_070926.jpg",
+   "priceMin": 1595.0,
+   "priceMax": 4995.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/swan-lake-ankara-congresium-biletleri/12860319",
+     "priceMin": 1595.0,
+     "priceMax": 4995.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/swan-lake-ankara-congresium-biletleri/12860319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Eksi 30 - Büyük Kino Tribute Konseri | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T21:45:00+03:00",
+   "endsAt": "2027-01-17T23:45:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "IF Performance Hall Tunus",
+    "address": "Kavaklıdere, Tunus Cd 14/A, 06410 Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Eksi 30 - Büyük Kino Tribute Konseri, İmge Yapım organizasyonuyla 17 Ocak 2027 Pazar akşamı IF Ankara (Tunus)'ta müzikseverlerle buluşuyor. Konser biletiniz Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/18112026173205-kino_tribute_1920_x_1080_piksel_kino.png",
+   "priceMin": 500.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/eksi-30-buyuk-kino-tribute-konseri-if-ankara/14132321",
+     "priceMin": 500.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/eksi-30-buyuk-kino-tribute-konseri-if-ankara/14132321",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Olağanüstü Bir Gece | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T20:00:00+03:00",
+   "endsAt": "2027-01-20T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çayyolu Sahne - Ankara",
+    "address": "Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4 Çayyolu/Ankara"
+   },
+   "performers": [],
+   "description": "Stefan Zweig’ın insan ruhunun en derin köşelerine dokunan başyapıtlarından “Olağanüstü Bir Gece” sahnede. Bir gecede değişen bir hayatın hikâyesini anlatan bu özel oyun; insanın yalnızlığına, tutkularına, kaybettiklerine ve yeniden hissetme arzusuna çarpıcı bir şekilde ışık tutuyor. Stefan Zweig’ın zamansız anlatımı; sahnede kimi zaman duygusal, kimi zaman ironik, kimi zaman da şaşırtıcı derecede eğlenceli bir atmosfer yaratıyor. Tek kişilik performansıyla Barbaros Uzunöner, seyirciyi sıradan bir gecenin içinde başlayan olağanüstü bir yolculuğa davet ediyor. İç dünyamızın karanlık ve tuhaf…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22112026155054-olaganustu-bir-gece-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-cayyolu-sahne-ankara-passo/14471320",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-cayyolu-sahne-ankara-passo/14471320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Boşanma Teklifi | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T20:00:00+03:00",
+   "endsAt": "2027-01-22T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Başkent Sanat Merkezi Nata Vega I Ankara",
+    "address": "Natavega Avm, D:1.kat no:113, 06630 Mamak/Ankara 39.88736627154019, 32.93412783527857"
+   },
+   "performers": [],
+   "description": "Tek Celse Komedi Merve Sevi ve Barbaros Uzunöner’den harika bir komedi.. İktidarı destekleyen bir adam ile muhalefeti destekleyen bir kadının ilişkisi tüm komik ayrıntıları ile sahnede. Farklı partilerin insanları birbirlerini severek bir koalisyon oluşturuyorlar. Adı evlilik olan bir koalisyon. Bu evlilikten istikrar bekleniyor ama pek beklendiği gibi olmuyor. Tartışmaların fitili tanıştıkları anda ateşleniyor ve o ateş hiç sönmüyor. Düğün gününü bile boş geçmiyorlar. Böyle bir evliliğin sonunda haliyle birbirlerine soruyorlar, “Benimle boşanır mısın?” SENİNLE EVLENİR MİYİM?, FREUD’UN…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/07122026135040-bosanma-teklifi-2025-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-baskent-sanat-merkezi-ankara-passo/14477319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-baskent-sanat-merkezi-ankara-passo/14477319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Boşanma Teklifi | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "endsAt": "2027-01-23T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çayyolu Sahne - Ankara",
+    "address": "Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4 Çayyolu/Ankara"
+   },
+   "performers": [],
+   "description": "Tek Celse Komedi Merve Sevi ve Barbaros Uzunöner’den harika bir komedi.. İktidarı destekleyen bir adam ile muhalefeti destekleyen bir kadının ilişkisi tüm komik ayrıntıları ile sahnede. Farklı partilerin insanları birbirlerini severek bir koalisyon oluşturuyorlar. Adı evlilik olan bir koalisyon. Bu evlilikten istikrar bekleniyor ama pek beklendiği gibi olmuyor. Tartışmaların fitili tanıştıkları anda ateşleniyor ve o ateş hiç sönmüyor. Düğün gününü bile boş geçmiyorlar. Böyle bir evliliğin sonunda haliyle birbirlerine soruyorlar, “Benimle boşanır mısın?” SENİNLE EVLENİR MİYİM?, FREUD’UN…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11042026220034-bosanma-teklifi-2025-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-cayyolu-sahne-ankara-passo/14206319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-cayyolu-sahne-ankara-passo/14206319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Hakan Taşıyan - Musa Göçmen Orkestrası Müslüm Gürses Şarkıları",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:30:00+03:00",
+   "endsAt": "2027-01-23T21:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Musa Göçmen Senfoni Orkestrası Konser Salonu - Ankara",
+    "address": "Prof. Dr. Ahmet Taner Kışlalı Alacaatlı Caddesi No:13 Çayyolu Çankaya",
+    "lat": 39.8703708,
+    "lng": 32.6857611
+   },
+   "performers": [],
+   "description": "İTİRAZIM VAR \"Müslüm Gürses Şarkıları\" Hakan Taşıyan & Musa Göçmen Senfoni Orkestrası Musa Göçmen Senfonik Müslüm Gürses Şarkıları – Unutulmaz Nağmeler Senfonik Yorumu ile Hayat Buluyor! Türk müziğinin efsane ismi Müslüm Gürses’in seslendirdiği dillere pelesenk olmuş ve onunla özdeşleşmiş şarkıları, senfonik düzenlemelerle dinleyicilerle buluşuyor! Musa Göçmen'in orkestrasyonları ve şefliği üstlenen bu özel projede, güçlü sesiyle Hakan Taşıyan solist olarak yer alıyor. Bu eşsiz konserde, Müslüm Gürses’in en sevilen eserleri senfonik orkestranın zengin tınıları eşliğinde yeniden hayat buluyor…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/10122026142316-3a7cd360-570a-46e0-92e4-a845e478ec19.jpg",
+   "priceMin": 1100.0,
+   "priceMax": 1100.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/hakan-tasiyan-musa-gocmen-orkestrasi-muslum-gurses-sarkilari-musagocmensenfoniorkestrasikonsersalonu-ankara/14527319",
+     "priceMin": 1100.0,
+     "priceMax": 1100.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/hakan-tasiyan-musa-gocmen-orkestrasi-muslum-gurses-sarkilari-musagocmensenfoniorkestrasikonsersalonu-ankara/14527319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "7 Kocalı Hürmüz I Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "endsAt": "2027-01-23T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yenimahalle Nazım Hikmet K. M. Genco Erkal Sahnesi",
+    "address": "Mehmet Akif Ersoy, Nazım Hikmet Kültür Mrk. İç Yolu, 06200 Yenimahalle/Ankara",
+    "lat": 39.9607691,
+    "lng": 32.7784694
+   },
+   "performers": [],
+   "description": "7 Kocalı Hürmüz, Yenimahalle Nazım Hikmet K. M. Genco Erkal Sahnesinde. 7 Kocalı Hürmüz biletinizi Passo'dan alın, yerinizi hemen ayırtın.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11112026181155-7kocalihurmuz_1920x1080.jpg",
+   "priceMin": 1350.0,
+   "priceMax": 5850.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7kocali-hurmuz-yenimahallekulturmerkezi-gencoerkalsahnesi-ankara-passo/14042319",
+     "priceMin": 1350.0,
+     "priceMax": 5850.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7kocali-hurmuz-yenimahallekulturmerkezi-gencoerkalsahnesi-ankara-passo/14042319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Serdar Ortaç | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-26T21:00:00+03:00",
+   "endsAt": "2027-01-26T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "Türk pop müziğinin sevilen ismi Serdar Ortaç, sevenleriyle buluşuyor. 90'lardan bu yana efsane şarkıları ile unutulmaz bir akşam sizleri bekliyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/13112026183750-serdar_170126.jpg",
+   "priceMin": 1568.0,
+   "priceMax": 6720.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/serdar-ortac-ankara-congresium-biletleri/14078321",
+     "priceMin": 1568.0,
+     "priceMax": 6720.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/serdar-ortac-ankara-congresium-biletleri/14078321",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Zengin Mutfağı | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-27T21:00:00+03:00",
+   "endsAt": "2027-01-27T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "ZENGİN MUTFAĞI GERİ DÖNDÜ Zengin Mutfağı yoğun istek üzerine tekrar seyirciyle buluşuyor. Şener Şen, DasDas prodüksiyonu olan Zengin Mutfağı ile Ankara'da yeniden seyirci karşısında. Oyunun Konusu: Cumhuriyet tarihinde görülmüş en büyük işçi hareketi olan 15-16 Haziran 1970 olaylarının zengin bir ailenin mutfağına yansıması. Hizmet etmekten başka bir şey düşünemeyen köşk çalışanları da gözlerinin önünde gelişen olaylar karşısında kayıtsız kalamayacaktır. Toplumdaki değişimden her biri kendi payına düşeni alacaktır. Vası f Öng ö ren’in bu olayları eğlenceli bir biçimde aktardığı oyun, tiyatro…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/20022026125556-zengin_mutfagi_200226.jpg",
+   "priceMin": 1320.0,
+   "priceMax": 4180.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/zengin-mutfagi-ankara-congresium-biletleri/14472319",
+     "priceMin": 1320.0,
+     "priceMax": 4180.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/zengin-mutfagi-ankara-congresium-biletleri/14472319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Düş Sokağı Sakini: Murat Çelik | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-27T21:30:00+03:00",
+   "endsAt": "2027-01-27T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Nefes Bar - Ankara",
+    "address": "Fidanlık, Nefes Bar, Sakarya Cd. No:25, 06420 Çankaya/Ankara",
+    "lat": 39.92284,
+    "lng": 32.85814
+   },
+   "performers": [],
+   "description": "DÜŞ SOKAĞI SAKİNİ MURAT ÇELİK ANKARA'DA! Murat Çelik, Düş Sokağı Sakinleri'nden bugüne uzanan müzikal yolculuğuyla Ankara'da dinleyicileriyle buluşuyor. İmge Yapım organizasyonuyla 27 Ocak 2027 Çarşamba akşamı Nefes Ankara'da gerçekleşecek konserde, sevilen eserler Murat Çelik'in kendine özgü yorumuyla yeniden hayat bulacak. Nostalji ve alternatif müziğin bir araya geleceği bu özel gecede yerinizi alın!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/17122026175546-26112026175346-dss_murat_yildiz.jpg",
+   "priceMin": 750.0,
+   "priceMax": 750.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/dus-sokagi-sakini-murat-celik-nefes-ankara/14628321",
+     "priceMin": 750.0,
+     "priceMax": 750.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/dus-sokagi-sakini-murat-celik-nefes-ankara/14628321",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Mahsun Kırmızıgül | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T21:00:00+03:00",
+   "endsAt": "2027-01-29T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "Mahsun Kırmızıgül Şek organizasyonuyla Congresium Ankara Sahnesi'nde sevenleriyle buluşuyor. Mahsun Kırmızıgül Congresium Ankara konser biletiniz Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/19102026173911-mahsun-1920x1080.jpg",
+   "priceMin": 1350.0,
+   "priceMax": 8800.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/mahsun-kirmizigul-congresium-ankara-biletler-passo/13635322",
+     "priceMin": 1350.0,
+     "priceMax": 8800.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/mahsun-kirmizigul-congresium-ankara-biletler-passo/13635322",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Charlie'nin Çikolata Fabrikasında | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-01T13:00:00+03:00",
+   "endsAt": "2027-02-01T13:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ve Sahne - Ankara Panora"
+   },
+   "performers": [],
+   "description": "7 sezondur minik seyircileriyle buluşan, pedagog onaylı, müzikli çocuk tiyatrosu... Dünyanın en ünlü çikolatacısı Bay Wonka, gizemlerle dolu çikolata fabrikasının kapılarını altın bileti bulan beş şanslı çocuğa açıyor. Fabrikanın içinde onları birbirinden renkli sürprizler, eğlenceli yarışmalar ve unutulmaz bir macera bekliyor! Altın bilete kavuşan çocuklardan biri de küçük Charlie… Charlie’nin büyükbabasıyla kurduğu sıcacık bağ, birbirinden farklı karakterlerin yarışma boyunca yaşadıkları ve Bay Wonka’nın eğlenceli dünyası, seyircileri çikolata kokulu bir serüvene davet ediyor. Şarkılar…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/02122026122246-charlienin-cikolata-fabrikasinda-tiyatro-bileti-passo.jpg",
+   "priceMin": 1000.0,
+   "priceMax": 1000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/charlienin-cikolata-fabrikasinda-tiyatro-bileti-ankara-ve-sahne-panora-passo/14378321",
+     "priceMin": 1000.0,
+     "priceMax": 1000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/charlienin-cikolata-fabrikasinda-tiyatro-bileti-ankara-ve-sahne-panora-passo/14378321",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Charlie'nin Çikolata Fabrikasında | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-01T15:00:00+03:00",
+   "endsAt": "2027-02-01T15:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ve Sahne - Ankara Panora"
+   },
+   "performers": [],
+   "description": "7 sezondur minik seyircileriyle buluşan, pedagog onaylı, müzikli çocuk tiyatrosu... Dünyanın en ünlü çikolatacısı Bay Wonka, gizemlerle dolu çikolata fabrikasının kapılarını altın bileti bulan beş şanslı çocuğa açıyor. Fabrikanın içinde onları birbirinden renkli sürprizler, eğlenceli yarışmalar ve unutulmaz bir macera bekliyor! Altın bilete kavuşan çocuklardan biri de küçük Charlie… Charlie’nin büyükbabasıyla kurduğu sıcacık bağ, birbirinden farklı karakterlerin yarışma boyunca yaşadıkları ve Bay Wonka’nın eğlenceli dünyası, seyircileri çikolata kokulu bir serüvene davet ediyor. Şarkılar…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/02122026122246-charlienin-cikolata-fabrikasinda-tiyatro-bileti-passo.jpg",
+   "priceMin": 1000.0,
+   "priceMax": 1000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/charlienin-cikolata-fabrikasinda-tiyatro-bileti-ankara-ve-sahne-panora-passo/14387319",
+     "priceMin": 1000.0,
+     "priceMax": 1000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/charlienin-cikolata-fabrikasinda-tiyatro-bileti-ankara-ve-sahne-panora-passo/14387319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Anadolu Ateşi | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-04T20:30:00+03:00",
+   "endsAt": "2027-02-04T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "Anadolu Ateşi 4 Ekim akşamı Ankara Congresium'da sanatseverler ile buluşuyor...",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14072026113030-anadolu_atesi_2026.jpg",
+   "priceMin": 1500.0,
+   "priceMax": 4000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/anadolu-atesi-ankara-congresium-biletleri/14143319",
+     "priceMin": 1500.0,
+     "priceMax": 4000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/anadolu-atesi-ankara-congresium-biletleri/14143319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Onurr \"Methiyeler\" | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-05T22:00:00+03:00",
+   "endsAt": "2027-02-06T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "IF Performance Hall Tunus",
+    "address": "Kavaklıdere, Tunus Cd 14/A, 06410 Çankaya/Ankara"
+   },
+   "performers": [],
+   "description": "Onurr \"Methiyeler\", İmge Yapım organizasyonuyla 05 Şubat 2027 Cuma akşamı IF Ankara (Tunus)'ta müzikseverlerle buluşuyor. Onurr Ankara konser biletiniz Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/18112026180917-onur_methiyeler.jpg",
+   "priceMin": 600.0,
+   "priceMax": 750.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/onurr-methiyeler-if-ankara-tunus/14137320",
+     "priceMin": 600.0,
+     "priceMax": 750.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/onurr-methiyeler-if-ankara-tunus/14137320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Seninle Evlenir miyim? | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T20:00:00+03:00",
+   "endsAt": "2027-02-06T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çayyolu Sahne - Ankara",
+    "address": "Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4 Çayyolu/Ankara"
+   },
+   "performers": [],
+   "description": "Haldun Dormen süpervizörlüğünde uzun yıllar sahnelenen ödüllü komedi sahnede. Melda Gür ve Barbaros Uzunöner’in rol aldığı mizah dozu yüksek komedi. Tanışma, sevgili olma, evlenme kararı alma, düğün hazırlıkları, düğün, evlilik hayatı gibi konuların işlendiği bir ilişkiler komedisi. Türkiye’nin en çok sahnelenen oyunlarından biri olan SENİNLE EVLENİR MİYİM? güldürmeye devam ediyor. FREUD’UN İNSANLARI, ETİK ALKOL, BOŞANMA TEKLİFİ oyunlarının yazarı Barbaros Uzunöner’in yazıp yönettiği oyun, sahneleniş tarzı ve kurgusu ile çok eğlendiriyor. “Çok güzel yazılmış, harika bir komedi. Herkesin…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22112026154822-seninle-evlenirmiyim-tiyatro-bileti-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-cayyolu-sahne-ankara-passo/14208319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-cayyolu-sahne-ankara-passo/14208319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Ajda Pekkan | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T21:00:00+03:00",
+   "endsAt": "2027-02-06T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "AJDA PEKKAN ANKARA'DA! Türk pop müziğinin efsane ismi, sahnelerin değişmeyen Süperstar'ı Ajda Pekkan, unutulmaz bir konser için Ankara'da müzikseverlerle buluşuyor! Sanart Yapım organizasyonuyla gerçekleşecek bu özel konser, 06 Şubat 2027 Cumartesi akşamı Ankara Congresium'da müzikseverlere eşsiz bir müzik ziyafeti sunacak. Yıllara meydan okuyan enerjisi, büyüleyici sahne performansı ve nesiller boyunca dillerden düşmeyen şarkılarıyla Ajda Pekkan, sevilen eserlerini Ankaralı hayranları için seslendirecek. “Yaz Yaz Yaz”, “Yakar Geçerim”, “Bambaşka Biri” ve daha birçok unutulmaz şarkısıyla…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/20112026173030-ajda_pekkan_151026.jpg",
+   "priceMin": 1568.0,
+   "priceMax": 8960.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ajda-pekkan-ankara-congresium-biletleri/14174322",
+     "priceMin": 1568.0,
+     "priceMax": 8960.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ajda-pekkan-ankara-congresium-biletleri/14174322",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "An Epic Symphony: Ahmet Kaya-Mehmet Erdem",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-09T21:00:00+03:00",
+   "endsAt": "2027-02-09T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Ana Salon",
+    "address": "Talatpaşa Bulvarı, No: 38 06330 Opera – Ankara",
+    "lat": 39.9331858,
+    "lng": 32.8485609
+   },
+   "performers": [],
+   "description": "AN EPIC SYMPHONY : AHMET KAYA | MEHMET ERDEM Events Across Turkey’in bir kült haline gelen uluslararası ödüllü projesi An Epic Symphony, ülkemizin en önemli değerlerinden AHMET KAYA’yı MEHMET ERDEM’in sesiyle Night Flight Symphony Orchestra & Choir eşliğinde yeniden ağırlıyor. Biletieri Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/08122026090307-mehmet_erdem_1920x1080.jpeg",
+   "priceMin": 1375.0,
+   "priceMax": 3300.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/an-epic-symphony-ahmet-kaya-mehmet-erdem-cso-ada-ankara-biletleri/14486319",
+     "priceMin": 1375.0,
+     "priceMax": 3300.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/an-epic-symphony-ahmet-kaya-mehmet-erdem-cso-ada-ankara-biletleri/14486319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Yasemin Sakallıoğlu “Fazla Omzu Olan Var Mı?” | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-28T21:15:00+03:00",
+   "endsAt": "2027-02-28T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yenimahalle Nazım Hikmet K. M. Genco Erkal Sahnesi",
+    "address": "Mehmet Akif Ersoy, Nazım Hikmet Kültür Mrk. İç Yolu, 06200 Yenimahalle/Ankara",
+    "lat": 39.9607691,
+    "lng": 32.7784694
+   },
+   "performers": [],
+   "description": "Yasemin Sakallıoğlu “Fazla Omzu Olan Var Mı?” Yasemin Sakallıoğlu, yeni stand-up gösterisi “Fazla Omzu Olan Var mı?” ile seyircisiyle buluşuyor. Hayatın omuzlarımıza yüklediği ne varsa, bu kez Yasemin’in kendine özgü mizahıyla kahkahaya dönüşüyor. Hepimizin kendinden bir parça bulacağı bu gösteride, hayatın ağırlığını biraz olsun unutmaya ve birlikte gülmeye hazır olun! Biletleri Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/07122026104850-yasemin_1920_genel.jpeg",
+   "priceMin": 900.0,
+   "priceMax": 2900.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yasemin-sakallioglu-fazla-omzu-olan-varmi-genco-erkal-salonu-biletleri/14467320",
+     "priceMin": 900.0,
+     "priceMax": 2900.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yasemin-sakallioglu-fazla-omzu-olan-varmi-genco-erkal-salonu-biletleri/14467320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Slava's Snow Show | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-24T20:30:00+03:00",
+   "endsAt": "2027-03-24T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
+    "address": "Taşpınar, İncek, 2800. Cadde No:5, 06830 Gölbaşı/Ankara"
+   },
+   "performers": [],
+   "description": "Yılın beklenen dönemi geliyor! Dünyanı büyüleyen kar fırtınası yeniden Türkiye’de. • 3 ve üzeri bilet alanlara %15 Aile indirimini kaçırma! • Avantajlı bilet fiyatları için son gün: 4 Kasım 30 yılı aşkın süredir 15 bin’den fazla performans ile 14 milyon seyirciye ulaşan ve her saniyesinde sihrin ön planda olduğu bir dünyanın kapılarını aralayacağınız Olivier Ödüllü Slava's Snow Show, Mart ayında İstanbul ve Ankara’ya geliyor! Sahne tiyatrosu tarihinde hiçbir görsel gösterinin erişemediği rekor sayıda performans sahneleyen Slava’s Snow Show; sürükleyici tiyatroyu, müziği, şiiri ve sanatı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14102026105055-slavas_ank_131026.jpg",
+   "priceMin": 1895.0,
+   "priceMax": 3295.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13537320",
+     "priceMin": 1895.0,
+     "priceMax": 3295.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13537320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Slava's Snow Show | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-25T20:30:00+03:00",
+   "endsAt": "2027-03-25T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
+    "address": "Taşpınar, İncek, 2800. Cadde No:5, 06830 Gölbaşı/Ankara"
+   },
+   "performers": [],
+   "description": "Yılın beklenen dönemi geliyor! Dünyanı büyüleyen kar fırtınası yeniden Türkiye’de. • 3 ve üzeri bilet alanlara %15 Aile indirimini kaçırma! • Avantajlı bilet fiyatları için son gün: 4 Kasım 30 yılı aşkın süredir 15 bin’den fazla performans ile 14 milyon seyirciye ulaşan ve her saniyesinde sihrin ön planda olduğu bir dünyanın kapılarını aralayacağınız Olivier Ödüllü Slava's Snow Show, Mart ayında İstanbul ve Ankara’ya geliyor! Sahne tiyatrosu tarihinde hiçbir görsel gösterinin erişemediği rekor sayıda performans sahneleyen Slava’s Snow Show; sürükleyici tiyatroyu, müziği, şiiri ve sanatı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14102026105055-slavas_ank_131026.jpg",
+   "priceMin": 1895.0,
+   "priceMax": 3295.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13544319",
+     "priceMin": 1895.0,
+     "priceMax": 3295.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13544319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Olağanüstü Bir Gece | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-26T20:30:00+03:00",
+   "endsAt": "2027-03-26T20:40:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Çayyolu Sahne - Ankara",
+    "address": "Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4 Çayyolu/Ankara"
+   },
+   "performers": [],
+   "description": "Stefan Zweig’ın insan ruhunun en derin köşelerine dokunan başyapıtlarından “Olağanüstü Bir Gece” sahnede. Bir gecede değişen bir hayatın hikâyesini anlatan bu özel oyun; insanın yalnızlığına, tutkularına, kaybettiklerine ve yeniden hissetme arzusuna çarpıcı bir şekilde ışık tutuyor. Stefan Zweig’ın zamansız anlatımı; sahnede kimi zaman duygusal, kimi zaman ironik, kimi zaman da şaşırtıcı derecede eğlenceli bir atmosfer yaratıyor. Tek kişilik performansıyla Barbaros Uzunöner, seyirciyi sıradan bir gecenin içinde başlayan olağanüstü bir yolculuğa davet ediyor. İç dünyamızın karanlık ve tuhaf…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22112026155054-olaganustu-bir-gece-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-cayyolu-sahne-ankara-passo/14206320",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-cayyolu-sahne-ankara-passo/14206320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Slava's Snow Show | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-26T20:30:00+03:00",
+   "endsAt": "2027-03-26T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
+    "address": "Taşpınar, İncek, 2800. Cadde No:5, 06830 Gölbaşı/Ankara"
+   },
+   "performers": [],
+   "description": "Yılın beklenen dönemi geliyor! Dünyanı büyüleyen kar fırtınası yeniden Türkiye’de. • 3 ve üzeri bilet alanlara %15 Aile indirimini kaçırma! • Avantajlı bilet fiyatları için son gün: 4 Kasım 30 yılı aşkın süredir 15 bin’den fazla performans ile 14 milyon seyirciye ulaşan ve her saniyesinde sihrin ön planda olduğu bir dünyanın kapılarını aralayacağınız Olivier Ödüllü Slava's Snow Show, Mart ayında İstanbul ve Ankara’ya geliyor! Sahne tiyatrosu tarihinde hiçbir görsel gösterinin erişemediği rekor sayıda performans sahneleyen Slava’s Snow Show; sürükleyici tiyatroyu, müziği, şiiri ve sanatı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14102026105055-slavas_ank_131026.jpg",
+   "priceMin": 1995.0,
+   "priceMax": 3695.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13545319",
+     "priceMin": 1995.0,
+     "priceMax": 3695.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13545319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Slava's Snow Show | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-27T15:30:00+03:00",
+   "endsAt": "2027-03-27T17:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
+    "address": "Taşpınar, İncek, 2800. Cadde No:5, 06830 Gölbaşı/Ankara"
+   },
+   "performers": [],
+   "description": "Yılın beklenen dönemi geliyor! Dünyanı büyüleyen kar fırtınası yeniden Türkiye’de. • 3 ve üzeri bilet alanlara %15 Aile indirimini kaçırma! • Avantajlı bilet fiyatları için son gün: 4 Kasım 30 yılı aşkın süredir 15 bin’den fazla performans ile 14 milyon seyirciye ulaşan ve her saniyesinde sihrin ön planda olduğu bir dünyanın kapılarını aralayacağınız Olivier Ödüllü Slava's Snow Show, Mart ayında İstanbul ve Ankara’ya geliyor! Sahne tiyatrosu tarihinde hiçbir görsel gösterinin erişemediği rekor sayıda performans sahneleyen Slava’s Snow Show; sürükleyici tiyatroyu, müziği, şiiri ve sanatı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14102026105055-slavas_ank_131026.jpg",
+   "priceMin": 1995.0,
+   "priceMax": 3695.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13537321",
+     "priceMin": 1995.0,
+     "priceMax": 3695.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13537321",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Slava's Snow Show | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-27T20:30:00+03:00",
+   "endsAt": "2027-03-27T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
+    "address": "Taşpınar, İncek, 2800. Cadde No:5, 06830 Gölbaşı/Ankara"
+   },
+   "performers": [],
+   "description": "Yılın beklenen dönemi geliyor! Dünyanı büyüleyen kar fırtınası yeniden Türkiye’de. • 3 ve üzeri bilet alanlara %15 Aile indirimini kaçırma! • Avantajlı bilet fiyatları için son gün: 4 Kasım 30 yılı aşkın süredir 15 bin’den fazla performans ile 14 milyon seyirciye ulaşan ve her saniyesinde sihrin ön planda olduğu bir dünyanın kapılarını aralayacağınız Olivier Ödüllü Slava's Snow Show, Mart ayında İstanbul ve Ankara’ya geliyor! Sahne tiyatrosu tarihinde hiçbir görsel gösterinin erişemediği rekor sayıda performans sahneleyen Slava’s Snow Show; sürükleyici tiyatroyu, müziği, şiiri ve sanatı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14102026105055-slavas_ank_131026.jpg",
+   "priceMin": 1995.0,
+   "priceMax": 3695.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13546319",
+     "priceMin": 1995.0,
+     "priceMax": 3695.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13546319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Slava's Snow Show | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-28T14:30:00+03:00",
+   "endsAt": "2027-03-28T17:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
+    "address": "Taşpınar, İncek, 2800. Cadde No:5, 06830 Gölbaşı/Ankara"
+   },
+   "performers": [],
+   "description": "Yılın beklenen dönemi geliyor! Dünyanı büyüleyen kar fırtınası yeniden Türkiye’de. • 3 ve üzeri bilet alanlara %15 Aile indirimini kaçırma! • Avantajlı bilet fiyatları için son gün: 4 Kasım 30 yılı aşkın süredir 15 bin’den fazla performans ile 14 milyon seyirciye ulaşan ve her saniyesinde sihrin ön planda olduğu bir dünyanın kapılarını aralayacağınız Olivier Ödüllü Slava's Snow Show, Mart ayında İstanbul ve Ankara’ya geliyor! Sahne tiyatrosu tarihinde hiçbir görsel gösterinin erişemediği rekor sayıda performans sahneleyen Slava’s Snow Show; sürükleyici tiyatroyu, müziği, şiiri ve sanatı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14102026105055-slavas_ank_131026.jpg",
+   "priceMin": 1995.0,
+   "priceMax": 3695.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13536320",
+     "priceMin": 1995.0,
+     "priceMax": 3695.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13536320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Amadeus | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-28T19:30:00+03:00",
+   "endsAt": "2027-03-28T21:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "Peter Shaffer’ın başyapıtı AMADEUS 8. Sezonuyla Sahnelere VEDA EDİYOR! Selçuk Yöntem, Tansu Biçer ve Dilan Çiçek Deniz & Özlem Öçalmaz’ın başrollerini paylaştığı Amadeus, Işıl Kasapoğlu rejisiyle seyirciyi Mozart ve Salieri’nin büyüleyici dünyasına davet ediyor. Dünya Tiyatrosunun Başyapıtı Peter Shaffer’ın kaleme aldığı Amadeus, müzik tarihinin iki önemli ismi Wolfgang Amadeus Mozart ve Antonio Salieri arasındaki ilişkiyi sahneye taşıyan, çağdaş tiyatronun en etkileyici klasiklerinden biri olarak kabul ediliyor. 8 Sezondur Kapalı Gişe Sahnelendiği ilk günden bu yana büyük ilgi gören Amadeus…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/08122026151603-amadeus1920.jpg",
+   "priceMin": 1495.0,
+   "priceMax": 4295.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/amadeus-ankara-congresium-biletleri/14498320",
+     "priceMin": 1495.0,
+     "priceMax": 4295.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/amadeus-ankara-congresium-biletleri/14498320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Slava's Snow Show | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-28T19:30:00+03:00",
+   "endsAt": "2027-03-28T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
+    "address": "Taşpınar, İncek, 2800. Cadde No:5, 06830 Gölbaşı/Ankara"
+   },
+   "performers": [],
+   "description": "Yılın beklenen dönemi geliyor! Dünyanı büyüleyen kar fırtınası yeniden Türkiye’de. • 3 ve üzeri bilet alanlara %15 Aile indirimini kaçırma! • Avantajlı bilet fiyatları için son gün: 4 Kasım 30 yılı aşkın süredir 15 bin’den fazla performans ile 14 milyon seyirciye ulaşan ve her saniyesinde sihrin ön planda olduğu bir dünyanın kapılarını aralayacağınız Olivier Ödüllü Slava's Snow Show, Mart ayında İstanbul ve Ankara’ya geliyor! Sahne tiyatrosu tarihinde hiçbir görsel gösterinin erişemediği rekor sayıda performans sahneleyen Slava’s Snow Show; sürükleyici tiyatroyu, müziği, şiiri ve sanatı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14102026105055-slavas_ank_131026.jpg",
+   "priceMin": 1995.0,
+   "priceMax": 3695.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13538320",
+     "priceMin": 1995.0,
+     "priceMax": 3695.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/slavas-snow-show-ankara-ata-sahne-biletleri/13538320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Ferman Akgül & Berlin Chamber Orchestra",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-02T21:00:00+03:00",
+   "endsAt": "2027-04-02T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO Ada Ankara Ana Salon",
+    "address": "Talatpaşa Bulvarı, No: 38 06330 Opera – Ankara",
+    "lat": 39.9331858,
+    "lng": 32.8485609
+   },
+   "performers": [],
+   "description": "Ferman Akgül & Berlin Chamber Orchestra Events Across Turkey’in uluslararası ödüllü projesi Istanbul Night Flight kapsamında, maNga’nın solisti Ferman Akgül, solo projesi kapsamında 2 Nisan’da Berlin Chamber Orchestra eşliğinde CSO Ada Ankara Ana Salon’da sahne alacak. Dinleyicilerin maNga ’dan tanıdığı Ferman Akgül’ün kendine özgü sesi, bu kez bir oda orkestrasının tınılarıyla buluşacak. Ferman Akgül’ün vokaliyle Berlin Chamber Orchestra’nın yaylıları arasındaki müzikal diyalog, Ankaralı dinleyicilere sanatçının solo dünyasını yakından tanıma fırsatı sunacak. Biletieri Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09122026124127-ferman_19201080.png",
+   "priceMin": 1375.0,
+   "priceMax": 3300.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/an-epic-symphony-ahmet-kaya-mehmet-erdem-cso-ada-ankara-biletleri/14487320",
+     "priceMin": 1375.0,
+     "priceMax": 3300.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/an-epic-symphony-ahmet-kaya-mehmet-erdem-cso-ada-ankara-biletleri/14487320",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Marty Friedman | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-22T21:30:00+03:00",
+   "endsAt": "2027-04-22T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ankara SoldOut Performance Hall",
+    "address": "Kavaklıdere, 174. Sokak, Tunus Cd., 06680 Çankaya/Ankara",
+    "lat": 39.90616,
+    "lng": 32.85906
+   },
+   "performers": [],
+   "description": "Modundayız Sunar: Enstrümantal rock ve heavy metalde yıldızı parlayan gitar virtüözü Marty Friedman, \"Live Drama in Europe\" turnesi kapsamında 22-23 Nisan 2027 tarihlerinde Ankara ve İstanbul’da müzikseverlerle buluşuyor! Heavy metal ve rock tarihinin en ikonik gitaristlerinden Marty Friedman, tam 12 yıl aradan sonra Avrupa turnesi açıkladı. Son albümü Drama’nın dünya çapında büyük ses getiren ve izleyicileri nefessiz bırakan turnesini Avrupa ve İngiltere ayağıyla genişleten Friedman, solo grubuyla birlikte sahnede virtüözlük rüzgârı estirecek. Sadece gitar tutkunları için değil, her yaştan…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/06112026173147-mart_ank_061126.jpg",
+   "priceMin": 1375.0,
+   "priceMax": 1375.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/marty-friedman-ankara-biletleri/13974321",
+     "priceMin": 1375.0,
+     "priceMax": 1375.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/marty-friedman-ankara-biletleri/13974321",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Tan Taşçı - TACHO | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-05T21:00:00+03:00",
+   "endsAt": "2027-05-05T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "2027’nin ritmi değişiyor! ☀️🌴 Tan Taşçı’nın yeni albümü, yeni personası ve yepyeni sahne dünyası “TACHO” için geri sayım başladı! Bu özel turne, açılışında İstanbul’un iki yakasını birleştiriyor. 18 Nisan’da Volkswagen Arena’da, 21 Nisan’da Ülker Spor ve Etkinlik Salonu’nda başlayacak TACHO serüveni; Ankara, İzmir ve Antalya ile devam edecek. Yeni bir sound, yeni bir enerji, bambaşka bir atmosfer… 2027 çok farklı olacak!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/25112026155532-ana_gorsel_1920x1080_2.jpg",
+   "priceMin": 2260.0,
+   "priceMax": 12430.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-ankara-congresium-biletler-passo/14260377",
+     "priceMin": 2260.0,
+     "priceMax": 12430.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-ankara-congresium-biletler-passo/14260377",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Tan Taşçı - TACHO | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-06T21:00:00+03:00",
+   "endsAt": "2027-05-06T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Congresium Ankara",
+    "address": "Söğütözü Caddesi No:1/A, 06510 Çankaya, Ankara / TÜRKİYE",
+    "lat": 39.9115,
+    "lng": 32.8034
+   },
+   "performers": [],
+   "description": "2027’nin ritmi değişiyor! ☀️🌴 Tan Taşçı’nın yeni albümü, yeni personası ve yepyeni sahne dünyası “TACHO” için geri sayım başladı! Bu özel turne, açılışında İstanbul’un iki yakasını birleştiriyor. 18 Nisan’da Volkswagen Arena’da, 21 Nisan’da Ülker Spor ve Etkinlik Salonu’nda başlayacak TACHO serüveni; Ankara, İzmir ve Antalya ile devam edecek. Yeni bir sound, yeni bir enerji, bambaşka bir atmosfer… 2027 çok farklı olacak!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/25112026155307-ana_gorsel_1920x1080_2.jpg",
+   "priceMin": 2260.0,
+   "priceMax": 12430.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-ankara-congresium-biletler-passo/14258349",
+     "priceMin": 2260.0,
+     "priceMax": 12430.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-ankara-congresium-biletler-passo/14258349",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Nevermore | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-28T21:00:00+03:00",
+   "endsAt": "2027-05-28T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Milyon Event Hall Ankara",
+    "address": "Bahçelievler, Azerbaycan Cd. No:41 Çankaya / Ankara",
+    "lat": 39.927146,
+    "lng": 32.823732
+   },
+   "performers": [],
+   "description": "Metal müzik tarihinin en özgün ve ikonik gruplarından Nevermore, geri dönüşünün ardından 2027 Avrupa turnesi kapsamında 2 gün Türkiye’deki hayranlarıyla buluşmaya hazırlanıyor. Sanctuary sonrası kurulan, 1995 tarihli kendi adını taşıyan ilk albümlerinden “Dead Heart in a Dead World” ve “This Godless Endeavor” gibi janrı dönüştüren başyapıtlarına kadar metal müziğin en özgün ve güçlü seslerinden biri haline gelen Nevermore, 2027 turnesi kapsamında Türkiye’ye geliyor. Grup, 27 Mayıs’ta İstanbul Volkswagen Arena ve 28 Mayıs’ta Ankara Milyon Event Hall sahnelerinde Türkiye’deki seyircisiyle…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/17112026105019-never_ank.jpg",
+   "priceMin": 2000.0,
+   "priceMax": 2000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/nevermore-milyon-performance-hall-ankara-biletleri/14112319",
+     "priceMin": 2000.0,
+     "priceMax": 2000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/nevermore-milyon-performance-hall-ankara-biletleri/14112319",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "Blackbriar | Ankara",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-10-07T21:30:00+03:00",
+   "endsAt": "2027-10-07T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ankara SoldOut Performance Hall",
+    "address": "Kavaklıdere, 174. Sokak, Tunus Cd., 06680 Çankaya/Ankara",
+    "lat": 39.90616,
+    "lng": 32.85906
+   },
+   "performers": [],
+   "description": "Gotik ve senfonik metalin büyüleyici sesi Blackbriar, 7 Ekim 2027’de ilk kez Ankara SoldOut Performance Hall sahnesinde! Hollandalı senfonik ve gotik metal sahnesinin son yıllardaki en dikkat çeken temsilcilerinden Blackbriar, üç şehri kapsayan bir programla ilk Türkiye turnesine çıkacak. 2025’te İstanbul'da verdikleri ve tüm biletleri tükenen kapalı gişe konserin ardından, grubu canlı izleme fırsatı bu kez üç şehre yayılıyor. Sevilen ekip; 7 Ekim’de Ankara SoldOut Performance Hall, 8 Ekim’de İzmir SoldOut Performance Hall ve 9 Ekim’de İstanbul IF Performance Hall Beşiktaş sahnelerinde…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/28112026141819-ank_bla.jpg",
+   "priceMin": 1120.0,
+   "priceMax": 1120.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/blackbriar-0645-kk-ankara-biletleri/12232322",
+     "priceMin": 1120.0,
+     "priceMax": 1120.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/blackbriar-0645-kk-ankara-biletleri/12232322",
+     "fetchedAt": "2026-12-19T10:17:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:32+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

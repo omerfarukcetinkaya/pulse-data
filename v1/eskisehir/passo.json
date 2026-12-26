@@ -1,0 +1,144 @@
+{
+ "schemaVersion": 1,
+ "city": "eskisehir",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:47Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "eskisehir",
+   "title": "Arctic Monkeys Tribute | Eskişehir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T22:00:00+03:00",
+   "endsAt": "2026-12-19T23:59:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İzole Eskişehir",
+    "address": "Vural Sokak 37, 26130 Tepebaşı/Eskişehir, Türkiye",
+    "lat": 39.779284,
+    "lng": 30.514851
+   },
+   "performers": [],
+   "description": "Arctic Monkeys Tribute, İmge Yapım organizasyonuyla 19 Aralık 2026 Cumartesi akşamı İzole Eskişehir'de müzikseverlerle buluşuyor. Arctic Monkeys Tribute Eskişehir konser biletiniz Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/30102026122256-arctic_monkeys.png",
+   "priceMin": 450.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/arctic-monkeys-tribute-cetin-izole-eskisehir/13844319",
+     "priceMin": 450.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/arctic-monkeys-tribute-cetin-izole-eskisehir/13844319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "eskisehir",
+   "title": "Discman 90'lar & 2000'ler Türkçe Pop Gecesi | Eskişehir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T22:00:00+03:00",
+   "endsAt": "2027-01-15T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Holly Garden Eskişehir"
+   },
+   "performers": [],
+   "description": "DISCMAN 90'LAR & 2000'LER TÜRKÇE POP GECESİ ESKİŞEHİR'DE! 90'lar ve 2000'lerin unutulmaz Türkçe pop şarkıları Discman gecesiyle Eskişehir'de yeniden hayat buluyor!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/12112026235104-discman.jpg",
+   "priceMin": 400.0,
+   "priceMax": 400.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/discman-90lar-2000ler-turkce-pop-gecesi-eskisehir/14063320",
+     "priceMin": 400.0,
+     "priceMax": 400.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/discman-90lar-2000ler-turkce-pop-gecesi-eskisehir/14063320",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "eskisehir",
+   "title": "Düş Sokağı Sakini: Murat Çelik",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T21:45:00+03:00",
+   "endsAt": "2027-01-28T23:45:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "SPR Pub Eskişehir",
+    "address": "SPR Pub, Hoşnudiye, Vural Sk. No:27, 26130 Tepebaşı/Eskişehir",
+    "lat": 39.781185,
+    "lng": 30.516198
+   },
+   "performers": [],
+   "description": "DÜŞ SOKAĞI SAKİNİ MURAT ÇELİK ESKİŞEHİR'DE! Türk alternatif müziğinin unutulmaz gruplarından Düş Sokağı Sakinleri'nin kurucu isimlerinden Murat Çelik, kendine özgü yorumu ve hafızalara kazınan şarkılarıyla Eskişehir'de müzikseverlerle buluşuyor. İmge Yapım organizasyonuyla 28 Ocak 2027 Perşembe akşamı SPR Pub Eskişehir'de gerçekleşecek konserde Murat Çelik, müzik kariyerine damga vuran eserlerini ve dinleyicilerinin gönlünde yer edinen şarkılarını sahneye taşıyacak. “Sevdan Bir Ateş”, “Hüzün Kovan Kuşu”, “Veremem Sana Acımı” gibi unutulmaz şarkılarla özdeşleşen Düş Sokağı Sakinleri'nin…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/26112026175345-dss_murat_yildiz.jpg",
+   "priceMin": 750.0,
+   "priceMax": 750.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/dus-sokagi-sakini-murat-celik-spr-pub-eskisehir/14283352",
+     "priceMin": 750.0,
+     "priceMax": 750.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/dus-sokagi-sakini-murat-celik-spr-pub-eskisehir/14283352",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

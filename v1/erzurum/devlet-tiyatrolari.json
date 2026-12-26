@@ -1,0 +1,642 @@
+{
+ "schemaVersion": 1,
+ "city": "erzurum",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-26T12:55:13Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Harika Bir Fikir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Arnaud ve sevgilisi Marion, Paris’te bir apartman dairesi kiralamak için emlakçı Cedric ile görüşür. Arnaud, Marion’un emlakçıya ilgi duyduğundan şüphelenir. Şüpheleri derinleşirken, tesadüfen Cedric’e tıpatıp benzeyen Thomas’a rastlar ve ilişkisini kurtarmak için akşam yemeğine davet eder ve ondan emlakçının yerine geçmesini ister. Ancak aynı akşam Thomas’ın ikizi Jules’in eve gelmesiyle işler karışır. Üç benzer kişi bir araya gelirken, Arnaud bu karmaşıklıktan çıkmanın bir yolunu bulmaya çalışır...",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/harika-bir-fikir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/harika-bir-fikir",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Harika Bir Fikir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Arnaud ve sevgilisi Marion, Paris’te bir apartman dairesi kiralamak için emlakçı Cedric ile görüşür. Arnaud, Marion’un emlakçıya ilgi duyduğundan şüphelenir. Şüpheleri derinleşirken, tesadüfen Cedric’e tıpatıp benzeyen Thomas’a rastlar ve ilişkisini kurtarmak için akşam yemeğine davet eder ve ondan emlakçının yerine geçmesini ister. Ancak aynı akşam Thomas’ın ikizi Jules’in eve gelmesiyle işler karışır. Üç benzer kişi bir araya gelirken, Arnaud bu karmaşıklıktan çıkmanın bir yolunu bulmaya çalışır...",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/harika-bir-fikir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/harika-bir-fikir",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Harika Bir Fikir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Arnaud ve sevgilisi Marion, Paris’te bir apartman dairesi kiralamak için emlakçı Cedric ile görüşür. Arnaud, Marion’un emlakçıya ilgi duyduğundan şüphelenir. Şüpheleri derinleşirken, tesadüfen Cedric’e tıpatıp benzeyen Thomas’a rastlar ve ilişkisini kurtarmak için akşam yemeğine davet eder ve ondan emlakçının yerine geçmesini ister. Ancak aynı akşam Thomas’ın ikizi Jules’in eve gelmesiyle işler karışır. Üç benzer kişi bir araya gelirken, Arnaud bu karmaşıklıktan çıkmanın bir yolunu bulmaya çalışır...",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/harika-bir-fikir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/harika-bir-fikir",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Karagözün Cafesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Karagöz, modern dünyada bir internet café'de çalışmaya başlar. Bilgisayar ve bilgisayar çağı insanlarıyla karşılaşmasından doğan komik olayları Karagöz’ün nasıl çözeceğine şahit oluyoruz. \"Teknolojiyi ölçülü kullanın’’ mesajını anlatan renkli, interaktif bir oyun.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karagozun-cafesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karagozun-cafesi",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Karagözün Cafesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Karagöz, modern dünyada bir internet café'de çalışmaya başlar. Bilgisayar ve bilgisayar çağı insanlarıyla karşılaşmasından doğan komik olayları Karagöz’ün nasıl çözeceğine şahit oluyoruz. \"Teknolojiyi ölçülü kullanın’’ mesajını anlatan renkli, interaktif bir oyun.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karagozun-cafesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karagozun-cafesi",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Helezon",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Bir hastanenin bekleme odasında karşı karşıya gelen iki kadın; geçmişlerinde yaşadıkları kırılmalar, yarım kalmış ilişkiler ve bastırılmış duygularla yüzleşmek zorunda kalırlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/helezon-erzurum-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/helezon",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Helezon",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Bir hastanenin bekleme odasında karşı karşıya gelen iki kadın; geçmişlerinde yaşadıkları kırılmalar, yarım kalmış ilişkiler ve bastırılmış duygularla yüzleşmek zorunda kalırlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/helezon-erzurum-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/helezon",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Helezon",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Bir hastanenin bekleme odasında karşı karşıya gelen iki kadın; geçmişlerinde yaşadıkları kırılmalar, yarım kalmış ilişkiler ve bastırılmış duygularla yüzleşmek zorunda kalırlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/helezon-erzurum-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/helezon",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Helezon",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Bir hastanenin bekleme odasında karşı karşıya gelen iki kadın; geçmişlerinde yaşadıkları kırılmalar, yarım kalmış ilişkiler ve bastırılmış duygularla yüzleşmek zorunda kalırlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/helezon-erzurum-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/helezon",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Savaş Ve Barış",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Savaş ve Barış, Napolyon Savaşları’nın gölgesinde yaşayan Bolkonski ve Rostov ailelerinin aşk, kayıp ve değişimle sınanan hikâyesini anlatır. Savaşa kahramanlık umuduyla giden Andrey Bolkonski ile hayatın anlamını arayan Piyer Bezuhof’un yolculuğunda; savaşın yıkımı, sınıfsal eşitsizlikler ve eski düzenle yeni dünya arasındaki çatışma gözler önüne serilir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/savas-ve-baris-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/savas-ve-baris",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Savaş Ve Barış",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Savaş ve Barış, Napolyon Savaşları’nın gölgesinde yaşayan Bolkonski ve Rostov ailelerinin aşk, kayıp ve değişimle sınanan hikâyesini anlatır. Savaşa kahramanlık umuduyla giden Andrey Bolkonski ile hayatın anlamını arayan Piyer Bezuhof’un yolculuğunda; savaşın yıkımı, sınıfsal eşitsizlikler ve eski düzenle yeni dünya arasındaki çatışma gözler önüne serilir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/savas-ve-baris-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/savas-ve-baris",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Savaş Ve Barış",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Savaş ve Barış, Napolyon Savaşları’nın gölgesinde yaşayan Bolkonski ve Rostov ailelerinin aşk, kayıp ve değişimle sınanan hikâyesini anlatır. Savaşa kahramanlık umuduyla giden Andrey Bolkonski ile hayatın anlamını arayan Piyer Bezuhof’un yolculuğunda; savaşın yıkımı, sınıfsal eşitsizlikler ve eski düzenle yeni dünya arasındaki çatışma gözler önüne serilir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/savas-ve-baris-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/savas-ve-baris",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Savaş Ve Barış",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Savaş ve Barış, Napolyon Savaşları’nın gölgesinde yaşayan Bolkonski ve Rostov ailelerinin aşk, kayıp ve değişimle sınanan hikâyesini anlatır. Savaşa kahramanlık umuduyla giden Andrey Bolkonski ile hayatın anlamını arayan Piyer Bezuhof’un yolculuğunda; savaşın yıkımı, sınıfsal eşitsizlikler ve eski düzenle yeni dünya arasındaki çatışma gözler önüne serilir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/savas-ve-baris-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/savas-ve-baris",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Delikburunlular Kabilesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Evvel zaman içinde, kalbur saman içinde, vaktiyle hiç bilmediğimiz ve görmediğimiz bir yerde, mutluluk ve kardeşlik içinde dans edip şarkılar söyleyerek yaşayan bir Kızılderili kabilesi varmış. Bir gün bu kabilenin ulu reisi Delikburun, kendisinin yerine kabile reisliğine geçecek kişiyi aramaya karar vermiş. Kabilesini bir araya toplamış ve yerine geçecek kişinin dünyadaki en değerli şeyi bulması gerektiğini söylemiş. Bütün kabile üyeleri bu önemli görev için çok heyecanlanmış ve dünyadaki en değerli şeyi bulmak için yola koyulmuş. Dağları ve nehirleri aşmış, hiç tanımadıkları kimselerle…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/delikburunlular-kabilesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/delikburunlular-kabilesi",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Delikburunlular Kabilesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Evvel zaman içinde, kalbur saman içinde, vaktiyle hiç bilmediğimiz ve görmediğimiz bir yerde, mutluluk ve kardeşlik içinde dans edip şarkılar söyleyerek yaşayan bir Kızılderili kabilesi varmış. Bir gün bu kabilenin ulu reisi Delikburun, kendisinin yerine kabile reisliğine geçecek kişiyi aramaya karar vermiş. Kabilesini bir araya toplamış ve yerine geçecek kişinin dünyadaki en değerli şeyi bulması gerektiğini söylemiş. Bütün kabile üyeleri bu önemli görev için çok heyecanlanmış ve dünyadaki en değerli şeyi bulmak için yola koyulmuş. Dağları ve nehirleri aşmış, hiç tanımadıkları kimselerle…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/delikburunlular-kabilesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/delikburunlular-kabilesi",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Delikburunlular Kabilesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Evvel zaman içinde, kalbur saman içinde, vaktiyle hiç bilmediğimiz ve görmediğimiz bir yerde, mutluluk ve kardeşlik içinde dans edip şarkılar söyleyerek yaşayan bir Kızılderili kabilesi varmış. Bir gün bu kabilenin ulu reisi Delikburun, kendisinin yerine kabile reisliğine geçecek kişiyi aramaya karar vermiş. Kabilesini bir araya toplamış ve yerine geçecek kişinin dünyadaki en değerli şeyi bulması gerektiğini söylemiş. Bütün kabile üyeleri bu önemli görev için çok heyecanlanmış ve dünyadaki en değerli şeyi bulmak için yola koyulmuş. Dağları ve nehirleri aşmış, hiç tanımadıkları kimselerle…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/delikburunlular-kabilesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/delikburunlular-kabilesi",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Delikburunlular Kabilesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Evvel zaman içinde, kalbur saman içinde, vaktiyle hiç bilmediğimiz ve görmediğimiz bir yerde, mutluluk ve kardeşlik içinde dans edip şarkılar söyleyerek yaşayan bir Kızılderili kabilesi varmış. Bir gün bu kabilenin ulu reisi Delikburun, kendisinin yerine kabile reisliğine geçecek kişiyi aramaya karar vermiş. Kabilesini bir araya toplamış ve yerine geçecek kişinin dünyadaki en değerli şeyi bulması gerektiğini söylemiş. Bütün kabile üyeleri bu önemli görev için çok heyecanlanmış ve dünyadaki en değerli şeyi bulmak için yola koyulmuş. Dağları ve nehirleri aşmış, hiç tanımadıkları kimselerle…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/delikburunlular-kabilesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/delikburunlular-kabilesi",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "erzurum",
+   "title": "Delikburunlular Kabilesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erzurum DT Sahnesi",
+    "address": "Müftü Solakzade Mahallesi, Meşrutiyet Caddesi, Yavuz Sultan Selim Bulvarı No:81, Palandöken/Erzurum"
+   },
+   "performers": [],
+   "description": "Evvel zaman içinde, kalbur saman içinde, vaktiyle hiç bilmediğimiz ve görmediğimiz bir yerde, mutluluk ve kardeşlik içinde dans edip şarkılar söyleyerek yaşayan bir Kızılderili kabilesi varmış. Bir gün bu kabilenin ulu reisi Delikburun, kendisinin yerine kabile reisliğine geçecek kişiyi aramaya karar vermiş. Kabilesini bir araya toplamış ve yerine geçecek kişinin dünyadaki en değerli şeyi bulması gerektiğini söylemiş. Bütün kabile üyeleri bu önemli görev için çok heyecanlanmış ve dünyadaki en değerli şeyi bulmak için yola koyulmuş. Dağları ve nehirleri aşmış, hiç tanımadıkları kimselerle…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/delikburunlular-kabilesi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/delikburunlular-kabilesi",
+     "fetchedAt": "2026-12-26T15:55:13+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:13+03:00",
+   "categoryHint": "family"
+  }
+ ]
+}

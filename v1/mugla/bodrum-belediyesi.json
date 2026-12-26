@@ -1,0 +1,185 @@
+{
+ "schemaVersion": 1,
+ "city": "mugla",
+ "source": "Bodrum Belediyesi",
+ "generatedAt": "2026-12-26T12:55:56Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Kadınlar Hentbol Süper Ligi Maçı Yalıkavakspor-Manisa B.B.",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T17:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "B.B Binnaz Karakaya Spor Salonu",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2829/Mac-Kadinlar_Hentbol_Super_Ligi_Maci_Yalikavakspor-Manisa_BB",
+     "fetchedAt": "2026-12-26T15:55:56+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:56+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Yoga ve Pilates Etkinliği",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T10:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "B.B Binnaz Karakaya Spor Salonu",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2866/Yoga-Yoga_ve_Pilates_Etkinligi",
+     "fetchedAt": "2026-12-26T15:55:56+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:56+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "2027 Bodrum Belediyesi Yeni Yıl Konseri-Göksel",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-31T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bodrum Belediye Meydanı",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/2862_1797506165.1578.jpeg",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2862/Konser-2027_Bodrum_Belediyesi_Yeni_Yil_Konseri-Goksel",
+     "fetchedAt": "2026-12-26T15:55:56+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:56+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Kadınlar Voleybol 1. Ligi A Grubu Bodrum Bld. Bodrumspor-Altınordu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "B.B Binnaz Karakaya Spor Salonu",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2330/Mac-Kadinlar_Voleybol_1_Ligi_A_Grubu_Bodrum_Bld_Bodrumspor-Altinordu",
+     "fetchedAt": "2026-12-26T15:55:56+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:56+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Kadınlar Hentbol Süper Ligi Maçı Yalıkavakspor-Üsküdar Belediyesi S.K.",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T17:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "B.B Binnaz Karakaya Spor Salonu",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2745/Mac-Kadinlar_Hentbol_Super_Ligi_Maci_Yalikavakspor-Uskudar_Belediyesi_SK",
+     "fetchedAt": "2026-12-26T15:55:56+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:56+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Halkbank Türkiye Kadınlar Basketbol Ligi Bodrum Basketbol – Medex Ted Ankara Kolejliler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "B.B Binnaz Karakaya Spor Salonu",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2865/Mac-Halkbank_Turkiye_Kadinlar_Basketbol_Ligi_Bodrum_Basketbol_–_Medex_Ted_Ankara_Kolejliler",
+     "fetchedAt": "2026-12-26T15:55:56+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:56+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

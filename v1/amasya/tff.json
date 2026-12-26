@@ -1,0 +1,124 @@
+{
+ "schemaVersion": 1,
+ "city": "amasya",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:54:36Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "amasya",
+   "title": "Amasyaspor FK - Fatsa Belediyespor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "12 Haziran Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319321",
+     "fetchedAt": "2026-12-26T15:54:36+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:36+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "amasya",
+   "title": "Amasyaspor FK - Kdz.ereğli 1980 SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "12 Haziran Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319340",
+     "fetchedAt": "2026-12-26T15:54:36+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:36+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "amasya",
+   "title": "Amasyaspor FK - Karabük İdmanyurdu Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "12 Haziran Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319350",
+     "fetchedAt": "2026-12-26T15:54:36+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:36+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "amasya",
+   "title": "Amasis SK - Yakacık Genç Erlerbirliği Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Amasya Fındıklı"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374978",
+     "fetchedAt": "2026-12-26T15:54:36+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:36+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

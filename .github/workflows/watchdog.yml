@@ -1,0 +1,39 @@
+name: Watchdog
+
+# Checks from outside that the home server (Jetson), the crawl and the published data are alive and tells the
+# owner through one GitHub issue labelled `watchdog` (opened / commented / closed by deploy watchdog.py). Runs after
+# every crawl and on a schedule (GitHub drops many scheduled runs of this repo, so several crons). App users never
+# see it. Source of truth: deploy/pulse-data/ in the code repo (push with deploy/sync.sh workflow).
+
+on:
+  workflow_run:
+    workflows: ["Daily event data"]
+    types: [completed]
+  schedule:
+    - cron: "23 2,5,8,11,14,17,20,23 * * *"
+    - cron: "37 0,3,6,9,12,15,18,21 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: watchdog
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: watchdog.py
+          sparse-checkout-cone-mode: false
+      - name: check and report
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WATCHDOG_MENTION: ${{ github.repository_owner }}
+        run: python3 watchdog.py

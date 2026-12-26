@@ -1,0 +1,180 @@
+{
+ "schemaVersion": 1,
+ "city": "hakkari",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:55:18Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "hakkari",
+   "title": "Hakkarigücü Spor - Bakırköy Kadın Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Merzan Şehir Stadı"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320719",
+     "fetchedAt": "2026-12-26T15:55:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "hakkari",
+   "title": "Hakkarigücü Spor - Beşiktaş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-21T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Merzan Şehir Stadı"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320768",
+     "fetchedAt": "2026-12-26T15:55:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "hakkari",
+   "title": "Yüksekova SK - Bakırköy Kadın Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-28T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yüksekova İlçe Stadı"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320783",
+     "fetchedAt": "2026-12-26T15:55:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "hakkari",
+   "title": "Hakkarigücü Spor - Yüksekova SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-03T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Merzan Şehir Stadı"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320785",
+     "fetchedAt": "2026-12-26T15:55:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "hakkari",
+   "title": "Yüksekova SK - Trabzonspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-28T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yüksekova İlçe Stadı"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320794",
+     "fetchedAt": "2026-12-26T15:55:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "hakkari",
+   "title": "Hakkarigücü Spor - Fenerbahçe Arsavev Kadın Futbol Takımı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-02T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Merzan Şehir Stadı"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320804",
+     "fetchedAt": "2026-12-26T15:55:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:18+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

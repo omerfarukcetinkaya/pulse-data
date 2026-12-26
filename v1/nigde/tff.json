@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "city": "nigde",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:55:59Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "nigde",
+   "title": "Niğde Belediyesi Spor - Adanaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Niğde 5 Şubat"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319934",
+     "fetchedAt": "2026-12-26T15:55:59+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:59+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "nigde",
+   "title": "Niğde Belediyesi Spor - 1964 Silifke SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Niğde 5 Şubat"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319673",
+     "fetchedAt": "2026-12-26T15:55:59+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:59+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

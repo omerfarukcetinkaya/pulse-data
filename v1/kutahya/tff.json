@@ -1,0 +1,96 @@
+{
+ "schemaVersion": 1,
+ "city": "kutahya",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:55:46Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kutahya",
+   "title": "Kütahyaspor Futbol SK - Beyoğlu Yeni Çarşı Spor Faaliyetleri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Dumlupınar Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318850",
+     "fetchedAt": "2026-12-26T15:55:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:46+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kutahya",
+   "title": "Kütahyaspor Futbol SK - Sakaryaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Dumlupınar Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318868",
+     "fetchedAt": "2026-12-26T15:55:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:46+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kutahya",
+   "title": "Akıncılar - Antalya Deniz Kadın SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Tavşanlı Ada"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374957",
+     "fetchedAt": "2026-12-26T15:55:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:46+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

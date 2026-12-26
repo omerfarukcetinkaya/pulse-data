@@ -1,0 +1,1972 @@
+{
+ "schemaVersion": 1,
+ "city": "istanbul",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-26T12:55:22Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Bence Katil Öldürdü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM Tiyatro Salonu",
+    "address": "Gümüşsuyu Mahallesi, Mete Caddesi No:2, Beyoğlu/İstanbul"
+   },
+   "performers": [],
+   "description": "Paris’in müstesna bir semtindeki devasa bir malikanede, ünlü iş adamı Eugène Lamortier’nin cesedinin etrafında toplanmış birbirinden ilginç karakterler, hiçbir ipucu bırakmadan sırra kadem basan katilin kimliği hakkında fikir yürütmektedirler. Nereden geldiği belli olmayan, kıymeti kendinden menkul dedektif Antoine Hercule De Potasse’ın bu cinayeti çözebileceğine olan inanç maalesef oldukça zayıftır çünkü dedektifin cinayetle ilgili vardığı sonuç pek umut verici değildir: “Bence Katil Öldürdü!” Düğümü çözmekten çok karıştırmayı beceren bir dedektif, dünyanın en gaddar insanı payesini rozet…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bence-katil-oldurdu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bence-katil-oldurdu",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Masal Yolu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM Tiyatro Salonu",
+    "address": "Gümüşsuyu Mahallesi, Mete Caddesi No:2, Beyoğlu/İstanbul"
+   },
+   "performers": [],
+   "description": "Hayatta kötülük ve iyilik, aydınlık ve karanlık, korku ve cesaret iç içedir. Biri olmadan diğerinin anlamı yoktur. Masal yolunda da karşımıza çıkan devler, ejderhalar, cadılar, periler, prensler, prensesler hayatın yansımasıdır. Derin bir uykudan uyanmak nasıl mümkün? Hasta bir kalp nasıl iyileşir? Kahramanlarımız masalların sihriyle korkularını küçültüp kalplerini büyütebilecekler mi? Onları seçimlerle dolu bir macera bekliyor... Yolun sonu aydınlık mı, karanlık mı?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/masal-yolu-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/masal-yolu",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Frankensteın (32 Kısım Tekmili Birden)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "İki kişilik bir Frankenstein oyunu. Dekor, ışık, müzik tüm konsept mükemmel. Defalarca oynanmış. Ne ters gidebilir ki? Oyuncular oynadıkları rollerin gerçek hayatlarıyla paralelliklerini ne zaman keşfederler dersiniz? Tiyatro temsilleri sadece sahnede gördüklerinizden mi ibaret? Frankenstein… Klasik bir korku hikayesi… İki oyuncu… Ve… Korkunç bir komedi!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/frankenstein-32-kisim-tekmili-birden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Frankensteın (32 Kısım Tekmili Birden)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akşemsettin Kültür Merkezi",
+    "address": "Akşemsettin Mah., Şair Cem Sok. No:26 , Fatih Belediyesi Başkanlık Binası C Blok, Fatih/İstanbul"
+   },
+   "performers": [],
+   "description": "İki kişilik bir Frankenstein oyunu. Dekor, ışık, müzik tüm konsept mükemmel. Defalarca oynanmış. Ne ters gidebilir ki? Oyuncular oynadıkları rollerin gerçek hayatlarıyla paralelliklerini ne zaman keşfederler dersiniz? Tiyatro temsilleri sadece sahnede gördüklerinizden mi ibaret? Frankenstein… Klasik bir korku hikayesi… İki oyuncu… Ve… Korkunç bir komedi!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/frankenstein-32-kisim-tekmili-birden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Frankensteın (32 Kısım Tekmili Birden)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akşemsettin Kültür Merkezi",
+    "address": "Akşemsettin Mah., Şair Cem Sok. No:26 , Fatih Belediyesi Başkanlık Binası C Blok, Fatih/İstanbul"
+   },
+   "performers": [],
+   "description": "İki kişilik bir Frankenstein oyunu. Dekor, ışık, müzik tüm konsept mükemmel. Defalarca oynanmış. Ne ters gidebilir ki? Oyuncular oynadıkları rollerin gerçek hayatlarıyla paralelliklerini ne zaman keşfederler dersiniz? Tiyatro temsilleri sadece sahnede gördüklerinizden mi ibaret? Frankenstein… Klasik bir korku hikayesi… İki oyuncu… Ve… Korkunç bir komedi!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/frankenstein-32-kisim-tekmili-birden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Frankensteın (32 Kısım Tekmili Birden)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akşemsettin Kültür Merkezi",
+    "address": "Akşemsettin Mah., Şair Cem Sok. No:26 , Fatih Belediyesi Başkanlık Binası C Blok, Fatih/İstanbul"
+   },
+   "performers": [],
+   "description": "İki kişilik bir Frankenstein oyunu. Dekor, ışık, müzik tüm konsept mükemmel. Defalarca oynanmış. Ne ters gidebilir ki? Oyuncular oynadıkları rollerin gerçek hayatlarıyla paralelliklerini ne zaman keşfederler dersiniz? Tiyatro temsilleri sadece sahnede gördüklerinizden mi ibaret? Frankenstein… Klasik bir korku hikayesi… İki oyuncu… Ve… Korkunç bir komedi!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/frankenstein-32-kisim-tekmili-birden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Frankensteın (32 Kısım Tekmili Birden)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Akşemsettin Kültür Merkezi",
+    "address": "Akşemsettin Mah., Şair Cem Sok. No:26 , Fatih Belediyesi Başkanlık Binası C Blok, Fatih/İstanbul"
+   },
+   "performers": [],
+   "description": "İki kişilik bir Frankenstein oyunu. Dekor, ışık, müzik tüm konsept mükemmel. Defalarca oynanmış. Ne ters gidebilir ki? Oyuncular oynadıkları rollerin gerçek hayatlarıyla paralelliklerini ne zaman keşfederler dersiniz? Tiyatro temsilleri sadece sahnede gördüklerinizden mi ibaret? Frankenstein… Klasik bir korku hikayesi… İki oyuncu… Ve… Korkunç bir komedi!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/frankenstein-32-kisim-tekmili-birden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Çarpışma",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CKSM Küçükçekmece DT Sahnesi",
+    "address": "Cennet Mahallesi, Yahya Kemal Beyatlı Caddesi, 31 31 D:27, 34290 Küçükçekmece/İstanbul"
+   },
+   "performers": [],
+   "description": "Hassasiyet, uyum, derinlik, ruh... İşte bir orkestradan beklenenler... Uyumu ve hassasiyeti ne bozabilir? Sıranın en arkasında oturan, konser boyu belki de tek bir vuruşu bekleyen bir orkestra üyesinin aklından neler geçer? Beklerken derinliğini kaybeder mi yahut ruhunu hangi sorular ele geçirir: Neden kompozitörler bazı enstrümanlara bu kadar çok “sus” yazarlar? Orkestra içinde bir besin zinciri varsa, en üstteki kimdir? Ya da kim en altta?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/carpisma-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/carpisma",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Kontrabas",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM Tiyatro Salonu",
+    "address": "Gümüşsuyu Mahallesi, Mete Caddesi No:2, Beyoğlu/İstanbul"
+   },
+   "performers": [],
+   "description": "Bir devlet memuru olan kontrabasçı; müziğin, tarihin, hiyerarşinin, cinselliğin ve toplumun dedikodusunu yapıyor. Patrick Süskind’in bütün dillerde en çok oynanan oyunu otuz dördüncü yılında yine sahnede.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kontrabas-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas-1",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Ebedi Barış",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bahçelievler Nurettin Topçu Sahnesi",
+    "address": "Şirinevler Mahallesi, Barbaros Caddesi No:9, 34188 Bahçelievler/İstanbul"
+   },
+   "performers": [],
+   "description": "Kötü kimdir? Ya iyi? Sizce emirleri uygulamak ve ahlaki doğruluk arasında nasıl bir seçim yapmalı? Tarafsız kalınabilir mi? Daha da önemlisi ebedi barışı sağlamak mümkün olabilir mi? Oyun herkesin bu zor soruların yanıtlarını bulmaya çalışacağı alışılagelmedik bir dünyaya davet ediyor izleyiciyi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/ebedi-baris-",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/ebedi-baris",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Ebedi Barış",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bahçelievler Nurettin Topçu Sahnesi",
+    "address": "Şirinevler Mahallesi, Barbaros Caddesi No:9, 34188 Bahçelievler/İstanbul"
+   },
+   "performers": [],
+   "description": "Kötü kimdir? Ya iyi? Sizce emirleri uygulamak ve ahlaki doğruluk arasında nasıl bir seçim yapmalı? Tarafsız kalınabilir mi? Daha da önemlisi ebedi barışı sağlamak mümkün olabilir mi? Oyun herkesin bu zor soruların yanıtlarını bulmaya çalışacağı alışılagelmedik bir dünyaya davet ediyor izleyiciyi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/ebedi-baris-",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/ebedi-baris",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Ebedi Barış",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bahçelievler Nurettin Topçu Sahnesi",
+    "address": "Şirinevler Mahallesi, Barbaros Caddesi No:9, 34188 Bahçelievler/İstanbul"
+   },
+   "performers": [],
+   "description": "Kötü kimdir? Ya iyi? Sizce emirleri uygulamak ve ahlaki doğruluk arasında nasıl bir seçim yapmalı? Tarafsız kalınabilir mi? Daha da önemlisi ebedi barışı sağlamak mümkün olabilir mi? Oyun herkesin bu zor soruların yanıtlarını bulmaya çalışacağı alışılagelmedik bir dünyaya davet ediyor izleyiciyi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/ebedi-baris-",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/ebedi-baris",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Ebedi Barış",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bahçelievler Nurettin Topçu Sahnesi",
+    "address": "Şirinevler Mahallesi, Barbaros Caddesi No:9, 34188 Bahçelievler/İstanbul"
+   },
+   "performers": [],
+   "description": "Kötü kimdir? Ya iyi? Sizce emirleri uygulamak ve ahlaki doğruluk arasında nasıl bir seçim yapmalı? Tarafsız kalınabilir mi? Daha da önemlisi ebedi barışı sağlamak mümkün olabilir mi? Oyun herkesin bu zor soruların yanıtlarını bulmaya çalışacağı alışılagelmedik bir dünyaya davet ediyor izleyiciyi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/ebedi-baris-",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/ebedi-baris",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Nereye",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Savaşın, terörün ve ekonomik krizin kıskacında ezilmekte olan az gelişmiş ülke insanlarının, kaçak göçmen olarak zengin batı ülkelerine giderken yaşadıkları olayları anlatan trajikomik bir yol hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nereye-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nereye",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Nereye",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Savaşın, terörün ve ekonomik krizin kıskacında ezilmekte olan az gelişmiş ülke insanlarının, kaçak göçmen olarak zengin batı ülkelerine giderken yaşadıkları olayları anlatan trajikomik bir yol hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nereye-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nereye",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Nereye",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Savaşın, terörün ve ekonomik krizin kıskacında ezilmekte olan az gelişmiş ülke insanlarının, kaçak göçmen olarak zengin batı ülkelerine giderken yaşadıkları olayları anlatan trajikomik bir yol hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nereye-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nereye",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Nereye",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Savaşın, terörün ve ekonomik krizin kıskacında ezilmekte olan az gelişmiş ülke insanlarının, kaçak göçmen olarak zengin batı ülkelerine giderken yaşadıkları olayları anlatan trajikomik bir yol hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nereye-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nereye",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Nereye",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Savaşın, terörün ve ekonomik krizin kıskacında ezilmekte olan az gelişmiş ülke insanlarının, kaçak göçmen olarak zengin batı ülkelerine giderken yaşadıkları olayları anlatan trajikomik bir yol hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nereye-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nereye",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Nereye",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Savaşın, terörün ve ekonomik krizin kıskacında ezilmekte olan az gelişmiş ülke insanlarının, kaçak göçmen olarak zengin batı ülkelerine giderken yaşadıkları olayları anlatan trajikomik bir yol hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nereye-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nereye",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Hepyek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CKSM Küçükçekmece DT Sahnesi",
+    "address": "Cennet Mahallesi, Yahya Kemal Beyatlı Caddesi, 31 31 D:27, 34290 Küçükçekmece/İstanbul"
+   },
+   "performers": [],
+   "description": "İstiklal Caddesi’nde gecenin karanlığında yürümekte olan bir kadın; düşüncelerinden, dertlerinden, yalnızlığından koparılırsa ne olur? Giderek tekinsizleşen, tekinsizleştikçe bizden uzaklaşan bu caddede tekinsiz bir yabancı tarafından? Yakın görülenlerin uzak, yabancı görülenlerin yakınlığını hissetmenin öyküsü. En bilindik yerde, en beklenmedik anda.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/hepyek",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/hepyek",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Hepyek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CKSM Küçükçekmece DT Sahnesi",
+    "address": "Cennet Mahallesi, Yahya Kemal Beyatlı Caddesi, 31 31 D:27, 34290 Küçükçekmece/İstanbul"
+   },
+   "performers": [],
+   "description": "İstiklal Caddesi’nde gecenin karanlığında yürümekte olan bir kadın; düşüncelerinden, dertlerinden, yalnızlığından koparılırsa ne olur? Giderek tekinsizleşen, tekinsizleştikçe bizden uzaklaşan bu caddede tekinsiz bir yabancı tarafından? Yakın görülenlerin uzak, yabancı görülenlerin yakınlığını hissetmenin öyküsü. En bilindik yerde, en beklenmedik anda.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/hepyek",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/hepyek",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Hepyek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CKSM Küçükçekmece DT Sahnesi",
+    "address": "Cennet Mahallesi, Yahya Kemal Beyatlı Caddesi, 31 31 D:27, 34290 Küçükçekmece/İstanbul"
+   },
+   "performers": [],
+   "description": "İstiklal Caddesi’nde gecenin karanlığında yürümekte olan bir kadın; düşüncelerinden, dertlerinden, yalnızlığından koparılırsa ne olur? Giderek tekinsizleşen, tekinsizleştikçe bizden uzaklaşan bu caddede tekinsiz bir yabancı tarafından? Yakın görülenlerin uzak, yabancı görülenlerin yakınlığını hissetmenin öyküsü. En bilindik yerde, en beklenmedik anda.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/hepyek",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/hepyek",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Hepyek",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CKSM Küçükçekmece DT Sahnesi",
+    "address": "Cennet Mahallesi, Yahya Kemal Beyatlı Caddesi, 31 31 D:27, 34290 Küçükçekmece/İstanbul"
+   },
+   "performers": [],
+   "description": "İstiklal Caddesi’nde gecenin karanlığında yürümekte olan bir kadın; düşüncelerinden, dertlerinden, yalnızlığından koparılırsa ne olur? Giderek tekinsizleşen, tekinsizleştikçe bizden uzaklaşan bu caddede tekinsiz bir yabancı tarafından? Yakın görülenlerin uzak, yabancı görülenlerin yakınlığını hissetmenin öyküsü. En bilindik yerde, en beklenmedik anda.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/hepyek",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/hepyek",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "İnsandan Kaçan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Ünlü Fransız Komedya yazarı Moliere’in 1661 yılında yazdığı İnsandan Kaçan (Le Misanthrope) Fransız soylularının sahte kibarlıklarını ve çıkarcılıklarını alaycı bir dille eleştirir. Zenginliğin, süsün, abartılı nezaketin takdir topladığı seçkinler dünyası aslında kötülük, ikiyüzlülük, yalan ve dedikoduyla doludur. Oyunun baş kahramanı Alceste bu yozluğa savaş açmaya karar verir ve çevresindeki herkesle mücadeleye başlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/insandan-kacan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/insandan-kacan",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "İnsandan Kaçan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Ünlü Fransız Komedya yazarı Moliere’in 1661 yılında yazdığı İnsandan Kaçan (Le Misanthrope) Fransız soylularının sahte kibarlıklarını ve çıkarcılıklarını alaycı bir dille eleştirir. Zenginliğin, süsün, abartılı nezaketin takdir topladığı seçkinler dünyası aslında kötülük, ikiyüzlülük, yalan ve dedikoduyla doludur. Oyunun baş kahramanı Alceste bu yozluğa savaş açmaya karar verir ve çevresindeki herkesle mücadeleye başlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/insandan-kacan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/insandan-kacan",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "İnsandan Kaçan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Ünlü Fransız Komedya yazarı Moliere’in 1661 yılında yazdığı İnsandan Kaçan (Le Misanthrope) Fransız soylularının sahte kibarlıklarını ve çıkarcılıklarını alaycı bir dille eleştirir. Zenginliğin, süsün, abartılı nezaketin takdir topladığı seçkinler dünyası aslında kötülük, ikiyüzlülük, yalan ve dedikoduyla doludur. Oyunun baş kahramanı Alceste bu yozluğa savaş açmaya karar verir ve çevresindeki herkesle mücadeleye başlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/insandan-kacan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/insandan-kacan",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "İnsandan Kaçan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Ünlü Fransız Komedya yazarı Moliere’in 1661 yılında yazdığı İnsandan Kaçan (Le Misanthrope) Fransız soylularının sahte kibarlıklarını ve çıkarcılıklarını alaycı bir dille eleştirir. Zenginliğin, süsün, abartılı nezaketin takdir topladığı seçkinler dünyası aslında kötülük, ikiyüzlülük, yalan ve dedikoduyla doludur. Oyunun baş kahramanı Alceste bu yozluğa savaş açmaya karar verir ve çevresindeki herkesle mücadeleye başlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/insandan-kacan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/insandan-kacan",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "İnsandan Kaçan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Ünlü Fransız Komedya yazarı Moliere’in 1661 yılında yazdığı İnsandan Kaçan (Le Misanthrope) Fransız soylularının sahte kibarlıklarını ve çıkarcılıklarını alaycı bir dille eleştirir. Zenginliğin, süsün, abartılı nezaketin takdir topladığı seçkinler dünyası aslında kötülük, ikiyüzlülük, yalan ve dedikoduyla doludur. Oyunun baş kahramanı Alceste bu yozluğa savaş açmaya karar verir ve çevresindeki herkesle mücadeleye başlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/insandan-kacan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/insandan-kacan",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "İnsandan Kaçan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Ünlü Fransız Komedya yazarı Moliere’in 1661 yılında yazdığı İnsandan Kaçan (Le Misanthrope) Fransız soylularının sahte kibarlıklarını ve çıkarcılıklarını alaycı bir dille eleştirir. Zenginliğin, süsün, abartılı nezaketin takdir topladığı seçkinler dünyası aslında kötülük, ikiyüzlülük, yalan ve dedikoduyla doludur. Oyunun baş kahramanı Alceste bu yozluğa savaş açmaya karar verir ve çevresindeki herkesle mücadeleye başlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/insandan-kacan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/insandan-kacan",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "İnsandan Kaçan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Ünlü Fransız Komedya yazarı Moliere’in 1661 yılında yazdığı İnsandan Kaçan (Le Misanthrope) Fransız soylularının sahte kibarlıklarını ve çıkarcılıklarını alaycı bir dille eleştirir. Zenginliğin, süsün, abartılı nezaketin takdir topladığı seçkinler dünyası aslında kötülük, ikiyüzlülük, yalan ve dedikoduyla doludur. Oyunun baş kahramanı Alceste bu yozluğa savaş açmaya karar verir ve çevresindeki herkesle mücadeleye başlar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/insandan-kacan-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/insandan-kacan",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Callback",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Otuzlu yaşların ortasında oyunculuk yapmaya çalışan Seren, yeni filmini çekmek üzere olan ödüllü yönetmeni kaçırıp, anneannesiyle yaşadığı evin bodrum katına zincirler. Amacı yeni filmindeki başrol kadın karakter için audition vermektir. Hayalleri için karanlık yola sapmış genç bir kadın, ne koktuğu belirsiz bir bodrum ve tutsak bir adam… Gerilim, komedi ve hayal kırıklığıyla dolu tek perdelik bir çatışma…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/callback-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/callback",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Callback",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Otuzlu yaşların ortasında oyunculuk yapmaya çalışan Seren, yeni filmini çekmek üzere olan ödüllü yönetmeni kaçırıp, anneannesiyle yaşadığı evin bodrum katına zincirler. Amacı yeni filmindeki başrol kadın karakter için audition vermektir. Hayalleri için karanlık yola sapmış genç bir kadın, ne koktuğu belirsiz bir bodrum ve tutsak bir adam… Gerilim, komedi ve hayal kırıklığıyla dolu tek perdelik bir çatışma…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/callback-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/callback",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Callback",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Otuzlu yaşların ortasında oyunculuk yapmaya çalışan Seren, yeni filmini çekmek üzere olan ödüllü yönetmeni kaçırıp, anneannesiyle yaşadığı evin bodrum katına zincirler. Amacı yeni filmindeki başrol kadın karakter için audition vermektir. Hayalleri için karanlık yola sapmış genç bir kadın, ne koktuğu belirsiz bir bodrum ve tutsak bir adam… Gerilim, komedi ve hayal kırıklığıyla dolu tek perdelik bir çatışma…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/callback-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/callback",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Callback",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Otuzlu yaşların ortasında oyunculuk yapmaya çalışan Seren, yeni filmini çekmek üzere olan ödüllü yönetmeni kaçırıp, anneannesiyle yaşadığı evin bodrum katına zincirler. Amacı yeni filmindeki başrol kadın karakter için audition vermektir. Hayalleri için karanlık yola sapmış genç bir kadın, ne koktuğu belirsiz bir bodrum ve tutsak bir adam… Gerilim, komedi ve hayal kırıklığıyla dolu tek perdelik bir çatışma…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/callback-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/callback",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Callback",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Otuzlu yaşların ortasında oyunculuk yapmaya çalışan Seren, yeni filmini çekmek üzere olan ödüllü yönetmeni kaçırıp, anneannesiyle yaşadığı evin bodrum katına zincirler. Amacı yeni filmindeki başrol kadın karakter için audition vermektir. Hayalleri için karanlık yola sapmış genç bir kadın, ne koktuğu belirsiz bir bodrum ve tutsak bir adam… Gerilim, komedi ve hayal kırıklığıyla dolu tek perdelik bir çatışma…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/callback-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/callback",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Callback",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Otuzlu yaşların ortasında oyunculuk yapmaya çalışan Seren, yeni filmini çekmek üzere olan ödüllü yönetmeni kaçırıp, anneannesiyle yaşadığı evin bodrum katına zincirler. Amacı yeni filmindeki başrol kadın karakter için audition vermektir. Hayalleri için karanlık yola sapmış genç bir kadın, ne koktuğu belirsiz bir bodrum ve tutsak bir adam… Gerilim, komedi ve hayal kırıklığıyla dolu tek perdelik bir çatışma…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/callback-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/callback",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Muallak",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Kelimeler tükendi. Anlamlarını yitirdi. Aynı sözcüklerle farklı cümleler kuruyoruz. Ne söylediğimizden çok nasıl davrandığımız önemli. En çok kendimizle çelişiyoruz. Düşünmeden sorgulamadan tüketiyoruz ve baştan başlıyoruz. Her seferinde bir sıkışmışlık, arafta kalma hali. Kötüye, daha kötüye, en kötüye doğru gidiş… Muallak oyunu, çağın bu paradoksunu, eğlenceli bir dil ve komik bakış açısıyla bir ilişki üzerinden sahneye taşıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/muallak-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/muallak",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Muallak",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Kelimeler tükendi. Anlamlarını yitirdi. Aynı sözcüklerle farklı cümleler kuruyoruz. Ne söylediğimizden çok nasıl davrandığımız önemli. En çok kendimizle çelişiyoruz. Düşünmeden sorgulamadan tüketiyoruz ve baştan başlıyoruz. Her seferinde bir sıkışmışlık, arafta kalma hali. Kötüye, daha kötüye, en kötüye doğru gidiş… Muallak oyunu, çağın bu paradoksunu, eğlenceli bir dil ve komik bakış açısıyla bir ilişki üzerinden sahneye taşıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/muallak-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/muallak",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Muallak",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Kelimeler tükendi. Anlamlarını yitirdi. Aynı sözcüklerle farklı cümleler kuruyoruz. Ne söylediğimizden çok nasıl davrandığımız önemli. En çok kendimizle çelişiyoruz. Düşünmeden sorgulamadan tüketiyoruz ve baştan başlıyoruz. Her seferinde bir sıkışmışlık, arafta kalma hali. Kötüye, daha kötüye, en kötüye doğru gidiş… Muallak oyunu, çağın bu paradoksunu, eğlenceli bir dil ve komik bakış açısıyla bir ilişki üzerinden sahneye taşıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/muallak-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/muallak",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Park",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Metropolün ortasında artık pek de ziyaret edilmeyen yapayalnız bir park. Bu park, o gün tesadüfen oradan geçen üç çocuğun birbiriyle arkadaş olmasını sağlamak amacıyla bir macera başlatacak, çocuklar ve ebeveynleri de bu maceraya ortak olacaklardır. Sözsüz, maskeli ve müzikli bu oyun hem üç arkadaşa hem parka iyi gelen ve hepsini dönüştüren masalsı bir hikayeye dönüşecektir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/park-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/park-1",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Park",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Metropolün ortasında artık pek de ziyaret edilmeyen yapayalnız bir park. Bu park, o gün tesadüfen oradan geçen üç çocuğun birbiriyle arkadaş olmasını sağlamak amacıyla bir macera başlatacak, çocuklar ve ebeveynleri de bu maceraya ortak olacaklardır. Sözsüz, maskeli ve müzikli bu oyun hem üç arkadaşa hem parka iyi gelen ve hepsini dönüştüren masalsı bir hikayeye dönüşecektir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/park-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/park-1",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Oh Ne ÂLÂ Memleket",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "AKM Tiyatro Salonu",
+    "address": "Gümüşsuyu Mahallesi, Mete Caddesi No:2, Beyoğlu/İstanbul"
+   },
+   "performers": [],
+   "description": "Biz “Okul neden var?” sorusuna cevap arayan bir grup öğrenciydik. Öğretmenlerimize kızıyorduk, erkenden okula gitmek zorunda olmamıza kızıyorduk, teneffüslerin çok kısa olmasına kızıyorduk. Hatta bölmeye, çarpmaya, yapım ekine, çekim ekine, noktaya, virgüle bile kızıyorduk… Ve bir gün bütün düzeni değiştirme şansı elimize geçti. Her şeyin muhteşem olacağını düşünmüştük ama hiçbir şey beklediğimiz gibi olmadı…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/oh-ne-ala-memleket-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/oh-ne-ala-memleket",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Son Ada'nın Çocukları",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "MSKM Halit Akçatepe Sahnesi",
+    "address": "Örnek Mah. Şht. Cahar Dudayev Cd. No:115-119, 34704 Ataşehir/İstanbul"
+   },
+   "performers": [],
+   "description": "Son Ada’nın Çocukları, Zülfü Livaneli’nin sevilen hikâyesinden sahneye uyarlanıyor. Bir zamanlar çok huzurlu, neşeli ve doğayla iç içe olan bir ada vardır. İnsanlar mutlu yaşar, martılar gökyüzünde özgürce uçar. Bir gün adaya yeni biri gelir. Her şeyin kendi istediği gibi olmasını ister ve adadaki düzeni değiştirmeye başlar. Doğaya zarar verir, martıları adadan uzaklaştırmak ister. Ada halkı ise başta buna ses çıkarmaz… Ama daha sonra adanın çocukları bu duruma sessiz kalmaz! Doğayı, hayvanları ve adanın eski güzel günlerini korumak için cesaretle harekete geçerler.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/son-adanin-cocuklari-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-adanin-cocuklari",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Aslında Kaşık Yok",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Zamanın ve gerçekliğin sınırlarında anlatılan bir hikaye. 56 yıldır aynı düzenin içinde görevini sürdüren bir kâhya, alışılmışın dışında gelişen olaylarla birlikte kendisini cevaplanması zor sorularla karşı karşıya bulur.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/aslinda-kasik-yok",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/aslinda-kasik-yok",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Aslında Kaşık Yok",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Zamanın ve gerçekliğin sınırlarında anlatılan bir hikaye. 56 yıldır aynı düzenin içinde görevini sürdüren bir kâhya, alışılmışın dışında gelişen olaylarla birlikte kendisini cevaplanması zor sorularla karşı karşıya bulur.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/aslinda-kasik-yok",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/aslinda-kasik-yok",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Aslında Kaşık Yok",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Zamanın ve gerçekliğin sınırlarında anlatılan bir hikaye. 56 yıldır aynı düzenin içinde görevini sürdüren bir kâhya, alışılmışın dışında gelişen olaylarla birlikte kendisini cevaplanması zor sorularla karşı karşıya bulur.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/aslinda-kasik-yok",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/aslinda-kasik-yok",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Aslında Kaşık Yok",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Zamanın ve gerçekliğin sınırlarında anlatılan bir hikaye. 56 yıldır aynı düzenin içinde görevini sürdüren bir kâhya, alışılmışın dışında gelişen olaylarla birlikte kendisini cevaplanması zor sorularla karşı karşıya bulur.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/aslinda-kasik-yok",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/aslinda-kasik-yok",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Aslında Kaşık Yok",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Büyük Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Zamanın ve gerçekliğin sınırlarında anlatılan bir hikaye. 56 yıldır aynı düzenin içinde görevini sürdüren bir kâhya, alışılmışın dışında gelişen olaylarla birlikte kendisini cevaplanması zor sorularla karşı karşıya bulur.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/aslinda-kasik-yok",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/aslinda-kasik-yok",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Misafir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ataşehir İnal Aydınoğlu K. M. Şener Şen Sahnesi",
+    "address": "İçerenköy Mahallesi, Sivas Sokak No:2, 34752 Ataşehir/İstanbul"
+   },
+   "performers": [],
+   "description": "İnsan nereye dönerse dönsün, asıl gurbeti kendi içinde taşıyorsa, sahiden “evinde” sayılabilir mi? Bu tekinsiz sofraya, insanın kendi içindeki o bitmeyen gurbete hoş geldiniz.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/misafir-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/misafir-",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Misafir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ataşehir İnal Aydınoğlu K. M. Şener Şen Sahnesi",
+    "address": "İçerenköy Mahallesi, Sivas Sokak No:2, 34752 Ataşehir/İstanbul"
+   },
+   "performers": [],
+   "description": "İnsan nereye dönerse dönsün, asıl gurbeti kendi içinde taşıyorsa, sahiden “evinde” sayılabilir mi? Bu tekinsiz sofraya, insanın kendi içindeki o bitmeyen gurbete hoş geldiniz.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/misafir-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/misafir-",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Misafir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ataşehir İnal Aydınoğlu K. M. Şener Şen Sahnesi",
+    "address": "İçerenköy Mahallesi, Sivas Sokak No:2, 34752 Ataşehir/İstanbul"
+   },
+   "performers": [],
+   "description": "İnsan nereye dönerse dönsün, asıl gurbeti kendi içinde taşıyorsa, sahiden “evinde” sayılabilir mi? Bu tekinsiz sofraya, insanın kendi içindeki o bitmeyen gurbete hoş geldiniz.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/misafir-istanbul-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/misafir-",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Tehlikeli Saplantı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Gerçek kimin gerçeği! N. J. Crisp’in Tehlikeli Saplantı adlı oyunu, İngiliz burjuva yaşamının görünürde kusursuz dünyasında, sıradan bir karşılaşmayla başlayan psikolojik bir gerilimi sahneye taşıyor. Konforlu bir evin sakinliği, beklenmedik bir ziyaretle bozulur. Geçmişte yaşanmış bir olayın etrafında üç insan kendi gerçeklerini savunurken güç dengeleri değişir, suçluluk ve masumiyet arasındaki sınırlar belirsizleşir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/tehlikeli-saplanti-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/tehlikeli-saplanti",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Tehlikeli Saplantı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Gerçek kimin gerçeği! N. J. Crisp’in Tehlikeli Saplantı adlı oyunu, İngiliz burjuva yaşamının görünürde kusursuz dünyasında, sıradan bir karşılaşmayla başlayan psikolojik bir gerilimi sahneye taşıyor. Konforlu bir evin sakinliği, beklenmedik bir ziyaretle bozulur. Geçmişte yaşanmış bir olayın etrafında üç insan kendi gerçeklerini savunurken güç dengeleri değişir, suçluluk ve masumiyet arasındaki sınırlar belirsizleşir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/tehlikeli-saplanti-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/tehlikeli-saplanti",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Tehlikeli Saplantı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Gerçek kimin gerçeği! N. J. Crisp’in Tehlikeli Saplantı adlı oyunu, İngiliz burjuva yaşamının görünürde kusursuz dünyasında, sıradan bir karşılaşmayla başlayan psikolojik bir gerilimi sahneye taşıyor. Konforlu bir evin sakinliği, beklenmedik bir ziyaretle bozulur. Geçmişte yaşanmış bir olayın etrafında üç insan kendi gerçeklerini savunurken güç dengeleri değişir, suçluluk ve masumiyet arasındaki sınırlar belirsizleşir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/tehlikeli-saplanti-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/tehlikeli-saplanti",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Tehlikeli Saplantı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Gerçek kimin gerçeği! N. J. Crisp’in Tehlikeli Saplantı adlı oyunu, İngiliz burjuva yaşamının görünürde kusursuz dünyasında, sıradan bir karşılaşmayla başlayan psikolojik bir gerilimi sahneye taşıyor. Konforlu bir evin sakinliği, beklenmedik bir ziyaretle bozulur. Geçmişte yaşanmış bir olayın etrafında üç insan kendi gerçeklerini savunurken güç dengeleri değişir, suçluluk ve masumiyet arasındaki sınırlar belirsizleşir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/tehlikeli-saplanti-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/tehlikeli-saplanti",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "istanbul",
+   "title": "Tehlikeli Saplantı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mecidiyeköy Stüdyo Sahne",
+    "address": "Fulya Mahallesi, Büyükdere Caddesi, Torun Center A Blok No:74A/15, Şişli/İstanbul"
+   },
+   "performers": [],
+   "description": "Gerçek kimin gerçeği! N. J. Crisp’in Tehlikeli Saplantı adlı oyunu, İngiliz burjuva yaşamının görünürde kusursuz dünyasında, sıradan bir karşılaşmayla başlayan psikolojik bir gerilimi sahneye taşıyor. Konforlu bir evin sakinliği, beklenmedik bir ziyaretle bozulur. Geçmişte yaşanmış bir olayın etrafında üç insan kendi gerçeklerini savunurken güç dengeleri değişir, suçluluk ve masumiyet arasındaki sınırlar belirsizleşir.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/tehlikeli-saplanti-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/tehlikeli-saplanti",
+     "fetchedAt": "2026-12-26T15:55:22+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:22+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

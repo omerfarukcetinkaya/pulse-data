@@ -1,0 +1,152 @@
+{
+ "schemaVersion": 1,
+ "city": "sanliurfa",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:56:11Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sanliurfa",
+   "title": "Kızılkaya Tarım Şanlıurfaspor - Sebat SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "11 Nisan Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318554",
+     "fetchedAt": "2026-12-26T15:56:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:11+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sanliurfa",
+   "title": "Kızılkaya Tarım Şanlıurfaspor - Aliağa Futbol",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "11 Nisan Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318568",
+     "fetchedAt": "2026-12-26T15:56:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:11+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sanliurfa",
+   "title": "Halil Bayram İnşaat Karaköprü Belediyespor - Kırıkkale FK SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Faruk Çelik Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319937",
+     "fetchedAt": "2026-12-26T15:56:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:11+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sanliurfa",
+   "title": "Halil Bayram İnşaat Karaköprü Belediyespor - Adanaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Faruk Çelik Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319955",
+     "fetchedAt": "2026-12-26T15:56:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:11+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "sanliurfa",
+   "title": "Siverek Kadın SK - Gaziantep Safir SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Siverek Sentetik Saha"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 1. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=350175",
+     "fetchedAt": "2026-12-26T15:56:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:11+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

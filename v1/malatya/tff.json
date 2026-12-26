@@ -1,0 +1,96 @@
+{
+ "schemaVersion": 1,
+ "city": "malatya",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:55:47Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "malatya",
+   "title": "Malatya Yeşilyurt SK - Diyarbekir Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yeni Malatya Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319938",
+     "fetchedAt": "2026-12-26T15:55:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:47+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "malatya",
+   "title": "Malatya Yeşilyurt SK - Ayos Osmaniyespor FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yeni Malatya Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319952",
+     "fetchedAt": "2026-12-26T15:55:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:47+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "malatya",
+   "title": "Malatya Yeşilyurt SK - Yozgat Belediyesi Bozok Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yeni Malatya Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319676",
+     "fetchedAt": "2026-12-26T15:55:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:47+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

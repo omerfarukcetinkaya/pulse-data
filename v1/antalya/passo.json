@@ -1,0 +1,1211 @@
+{
+ "schemaVersion": 1,
+ "city": "antalya",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:40Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Tan Taşçı ile Yılbaşı Gecesi | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-31T21:00:00+03:00",
+   "endsAt": "2026-12-31T23:59:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "DoubleTree by Hilton Antalya City Centre",
+    "address": "Etiler, Adnan Menderes Blv. No:61, 07010 Muratpaşa/Antalya"
+   },
+   "performers": [],
+   "description": "DoubleTree by Hilton Antalya City Centre, 31 Aralık 2026 akşamı Tan Taşçı’yı ağırlıyor! Tan Taşçı’nın sevilen şarkıları ve unutulmaz sahne performansı eşliğinde yeni yılı birlikte karşılıyoruz. Bilet fiyatlarına yılbaşı yemeği, sınırsız içecek servisi ve Tan Taşçı konseri dâhildir. Yeni Yıl Menüsü Yeni yılı, birbirinden lezzetli tatlar ve özenle hazırladığımız özel menümüz eşliğinde birlikte karşılayalım. Sizleri ağırlamaktan büyük mutluluk duyarız! Ekmek Sepeti Rüstik roll, sade roll, kepekli roll, susamlı roll, zeytinli roll. Serpme Meze ve Zeytinyağlılar Tam olgunlaştırılmış Ezine peyniri…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/17112026110847-tan_tasc.jpg",
+   "priceMin": 15000.0,
+   "priceMax": 40000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-doubletree-by-hilton-antalya-konser-biletleri-passo/14113319",
+     "priceMin": 15000.0,
+     "priceMax": 40000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-doubletree-by-hilton-antalya-konser-biletleri-passo/14113319",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Minik Eller | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T17:30:00+03:00",
+   "endsAt": "2026-12-19T17:40:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Tiyatro Özgün Sahnesi",
+    "address": "Şarampol Caddesi No : 110 Muratpaşa/Antalya",
+    "lat": 36.85654,
+    "lng": 30.75748
+   },
+   "performers": [],
+   "description": "Minik Eller biletleri Passo'da.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/02122026183907-whatsapp_image_2026-12-02_at_08_38_08.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14394319",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14394319",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Minik Eller | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T16:00:00+03:00",
+   "endsAt": "2026-12-20T16:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Tiyatro Özgün Sahnesi",
+    "address": "Şarampol Caddesi No : 110 Muratpaşa/Antalya",
+    "lat": 36.85654,
+    "lng": 30.75748
+   },
+   "performers": [],
+   "description": "Minik Eller biletleri Passo'da.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/02122026183907-whatsapp_image_2026-12-02_at_08_38_08.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14393320",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14393320",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Buz Devri Kahramanları",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T10:00:00+03:00",
+   "endsAt": "2026-12-22T10:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konyaaltı Belediyesi Nazım Hikmet Kongre ve Fuar Merkezi",
+    "address": "Pınarbaşı Mahallesi, 734. Sk. No:36, 07070 KONYAALTI / Antalya"
+   },
+   "performers": [],
+   "description": "Bir yumurtayı korumak belki de dünyayı korumaktır.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/05112026084813-30092026225407-whatsapp_image_2026-09-29_at_11_13_43.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14398358",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14398358",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Keloğlan Dürüstlük Ülkesinde",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T11:00:00+03:00",
+   "endsAt": "2026-12-22T11:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konyaaltı Belediyesi Nazım Hikmet Kongre ve Fuar Merkezi",
+    "address": "Pınarbaşı Mahallesi, 734. Sk. No:36, 07070 KONYAALTI / Antalya"
+   },
+   "performers": [],
+   "description": "Keloğlan çocuklara dürüstlüğün değerini ve yanlış bir davranışı itiraf etmenin erdemini öğretir. Dürüstlüğün her zaman en doğru yol olduğunu anlatır.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/05112026084409-30092026225059-whatsapp_image_2026-09-29_at_11_13_43_1.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14403322",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14403322",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Sevimli Dostlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T14:00:00+03:00",
+   "endsAt": "2026-12-22T14:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konyaaltı Belediyesi Nazım Hikmet Kongre ve Fuar Merkezi",
+    "address": "Pınarbaşı Mahallesi, 734. Sk. No:36, 07070 KONYAALTI / Antalya"
+   },
+   "performers": [],
+   "description": "Başka gezegenimiz ve başka yuvamız ve başka evimiz yok! GEZEGENİMİZE SAHİP ÇIKALIM.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/05112026085102-29042026125020-1920x1080_jpg.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14416320",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14416320",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Tembel Prens",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T15:00:00+03:00",
+   "endsAt": "2026-12-22T15:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konyaaltı Belediyesi Nazım Hikmet Kongre ve Fuar Merkezi",
+    "address": "Pınarbaşı Mahallesi, 734. Sk. No:36, 07070 KONYAALTI / Antalya"
+   },
+   "performers": [],
+   "description": "\"Gerçek güç, çalışmaktan ve kalp kazanmaktan geçer!\"",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/05112026083933-30032026095518-tembel_prens.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14414360",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14414360",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Buz Devri Kahramanları",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T17:00:00+03:00",
+   "endsAt": "2026-12-22T17:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konyaaltı Belediyesi Nazım Hikmet Kongre ve Fuar Merkezi",
+    "address": "Pınarbaşı Mahallesi, 734. Sk. No:36, 07070 KONYAALTI / Antalya"
+   },
+   "performers": [],
+   "description": "Bir yumurtayı korumak belki de dünyayı korumaktır.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/05112026084813-30092026225407-whatsapp_image_2026-09-29_at_11_13_43.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14400320",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14400320",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Sevimli Dostlar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T18:00:00+03:00",
+   "endsAt": "2026-12-22T18:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konyaaltı Belediyesi Nazım Hikmet Kongre ve Fuar Merkezi",
+    "address": "Pınarbaşı Mahallesi, 734. Sk. No:36, 07070 KONYAALTI / Antalya"
+   },
+   "performers": [],
+   "description": "Başka gezegenimiz ve başka yuvamız ve başka evimiz yok! GEZEGENİMİZE SAHİP ÇIKALIM.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/05112026085102-29042026125020-1920x1080_jpg.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14404321",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14404321",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Sevimli Dostlar | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T18:00:00+03:00",
+   "endsAt": "2026-12-22T18:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Tiyatro Özgün Sahnesi",
+    "address": "Şarampol Caddesi No : 110 Muratpaşa/Antalya",
+    "lat": 36.85654,
+    "lng": 30.75748
+   },
+   "performers": [],
+   "description": "Başka gezegenimiz ve başka yuvamız ve başka evimiz yok! GEZEGENİMİZE SAHİP ÇIKALIM.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/29042026125020-1920x1080_jpg.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14383360",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14383360",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "İyilik Takımı Sevginin Gücü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T19:00:00+03:00",
+   "endsAt": "2026-12-22T19:10:31+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Konyaaltı Belediyesi Nazım Hikmet Kongre ve Fuar Merkezi",
+    "address": "Pınarbaşı Mahallesi, 734. Sk. No:36, 07070 KONYAALTI / Antalya"
+   },
+   "performers": [],
+   "description": "Sevginin gücünü anlatan müzikal çocuk tiyatrosu.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/03122026191135-sevginin_gucu.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14406321",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14406321",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Buz Devri | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T18:00:00+03:00",
+   "endsAt": "2026-12-23T18:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Tiyatro Özgün Sahnesi",
+    "address": "Şarampol Caddesi No : 110 Muratpaşa/Antalya",
+    "lat": 36.85654,
+    "lng": 30.75748
+   },
+   "performers": [],
+   "description": "Bir yumurtayı korumak belki de dünyayı korumaktır.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/30092026225407-whatsapp_image_2026-09-29_at_11_13_43.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14395319",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14395319",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "İyilik Takımı Sevginin Gücü | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T18:00:00+03:00",
+   "endsAt": "2026-12-24T18:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Tiyatro Özgün Sahnesi",
+    "address": "Şarampol Caddesi No : 110 Muratpaşa/Antalya",
+    "lat": 36.85654,
+    "lng": 30.75748
+   },
+   "performers": [],
+   "description": "Sevginin gücünü anlatan müzikal çocuk tiyatrosu.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/30032026094017-sevginin_gucu.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14388320",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14388320",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Farklıyız Ama Arkadaşız | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T17:00:00+03:00",
+   "endsAt": "2026-12-26T17:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Tiyatro Özgün Sahnesi",
+    "address": "Şarampol Caddesi No : 110 Muratpaşa/Antalya",
+    "lat": 36.85654,
+    "lng": 30.75748
+   },
+   "performers": [],
+   "description": "FARKLIYIZ AMA ARKADAŞIZ – Müzikli Çocuk Tiyatrosu Birbirinden farklı iki sevimli arkadaşın eğlenceli yolculuğuna hazır mısınız? Neşeli karakterler, komik karşılaşmalar, müzik ve sürprizlerle dolu bu hikâyede çocuklar; dostluğun, paylaşmanın ve farklılıklara saygı duymanın önemini keşfedecek. Farklı olmak, arkadaş olmaya engel mi? Gelin, bu sorunun cevabını birlikte bulalım! Minik izleyicilerimizi kahkaha ve eğlence dolu bir tiyatro deneyimi bekliyor. Devamı sahnede!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/05112026082900-whatsapp_image_2026-11-05_at_01_03_50.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14388321",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14388321",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Hacivat Karagöz | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T18:00:00+03:00",
+   "endsAt": "2026-12-26T18:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Tiyatro Özgün Sahnesi",
+    "address": "Şarampol Caddesi No : 110 Muratpaşa/Antalya",
+    "lat": 36.85654,
+    "lng": 30.75748
+   },
+   "performers": [],
+   "description": "Hacivat Karagöz",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/30092026222347-whatsapp_image_2026-09-29_at_11_13_43_2.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14392320",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14392320",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Minik Eller | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T16:00:00+03:00",
+   "endsAt": "2026-12-27T16:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Tiyatro Özgün Sahnesi",
+    "address": "Şarampol Caddesi No : 110 Muratpaşa/Antalya",
+    "lat": 36.85654,
+    "lng": 30.75748
+   },
+   "performers": [],
+   "description": "Minik Eller biletleri Passo'da.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/02122026183907-whatsapp_image_2026-12-02_at_08_38_08.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14376322",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14376322",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Kendine Özgün Doğaçlama - İnteraktif Oyunlar | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T20:00:00+03:00",
+   "endsAt": "2026-12-27T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Tiyatro Özgün Sahnesi",
+    "address": "Şarampol Caddesi No : 110 Muratpaşa/Antalya",
+    "lat": 36.85654,
+    "lng": 30.75748
+   },
+   "performers": [],
+   "description": "Senaryo yok, ezber yok, ne olacağını bilen hiç kimse yok! Siz söyleyeceksiniz, biz oynayacağız. Bazen kahkahalar havada uçuşacak, bazen işler fena hâlde karışacak! Mehmet Çırık moderatörlüğünde, seyircinin de oyunun bir parçası olduğu bol kahkahalı bir doğaçlama gecesine hazır olun!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/06112026161504-whatsapp_image_2026-11-04_at_15_07_01.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14386320",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14386320",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Kime Niyet Kime Kısmet | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "endsAt": "2026-12-30T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Tiyatro Özgün Sahnesi",
+    "address": "Şarampol Caddesi No : 110 Muratpaşa/Antalya",
+    "lat": 36.85654,
+    "lng": 30.75748
+   },
+   "performers": [],
+   "description": "Günümüz evlilikleri, tanışma hikayeleri, sosyal medya, ve bunu geleneksel evlenme hikayeleri ile yoğuran, bir memuru konu alan , Osmanlı dönemi geleneksel Türk tiyatrosunun ögeleri ile köprü kurarak sahneye taşıyan harika bir komedi..",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/30092026225437-whatsapp_image_2026-09-29_at_11_13_43_3.jpeg",
+   "priceMin": 250.0,
+   "priceMax": 250.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14386321",
+     "priceMin": 250.0,
+     "priceMax": 250.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tiyatro-ozgun-sahne-biletleri-antalya/14386321",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Kocamın Karısı | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-25T20:00:00+03:00",
+   "endsAt": "2027-02-25T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Türkan Şoray Kültür Merkezi - Antalya",
+    "address": "Yeşilbahçe, 1455. Sk. No:8, 07160 Muratpaşa/Antalya",
+    "lat": 36.8917,
+    "lng": 30.7223
+   },
+   "performers": [],
+   "description": "Ege'nin iki yakası arasında kaptanlık yapan bir gemi kaptanı, Ali Kaptan... Bir tarafta Leyla ile kurduğu bir hayat... Diğer tarafta Leda ile kurduğu bir hayat... Birbirlerinden habersiz olan Leda ve Leyla, bir araya gelip gerçeği öğrenince ortalık fena karışacak... Kocamın Karısı, ortaya çıkan durumun komedisi ile seyirciye kahkaha dolu anlar yaşatacak... Hikaye: Leda Sotirios Uyarlayan ve Yöneten: Serkan Budak Oyuncular: Selda Özbek Orpak – Ebru Karanfilci ve Hakkı Ergök Yönetmen Yardımcısı: Demet Altuner Işık Tasarım: Oğuzhan Alparslan Kostüm Tasarım: Nuray Cevrioğlu Dekor: Sırrı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/20112026095318-kocamin-karisi-tiyatro-bilet-passo.jpg",
+   "priceMin": 1417.0,
+   "priceMax": 1417.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kocamin-karisi-tiyatro-bileti-turkan-soray-kultur-merkezi-passo/14171319",
+     "priceMin": 1417.0,
+     "priceMax": 1417.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kocamin-karisi-tiyatro-bileti-turkan-soray-kultur-merkezi-passo/14171319",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Olağanüstü Bir Gece | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-26T20:30:00+03:00",
+   "endsAt": "2027-02-26T20:40:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Türkan Şoray Kültür Merkezi - Antalya",
+    "address": "Yeşilbahçe, 1455. Sk. No:8, 07160 Muratpaşa/Antalya",
+    "lat": 36.8917,
+    "lng": 30.7223
+   },
+   "performers": [],
+   "description": "Stefan Zweig’ın insan ruhunun en derin köşelerine dokunan başyapıtlarından “Olağanüstü Bir Gece” sahnede. Bir gecede değişen bir hayatın hikâyesini anlatan bu özel oyun; insanın yalnızlığına, tutkularına, kaybettiklerine ve yeniden hissetme arzusuna çarpıcı bir şekilde ışık tutuyor. Stefan Zweig’ın zamansız anlatımı; sahnede kimi zaman duygusal, kimi zaman ironik, kimi zaman da şaşırtıcı derecede eğlenceli bir atmosfer yaratıyor. Tek kişilik performansıyla Barbaros Uzunöner, seyirciyi sıradan bir gecenin içinde başlayan olağanüstü bir yolculuğa davet ediyor. İç dünyamızın karanlık ve tuhaf…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22112026161820-olaganustu-bir-gece-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-turkan-soray-kultur-merkezi-passo/14209319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-turkan-soray-kultur-merkezi-passo/14209319",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Cambazın Cenazesi | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-18T20:00:00+03:00",
+   "endsAt": "2027-03-18T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Türkan Şoray Kültür Merkezi - Antalya",
+    "address": "Yeşilbahçe, 1455. Sk. No:8, 07160 Muratpaşa/Antalya",
+    "lat": 36.8917,
+    "lng": 30.7223
+   },
+   "performers": [],
+   "description": "Bir takla daha atamadı; Cambaz Rasim dün gece öldü! Ancak bu ölüm, bir son değil. Çocukluğumuzdan hatırladığımız o unutulmaz hikayeleri, Ünal Yeter ve Bülent Seyran’ın usta oyunculuklarıyla sahnede yeniden hayat buluyor. Firuze Engin’in ödüllü oyunu Cambazın Cenazesi, eğlenceli ve dokunaklı bir dille, kaybettiklerimiz ve kazandıklarımız arasında bir muhasebe yapmamıza olanak sağlıyor. Bize nefes olacak bu özel hikayeyi sakın kaçırmayın! Yaş sınırı: 13+ Süre: 75 dakika Yazar : Firuze Engin Yöneten : Eyüp Emre Uçaray Yapım : Batı Performans Sanatları Yapımcı : Şenay Cevrioğlu Ses ve Işık…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/20112026100216-cambazin-cenazesi.jpg",
+   "priceMin": 1417.0,
+   "priceMax": 1417.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/cambazin-cenazesi-tiyatro-bileti-turkan-soray-kultur-merkezi-passo/14174319",
+     "priceMin": 1417.0,
+     "priceMax": 1417.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/cambazin-cenazesi-tiyatro-bileti-turkan-soray-kultur-merkezi-passo/14174319",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Soytarılar | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-25T20:00:00+03:00",
+   "endsAt": "2027-03-25T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Türkan Şoray Kültür Merkezi - Antalya",
+    "address": "Yeşilbahçe, 1455. Sk. No:8, 07160 Muratpaşa/Antalya",
+    "lat": 36.8917,
+    "lng": 30.7223
+   },
+   "performers": [],
+   "description": "Bir zamanların ünlü sahne sanatçıları, Palyaçolar Suat ve Sami, artık unutulmuş olmanın hüznünü yaşarken, yalnızlıkları da onlar için çok ağır bir yüktür. Yeniden sahnelere dönmek istemektedirler ve bunun için olur olmaz her yere haber salmışlardır. Tam bu sırada, hiç çalmayan kapıları çalar, yalnız ve köhne evlerine beklenmedik bir misafir gelir. Gelen misafir kimdir? Acaba Suat ve Sami’nin yalnızlıkları sona erecek midir? Ya da sahnelere yeniden dönebilecekler midir? SOYTARILAR, çağımızın vebası olan yalnızlığa değinirken, iki eski palyaçonun renkli ve neşeli hayatları ile seyirciyi hem…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/20112026095919-soytarilar-tiyatro-bilet-passo.jpg",
+   "priceMin": 1417.0,
+   "priceMax": 1417.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/soytarilar-tiyatro-bileti-turkan-soray-kultur-merkezi-passo/14173319",
+     "priceMin": 1417.0,
+     "priceMax": 1417.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/soytarilar-tiyatro-bileti-turkan-soray-kultur-merkezi-passo/14173319",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Boşanma Teklifi | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-31T20:30:00+03:00",
+   "endsAt": "2027-03-31T20:40:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Türkan Şoray Kültür Merkezi - Antalya",
+    "address": "Yeşilbahçe, 1455. Sk. No:8, 07160 Muratpaşa/Antalya",
+    "lat": 36.8917,
+    "lng": 30.7223
+   },
+   "performers": [],
+   "description": "Tek Celse Komedi Merve Sevi ve Barbaros Uzunöner’den harika bir komedi.. İktidarı destekleyen bir adam ile muhalefeti destekleyen bir kadının ilişkisi tüm komik ayrıntıları ile sahnede. Farklı partilerin insanları birbirlerini severek bir koalisyon oluşturuyorlar. Adı evlilik olan bir koalisyon. Bu evlilikten istikrar bekleniyor ama pek beklendiği gibi olmuyor. Tartışmaların fitili tanıştıkları anda ateşleniyor ve o ateş hiç sönmüyor. Düğün gününü bile boş geçmiyorlar. Böyle bir evliliğin sonunda haliyle birbirlerine soruyorlar, “Benimle boşanır mısın?” SENİNLE EVLENİR MİYİM?, FREUD’UN…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22112026162225-bosanma-teklifi-2025-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-turkan-soray-kultur-merkezi-passo/14210319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-turkan-soray-kultur-merkezi-passo/14210319",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Teoman | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-21T21:00:00+03:00",
+   "endsAt": "2027-05-21T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Açıkhava",
+    "address": "Meltem, Beach Park No:18, 07030 Muratpaşa/Antalya",
+    "lat": 36.88164,
+    "lng": 30.66752
+   },
+   "performers": [],
+   "description": "TEOMAN ANTALYA AÇIK HAVA'DA! Teoman, Bayhan Müzik organizasyonuyla Türkiye turnesine devam ediyor. Türk rock müziğinin en sevilen isimlerinden Teoman, 21 Mayıs 2027 Cuma akşamı Antalya Açık Hava'da hayranlarıyla buluşmaya hazırlanıyor. Kariyeri boyunca kuşaklar boyunca dinlenmeye devam eden şarkılarıyla geniş bir dinleyici kitlesine ulaşan sanatçı; “N'apim Tabiatım Böyle”, “Kalbin Yok Mu?”, “İstanbul'da Sonbahar”, “Koma Hali”, “Duş”, “Ruhun Sarışın”, “Paramparça”, “Renkli Rüyalar Oteli” ve daha birçok sevilen eserini Antalya'da müzikseverlerle buluşturacak. Kendine özgü sahne enerjisi ve…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/01122026155856-12082026180004-ana_gorsel_1920x1080_kopya_3.jpg",
+   "priceMin": 1000.0,
+   "priceMax": 3600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/teoman-antalya-acikhava/14373319",
+     "priceMin": 1000.0,
+     "priceMax": 3600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/teoman-antalya-acikhava/14373319",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Tan Taşçı - TACHO | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-06-08T21:00:00+03:00",
+   "endsAt": "2027-06-08T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Açıkhava",
+    "address": "Meltem, Beach Park No:18, 07030 Muratpaşa/Antalya",
+    "lat": 36.88164,
+    "lng": 30.66752
+   },
+   "performers": [],
+   "description": "2027’nin ritmi değişiyor! ☀️🌴 Tan Taşçı’nın yeni albümü, yeni personası ve yepyeni sahne dünyası “TACHO” için geri sayım başladı! Bu özel turne, açılışında İstanbul’un iki yakasını birleştiriyor. 18 Nisan’da Volkswagen Arena’da, 21 Nisan’da Ülker Spor ve Etkinlik Salonu’nda başlayacak TACHO serüveni; Ankara, İzmir ve Antalya ile devam edecek. Yeni bir sound, yeni bir enerji, bambaşka bir atmosfer… 2027 çok farklı olacak!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/25112026155629-ana_gorsel_1920x1080_2.jpg",
+   "priceMin": 1695.0,
+   "priceMax": 11300.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-antalya-acikhava/14263319",
+     "priceMin": 1695.0,
+     "priceMax": 11300.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-antalya-acikhava/14263319",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Tan Taşçı - TACHO | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-06-09T21:00:00+03:00",
+   "endsAt": "2027-06-09T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Açıkhava",
+    "address": "Meltem, Beach Park No:18, 07030 Muratpaşa/Antalya",
+    "lat": 36.88164,
+    "lng": 30.66752
+   },
+   "performers": [],
+   "description": "2027’nin ritmi değişiyor! ☀️🌴 Tan Taşçı’nın yeni albümü, yeni personası ve yepyeni sahne dünyası “TACHO” için geri sayım başladı! Bu özel turne, açılışında İstanbul’un iki yakasını birleştiriyor. 18 Nisan’da Volkswagen Arena’da, 21 Nisan’da Ülker Spor ve Etkinlik Salonu’nda başlayacak TACHO serüveni; Ankara, İzmir ve Antalya ile devam edecek. Yeni bir sound, yeni bir enerji, bambaşka bir atmosfer… 2027 çok farklı olacak!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/25112026155359-ana_gorsel_1920x1080_2.jpg",
+   "priceMin": 1695.0,
+   "priceMax": 11300.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-antalya-acikhava/14264320",
+     "priceMin": 1695.0,
+     "priceMax": 11300.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-antalya-acikhava/14264320",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "Mahsun Kırmızıgül | Antalya",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-08-08T21:00:00+03:00",
+   "endsAt": "2027-08-08T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antalya Açıkhava",
+    "address": "Meltem, Beach Park No:18, 07030 Muratpaşa/Antalya",
+    "lat": 36.88164,
+    "lng": 30.66752
+   },
+   "performers": [],
+   "description": "Mahsun Kırmızıgül, Şek organizasyonuyla 08 Ağustos 2027 Pazar akşamı Antalya Açık Hava'da sevenleriyle buluşuyor. Mahsun Kırmızıgül Antalya konser biletiniz Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14122026161211-mahsun-1920x1080.jpg",
+   "priceMin": 1350.0,
+   "priceMax": 8800.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/mahsun-kirmizigul-antalya-acikhava/14575320",
+     "priceMin": 1350.0,
+     "priceMax": 8800.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/mahsun-kirmizigul-antalya-acikhava/14575320",
+     "fetchedAt": "2026-12-19T10:17:40+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:40+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

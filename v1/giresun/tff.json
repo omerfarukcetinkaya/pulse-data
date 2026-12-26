@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "city": "giresun",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:55:16Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "giresun",
+   "title": "Giresun Sanayispor - Haymana SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-21T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Giresun 75.yıl Sahası"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320771",
+     "fetchedAt": "2026-12-26T15:55:16+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:16+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "giresun",
+   "title": "Giresun Sanayispor - Hakkarigücü Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-28T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Giresun 75.yıl Sahası"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320793",
+     "fetchedAt": "2026-12-26T15:55:16+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:16+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

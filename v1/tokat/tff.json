@@ -1,0 +1,152 @@
+{
+ "schemaVersion": 1,
+ "city": "tokat",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:56:17Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "tokat",
+   "title": "Efor Çay Erbaaspor - Ankaraspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erbaa İlçe"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318551",
+     "fetchedAt": "2026-12-26T15:56:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:17+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "tokat",
+   "title": "Efor Çay Erbaaspor - Adana Demirspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erbaa İlçe"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318565",
+     "fetchedAt": "2026-12-26T15:56:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:17+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "tokat",
+   "title": "Tokat Belediye SK - Yalova FK 77 SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Tokat Gaziosmanpaşa Üniversitesi Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319315",
+     "fetchedAt": "2026-12-26T15:56:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:17+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "tokat",
+   "title": "Tokat Belediye SK - Beykoz Anadolu Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Tokat Gaziosmanpaşa Üniversitesi Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319333",
+     "fetchedAt": "2026-12-26T15:56:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:17+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "tokat",
+   "title": "Tokat Belediye SK - İnkılap Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Tokat Gaziosmanpaşa Üniversitesi Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319347",
+     "fetchedAt": "2026-12-26T15:56:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:17+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

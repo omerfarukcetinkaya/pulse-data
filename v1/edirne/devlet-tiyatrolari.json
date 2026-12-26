@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "city": "edirne",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-26T12:55:10Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "edirne",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Edirne DT Sahnesi",
+    "address": "Talatpaşa Mahallesi, Eski İstanbul Caddesi, Ekmekçizade Ahmet Paşa Kervansarayı No:76, Ayşekadın/Merkez/Edirne"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek, güzellik, gençlik ve kusursuz görünme arzusunun ruhunda açtığı karanlığın içinde ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2026-12-26T15:55:10+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:10+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "edirne",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Edirne DT Sahnesi",
+    "address": "Talatpaşa Mahallesi, Eski İstanbul Caddesi, Ekmekçizade Ahmet Paşa Kervansarayı No:76, Ayşekadın/Merkez/Edirne"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek, güzellik, gençlik ve kusursuz görünme arzusunun ruhunda açtığı karanlığın içinde ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2026-12-26T15:55:10+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:10+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "edirne",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Edirne DT Sahnesi",
+    "address": "Talatpaşa Mahallesi, Eski İstanbul Caddesi, Ekmekçizade Ahmet Paşa Kervansarayı No:76, Ayşekadın/Merkez/Edirne"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek, güzellik, gençlik ve kusursuz görünme arzusunun ruhunda açtığı karanlığın içinde ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2026-12-26T15:55:10+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:10+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

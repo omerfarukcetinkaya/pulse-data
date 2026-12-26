@@ -1,0 +1,1170 @@
+{
+ "schemaVersion": 1,
+ "city": "kocaeli",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:03Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Güzide Gebze SK - Çorlu Spor 1947",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T15:00:00+03:00",
+   "endsAt": "2026-12-19T16:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Gebze Alaettin Kurt Stadyumu",
+    "address": "Güzeller, Yeni Bağdat Cd. No:629, 41400 Gebze/Kocaeli",
+    "lat": 40.8035372,
+    "lng": 29.4371681
+   },
+   "performers": [],
+   "description": "Gebzespor - Çorlu Spor 1947, Nesine 2.Lig Beyaz Grup 17. hafta 19 Aralık Cumartesi günü Gebze Alaettin Kurt Stadyumu’nda… Maç biletinizi görüntülemek ve maçlara giriş yapmak için; 1) PASSO mobil uygulamaya veya www.passo.com.tr web sitesine üye girişi yaptıktan sonra sağ üst köşede yer alan üyelik ismine tıklanır. 2) Açılan Profilim sayfasından Biletlerim, ardından da Biletlerim sekmesi seçilir. 3) Giriş yapmak istediğiniz maç seçilir ve PDF Bilet İndir butonu veya QR Kodu Göster butonu tıklanır. 4) Ekranınıza gelen PDF Bilet veya qr kod turnikeye veya okuyucuya okutularak maça giriş…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/29112026103253-14327319.jpg",
+   "priceMin": 200.0,
+   "priceMax": 1500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/futbol-tff-2-lig-gebzespor-corluspor1947-gebze-alaettin-kurt-stadyumu-kocaeli-passo/14327319",
+     "priceMin": 200.0,
+     "priceMax": 1500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/futbol-tff-2-lig-gebzespor-corluspor1947-gebze-alaettin-kurt-stadyumu-kocaeli-passo/14327319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T10:00:00+03:00",
+   "endsAt": "2026-12-19T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 1149.0,
+   "priceMax": 4099.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14297329",
+     "priceMin": 1149.0,
+     "priceMax": 4099.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14297329",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T10:00:00+03:00",
+   "endsAt": "2026-12-20T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 1149.0,
+   "priceMax": 4099.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14297330",
+     "priceMin": 1149.0,
+     "priceMax": 4099.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14297330",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T10:00:00+03:00",
+   "endsAt": "2026-12-21T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 999.0,
+   "priceMax": 3899.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293358",
+     "priceMin": 999.0,
+     "priceMax": 3899.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293358",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-22T10:00:00+03:00",
+   "endsAt": "2026-12-22T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 999.0,
+   "priceMax": 3899.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293359",
+     "priceMin": 999.0,
+     "priceMax": 3899.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293359",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-23T10:00:00+03:00",
+   "endsAt": "2026-12-23T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 999.0,
+   "priceMax": 3899.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293360",
+     "priceMin": 999.0,
+     "priceMax": 3899.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293360",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T10:00:00+03:00",
+   "endsAt": "2026-12-24T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 999.0,
+   "priceMax": 3899.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293361",
+     "priceMin": 999.0,
+     "priceMax": 3899.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293361",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Yılbaşı Özel: Ev Yapımı Gingerbread",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T19:00:00+03:00",
+   "endsAt": "2026-12-24T21:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Academic Kitchen",
+    "address": "Hacıhalil, 1225/1. Sk. No: 10, 41400 Gebze/Kocaeli",
+    "lat": 40.7988799,
+    "lng": 29.4326928
+   },
+   "performers": [],
+   "description": "1. Workshop İ çeri ği - Gingerbread kurabiye hamurunun temel yapımı ve ölçülerin gösterimi (demo) - Hamurun aç ılması, ev par çalar ının kesilmesi ve pişirme prensiplerinin anlatımı - Royal icing hazırlama ve kıvam kontrol ü - Pi şmiş kurabiye par çalar ı üzerinde kontur ve dolgu s ıkım çal ışması - Par çalar ın royal icing ile birleştirilerek ev formuna getirilmesi - Dekorasyon ve stabil yapı oluşturma teknikleri 2. Workshop Ç ıktıları - Gingerbread hamurunun temel form ülünü ö ğrenme - Royal icing hazırlama ve sıkma tekniklerini uygulama - Pişmiş par çalar ı birleştirerek gingerbread ev…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/13112026085306-08_ev_yapimi_gingerbread.jpg",
+   "priceMin": 2500.0,
+   "priceMax": 2500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ev-yapimi-gingerbread-academic-kitchen-worksop-gebze-kocaeli/14070319",
+     "priceMin": 2500.0,
+     "priceMax": 2500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ev-yapimi-gingerbread-academic-kitchen-worksop-gebze-kocaeli/14070319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "workshop"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T10:00:00+03:00",
+   "endsAt": "2026-12-25T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 1149.0,
+   "priceMax": 4099.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14297331",
+     "priceMin": 1149.0,
+     "priceMax": 4099.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14297331",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Flashback 90’lar Türkçe Pop Gecesi | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T22:00:00+03:00",
+   "endsAt": "2026-12-26T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kocaeli Hayal Kahvesi",
+    "address": "Ovacık Symbol Yaşam Merkezi Adapazarı İzmit Yolu No:34 mahallesi D-100 karayolu üzeri, 41140 Başiskele/Kocaeli",
+    "lat": 40.887948,
+    "lng": 28.964277
+   },
+   "performers": [],
+   "description": "90’ların unutulmaz Türkçe pop şarkılarıyla geçmişe dönmeye hazır olun! Flashback, İmge Yapım organizasyonuyla Hayal Kahvesi Kocaeli’de nostalji ve eğlence dolu bir gece yaşatacak.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11082026185617-img_2884.png",
+   "priceMin": 400.0,
+   "priceMax": 400.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/flashback-90lar-turkce-pop-gecesi-hayal-kahvesi-kocaeli/12698320",
+     "priceMin": 400.0,
+     "priceMax": 400.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/flashback-90lar-turkce-pop-gecesi-hayal-kahvesi-kocaeli/12698320",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T10:00:00+03:00",
+   "endsAt": "2026-12-26T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 1149.0,
+   "priceMax": 4099.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14297332",
+     "priceMin": 1149.0,
+     "priceMax": 4099.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14297332",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T10:00:00+03:00",
+   "endsAt": "2026-12-27T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 1149.0,
+   "priceMax": 4099.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14297333",
+     "priceMin": 1149.0,
+     "priceMax": 4099.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14297333",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-28T10:00:00+03:00",
+   "endsAt": "2026-12-28T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 999.0,
+   "priceMax": 3899.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293362",
+     "priceMin": 999.0,
+     "priceMax": 3899.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293362",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Yılbaşı Özel: Şeker Hamuru Pasta",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-28T19:00:00+03:00",
+   "endsAt": "2026-12-28T21:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Academic Kitchen",
+    "address": "Hacıhalil, 1225/1. Sk. No: 10, 41400 Gebze/Kocaeli",
+    "lat": 40.7988799,
+    "lng": 29.4326928
+   },
+   "performers": [],
+   "description": "1. Workshop İ çeri ği * Şeker hamurunun modelleme kıvamı, yoğurma ve renklendirme teknikleri * Temel modelleme şekilleri: silindir, koni, k üre haz ırlığı * Yılbaşı temalı fig ür çal ışmaları: * Noel Baba * Çam A ğacı * Hediye Kutusu * Kardan Adam * Geyik * Fig ürlerde proporsiyon, parça birle ştirme ve detaylandırma * Şeker hamurunda doku verme (t üy, k ıyafet, kar efekti) * Fig ürlerin dik durmas ı ve çatlama önleme teknikleri 2. Workshop Ç ıktıları Katılımcılar: * Şeker hamuruyla temel ve orta seviye modelleme tekniklerini ö ğrenir * Yılbaşı temalı beş farklı fig ürü ad ım adım…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/13112026085846-09_seker_hamuru_pasta.jpg",
+   "priceMin": 2500.0,
+   "priceMax": 2500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yilbasi-figurlu-seker-hamuru-academic-kitchen-worksop-gebze-kocaeli/14071319",
+     "priceMin": 2500.0,
+     "priceMax": 2500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yilbasi-figurlu-seker-hamuru-academic-kitchen-worksop-gebze-kocaeli/14071319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "workshop"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T10:00:00+03:00",
+   "endsAt": "2026-12-29T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 999.0,
+   "priceMax": 3899.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293363",
+     "priceMin": 999.0,
+     "priceMax": 3899.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293363",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Günlük Termal SPA ve Masaj | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T10:00:00+03:00",
+   "endsAt": "2026-12-30T20:30:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "The Sign Kocaeli Thermal Spa Hotel",
+    "address": "Yeniköy Merkez, Atakent Cad.Mine Çiçeği Sokak No. 6, 41275, 41090 Başiskele/Kocaeli",
+    "lat": 40.7025961,
+    "lng": 29.8826693
+   },
+   "performers": [],
+   "description": "Klasik Masaj: Ritmik sıvazlama ve yoğurma hareketleriyle kasları rahatlatan, kan dolaşımını ve genel gevşemeyi destekleyen masaj Bali Masajı: Bali masajına özgü ritmik hareketler ve basınç teknikleriyle bedensel rahatlama ve zihinsel dinginlik sağlar Aroma Terapi Masajı: Aromatik yağların hoş kokusu ve nazik masaj teknikleriyle stresin azalmasına ve derin gevşemeye destek olur Sultan Masajı: Lüks ve rahatlatıcı dokunuşlarla hazırlanan, bedeni ve zihni dinlendirmeye yönelik özel masaj ritüeli Kese Köpük Masajı: Geleneksel kese uygulaması ve bol köpüklü bakım ile cildin arınmasına, canlanmasına…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09112026182111-sign-termal-masaj.jpg",
+   "priceMin": 999.0,
+   "priceMax": 3899.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293364",
+     "priceMin": 999.0,
+     "priceMax": 3899.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-sign-kocaeli-thermal-spa-hotel-termal-spa-masaj-bileti-the-sign-kocaeli-thermal-spa-hotel-passo/14293364",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Fransız Pastacılığı: Profiterol ve Ekler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-04T19:00:00+03:00",
+   "endsAt": "2027-01-04T21:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Academic Kitchen",
+    "address": "Hacıhalil, 1225/1. Sk. No: 10, 41400 Gebze/Kocaeli",
+    "lat": 40.7988799,
+    "lng": 29.4326928
+   },
+   "performers": [],
+   "description": "🧁🇫🇷 Fransız Tatlıları: Profiterol ve Eclair Fransız pastacılığının vazgeçilmez lezzetleri profiterol ve éclair’i kendi ellerinizle hazırlayacağınız bu keyifli workshopta, klasik Fransız pastacılık tekniklerini uygulamalı olarak keşfedeceksiniz. Hafif hamurlar, nefis kremalar ve şık sunumlarla lezzet dolu bir deneyim sizleri bekliyor. 👨 ‍ 🍳 🍰 Atölye İçeriği Workshop boyunca profiterol ve éclair’in temelini oluşturan hamurun hazırlanması, doğru kıvam ve pişirme teknikleri, dolgu kremalarının hazırlanması, ürünlerin doldurulması, çikolata ve üst kaplama uygulamaları ile dekorasyon ve sunum püf…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/23092026113957-ekler.jpg",
+   "priceMin": 2500.0,
+   "priceMax": 2500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/profiterol-ve-eclair-academic-kitchen-worksop-gebze-kocaeli/14626319",
+     "priceMin": 2500.0,
+     "priceMax": 2500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/profiterol-ve-eclair-academic-kitchen-worksop-gebze-kocaeli/14626319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "workshop"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "İtalyan Lezzetleri: Pizza",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T19:00:00+03:00",
+   "endsAt": "2027-01-07T21:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Academic Kitchen",
+    "address": "Hacıhalil, 1225/1. Sk. No: 10, 41400 Gebze/Kocaeli",
+    "lat": 40.7988799,
+    "lng": 29.4326928
+   },
+   "performers": [],
+   "description": "Kendi pizzanı sıfırdan hazırlamak ister misin? Bu interaktif ve keyifli atölyede, İtalya’nın taş fırın lezzetlerini kendi mutfağında yaşama deneyimi kazanacaksın. Workshop boyunca yapılacaklar: • Özel tarifle pizza hamuru hazırlanması • Mayalandırma ve açma tekniklerinin uygulanması • Pesto ve napoliten tarzı pizza soslarının hazırlanması • Kişisel malzeme seçimi ile pizza tasarımı ve taş tabanlı fırında pişirme Kimler Katılabilir? • Hamur işlerini seven bireyler • Arkadaş grupları, çiftler, aileler • Kurumsal ekipler için takım çalışmasına uygun bir etkinlik • 14 yaş altı katılımcılar…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/12112026154639-01_italyan_pizza.jpg",
+   "priceMin": 2500.0,
+   "priceMax": 2500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/italyan-mutfagi-pizza-academic-kitchen-worksop-gebze-kocaeli/14627319",
+     "priceMin": 2500.0,
+     "priceMax": 2500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/italyan-mutfagi-pizza-academic-kitchen-worksop-gebze-kocaeli/14627319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "workshop"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Paris Vitrini: Tart ve Macaron",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-11T19:00:00+03:00",
+   "endsAt": "2027-01-11T21:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Academic Kitchen",
+    "address": "Hacıhalil, 1225/1. Sk. No: 10, 41400 Gebze/Kocaeli",
+    "lat": 40.7988799,
+    "lng": 29.4326928
+   },
+   "performers": [],
+   "description": "🥧🇫🇷 Fransız Pasta: Yeni Nesil Tart ve Macaron Fransız pastacılığının en zarif lezzetlerini keşfedeceğiniz bu keyifli workshopta, yeni nesil tart ve rengârenk macaronları uygulamalı olarak hazırlayacaksınız. Modern pastacılık teknikleri, kaliteli malzemeler ve şık sunumlar eşliğinde Fransız tatlılarının inceliklerini keşfedeceğiniz lezzet dolu bir deneyim sizleri bekliyor. 👨🍳 🍰 Atölye İçeriği Workshop boyunca yeni nesil tart hamurunun hazırlanması, krema ve dolgu teknikleri, meyve ve dekor uygulamaları, macaron kabuğunun doğru kıvamını yakalama, dolgu kremalarının hazırlanması ve sunum püf…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/12112026154708-02_tart_ve_macaron.jpg",
+   "priceMin": 2500.0,
+   "priceMax": 2500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yeni-nesil-tart-ve-macaron-academic-kitchen-workshop-gebze-kocaeli/14628319",
+     "priceMin": 2500.0,
+     "priceMax": 2500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yeni-nesil-tart-ve-macaron-academic-kitchen-workshop-gebze-kocaeli/14628319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "workshop"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "İtalyan Pastacılığı: Risotto ve Tiramisu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T19:00:00+03:00",
+   "endsAt": "2027-01-15T21:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Academic Kitchen",
+    "address": "Hacıhalil, 1225/1. Sk. No: 10, 41400 Gebze/Kocaeli",
+    "lat": 40.7988799,
+    "lng": 29.4326928
+   },
+   "performers": [],
+   "description": "🍚🇮🇹 İtalyan Mutfağı: Risotto ve Tiramisu İtalyan mutfağının en ikonik lezzetlerini keşfedeceğiniz bu keyifli workshopta, kremamsı dokusuyla klasik risotto ve dünyanın en sevilen tatlılarından biri olan tiramisuyu uygulamalı olarak hazırlayacaksınız. Geleneksel tarifler, doğru pişirme teknikleri ve keyifli bir mutfak atmosferi eşliğinde İtalya'nın eşsiz lezzetlerine lezzetli bir yolculuk sizleri bekliyor. 👨‍🍳 🍽️ Atölye İçeriği Workshop boyunca risottonun doğru pirinç seçimi, kıvamını yakalama teknikleri ve lezzet dengesi anlatılır. Ardından tiramisunun kremasının hazırlanması, katman…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/25062026142827-30_07_risotto.jpg",
+   "priceMin": 2500.0,
+   "priceMax": 2500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/italyan-mutfagi-risotto-tiramisu-academic-kitchen-worksop-gebze-kocaeli/14633319",
+     "priceMin": 2500.0,
+     "priceMax": 2500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/italyan-mutfagi-risotto-tiramisu-academic-kitchen-worksop-gebze-kocaeli/14633319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "workshop"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Kendin Yap: Butik Pasta Tasarımı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-18T19:00:00+03:00",
+   "endsAt": "2027-01-18T21:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Academic Kitchen",
+    "address": "Hacıhalil, 1225/1. Sk. No: 10, 41400 Gebze/Kocaeli",
+    "lat": 40.7988799,
+    "lng": 29.4326928
+   },
+   "performers": [],
+   "description": "🎂 Butik Pasta Tasarımları Pastacılıkla yaratıcılığı bir araya getireceğiniz Butik Pasta Tasarımları workshopunda, kendi pastanızı hazırlarken dekorasyon ve tasarım tekniklerini uygulamalı olarak keşfedeceksiniz. Lezzetli katmanlardan estetik dokunuşlara kadar butik pastacılığın renkli dünyasında keyifli bir deneyim sizleri bekliyor. 👨 ‍ 🍳 🍰 Atölye İçeriği Workshop boyunca pasta katlarının hazırlanması ve birleştirilmesi, krema uygulamaları, düzgün kaplama teknikleri, renk ve tasarım uyumu, sıkma teknikleri, dekoratif dokunuşlar ve pasta sunumunun püf noktaları paylaşılır. Katılımcılar…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/12112026155252-04_butik_pasta_tasarimi.jpg",
+   "priceMin": 2500.0,
+   "priceMax": 2500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/butik-pasta-tasarimlari-academic-kitchen-workshop-gebze-kocaeli/14629319",
+     "priceMin": 2500.0,
+     "priceMax": 2500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/butik-pasta-tasarimlari-academic-kitchen-workshop-gebze-kocaeli/14629319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "workshop"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Geleneksel Lezzet: Lahmacun",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-18T19:00:00+03:00",
+   "endsAt": "2027-01-18T21:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Academic Kitchen",
+    "address": "Hacıhalil, 1225/1. Sk. No: 10, 41400 Gebze/Kocaeli",
+    "lat": 40.7988799,
+    "lng": 29.4326928
+   },
+   "performers": [],
+   "description": "🌯🔥 Taş Fırından Çıtır Lahmacun Geleneksel Türk mutfağının vazgeçilmez lezzetlerinden taş fırın lahmacununu keşfedeceğiniz bu keyifli workshopta, çıtır hamuru ve nefis iç harcıyla lahmacunu uygulamalı olarak hazırlayacaksınız. Hamur yoğurmadan harç hazırlamaya, şekillendirmeden pişirmeye kadar tüm aşamaları deneyimleyeceğiniz lezzet dolu bir mutfak deneyimi sizleri bekliyor. 👨‍🍳 🍽️ Atölye İçeriği Workshop boyunca lahmacun hamurunun hazırlanması, doğru kıvamın yakalanması, iç harcın hazırlanması, ince açma teknikleri, taş fırın usulü pişirme yöntemleri ve sunum püf noktaları paylaşılır…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/30072026124908-08_tas_firinda_lahmacun.jpg",
+   "priceMin": 2500.0,
+   "priceMax": 2500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/geleneksel-lezzet-lahmacun-academic-kitchen-workshop-gebze-kocaeli/14632319",
+     "priceMin": 2500.0,
+     "priceMax": 2500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/geleneksel-lezzet-lahmacun-academic-kitchen-workshop-gebze-kocaeli/14632319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "workshop"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Uzakdoğu Mutfağı: Sushi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T19:00:00+03:00",
+   "endsAt": "2027-01-21T21:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Academic Kitchen",
+    "address": "Hacıhalil, 1225/1. Sk. No: 10, 41400 Gebze/Kocaeli",
+    "lat": 40.7988799,
+    "lng": 29.4326928
+   },
+   "performers": [],
+   "description": "🍣 Uzak Doğu Mutfağı: Sushi Uzak Doğu mutfağının dünyaca sevilen lezzeti sushiyi kendi ellerinizle hazırlayacağınız bu keyifli workshopta, doğru pirinç hazırlığından sarma ve kesme tekniklerine kadar sushi yapımının inceliklerini keşfedeceksiniz. Hem lezzetli hem de eğlenceli bir mutfak deneyimi sizleri bekliyor. 👨 ‍ 🍳 🍱 Atölye İçeriği Workshop boyunca sushi pirincinin hazırlanması ve doğru kıvamın yakalanması, temel malzemelerin hazırlanması, nori kullanımı, sushi sarma ve şekillendirme teknikleri, doğru kesim yöntemleri ve tabaklama püf noktaları paylaşılır. Katılımcılar farklı teknikleri…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/13112026084858-07_sushi_studio.jpg",
+   "priceMin": 2500.0,
+   "priceMax": 2500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/sushi-studio-sarkes-tadini-cikar-academic-kitchen-workshop-gebze-kocaeli/14630320",
+     "priceMin": 2500.0,
+     "priceMax": 2500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/sushi-studio-sarkes-tadini-cikar-academic-kitchen-workshop-gebze-kocaeli/14630320",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "workshop"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Evlilikte Ufak Tefek Cinayetler | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T20:30:00+03:00",
+   "endsAt": "2027-01-21T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kocaeli Büyükşehir Belediyesi Uluslararası Kongre Merkezi",
+    "address": "Yenidoğan Mahallesi Salim Dervişoğlu Caddesi No : 16 Sekapark, 41100 İzmit/Kocaeli",
+    "lat": 40.761207,
+    "lng": 29.895985
+   },
+   "performers": [],
+   "description": "Evlilikte Ufak Tefek Cinayetler, Dolunay Soysert ve Bülent İnal’ın çarpıcı performanslarıyla, sırların, yalanların ve tehlikeli oyunların gölgesinde evlilik kurumunun çatışmalarla örülü yüzünü sahneye taşıyor. Eric-Emmanuel Schmitt’in oyunu, Ersin Umut Güler’in rejisiyle, bir çiftin geçmişi ve gerçekleri arasında soluksuz bir hesaplaşmaya dönüşüyor. Estetik soyutlamalardan ve çağdaş sanat pratiklerinden ilham alan sahneleme bilinçdışının kaygan zemini üzerinde evliliği bir ritüel, bir labirent ve eksik parçalarını arayan bir deneyime dönüştürüyor. Gerçek ile temsil arasındaki sınırların…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/03122026170621-eutccc.png",
+   "priceMin": 1680.0,
+   "priceMax": 1680.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/evlilikte-ufak-tefek-cinayetler-kocaeli-kongre-merkezi-biletleri/14410320",
+     "priceMin": 1680.0,
+     "priceMax": 1680.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/evlilikte-ufak-tefek-cinayetler-kocaeli-kongre-merkezi-biletleri/14410320",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "Artizan Ekmekler: Focaccia & Baget",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-25T19:00:00+03:00",
+   "endsAt": "2027-01-25T21:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Academic Kitchen",
+    "address": "Hacıhalil, 1225/1. Sk. No: 10, 41400 Gebze/Kocaeli",
+    "lat": 40.7988799,
+    "lng": 29.4326928
+   },
+   "performers": [],
+   "description": "﻿Ekmek yapımını derinlemesine öğrenmek isteyenler için hazırladığımız bu atölyede, geleneksel Fransız baget ve Focaccia ekmeğini sıfırdan yaparken, kendi ekşi mayanızı nasıl kuracağınızı da öğreniyorsunuz. Workshop boyunca yapılacaklar: • Ekşi mayanın hazırlanma süreci ve maya kurma yöntemleri • Hamurun yoğrulması, katlama teknikleri ve fermantasyon süreci • Focaccia şeklinin verilmesi ve fırınlama teknikleri • Ekmek kabuğu ve iç doku dengesi için püf noktaları Kimler Katılabilir? • Ekmek yapımına meraklı herkes • Sağlıklı beslenme tutkunları, evde ekmek yapmak isteyenler • Arkadaş grupları…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/24032026141427-focaccia_ve_baguette_ekmek_workshop_-_kare.jpg",
+   "priceMin": 2500.0,
+   "priceMax": 2500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/foccaccia-baget-baguette-academic-kitchen-worksop-gebze-kocaeli/14631319",
+     "priceMin": 2500.0,
+     "priceMax": 2500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/foccaccia-baget-baguette-academic-kitchen-worksop-gebze-kocaeli/14631319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "workshop"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kocaeli",
+   "title": "7 Kocalı Hürmüz | Kocaeli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:00:00+03:00",
+   "endsAt": "2027-01-30T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kocaeli Büyükşehir Belediyesi Uluslararası Kongre Merkezi",
+    "address": "Yenidoğan Mahallesi Salim Dervişoğlu Caddesi No : 16 Sekapark, 41100 İzmit/Kocaeli",
+    "lat": 40.761207,
+    "lng": 29.895985
+   },
+   "performers": [],
+   "description": "Türk mizahının önemli isimlerinden Sadık Şendil’in kaleme aldığı, farklı meslek ve tiplerden 6 kocası olan Hürmüz’ün yedinci kocasıyla evlenmesiyle yaşanan olayları mizahi bir dille anlatan “7 Kocalı Hürmüz” müzikali, Anadolu Ateşi Koreografisi ile iddialı kadrosuyla yeniden sahneye taşınıyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/26112026184623-7kocalihurmuz_1920x1080.jpg",
+   "priceMin": 1350.0,
+   "priceMax": 5850.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-kocaeli-kongre-merkezi-biletleri/14291322",
+     "priceMin": 1350.0,
+     "priceMax": 5850.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-kocaeli-kongre-merkezi-biletleri/14291322",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

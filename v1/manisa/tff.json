@@ -1,0 +1,264 @@
+{
+ "schemaVersion": 1,
+ "city": "manisa",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:55:48Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "manisa",
+   "title": "Manisa FK - Boluspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T19:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Manisa 19 Mayıs"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318286",
+     "fetchedAt": "2026-12-26T15:55:48+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:48+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "manisa",
+   "title": "Artı Değer Van Spor FK - Manisa FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Spor Toto Akhisar Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318296",
+     "fetchedAt": "2026-12-26T15:55:48+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:48+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "manisa",
+   "title": "Manisa FK - Ekenler Beton Sivasspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Manisa 19 Mayıs"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318308",
+     "fetchedAt": "2026-12-26T15:55:48+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:48+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "manisa",
+   "title": "Artı Değer Van Spor FK - Mardin 1969 Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Spor Toto Akhisar Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318318",
+     "fetchedAt": "2026-12-26T15:55:48+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:48+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "manisa",
+   "title": "Manisa FK - Alagöz Holding Iğdır FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Manisa 19 Mayıs"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318320",
+     "fetchedAt": "2026-12-26T15:55:48+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:48+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "manisa",
+   "title": "Artı Değer Van Spor FK - Muğlaspor Kulübü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-14T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Spor Toto Akhisar Stadyumu"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318339",
+     "fetchedAt": "2026-12-26T15:55:48+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:48+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "manisa",
+   "title": "Somaspor - İnegöl Kafkas SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Soma Nazım Yavuz"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318552",
+     "fetchedAt": "2026-12-26T15:55:48+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:48+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "manisa",
+   "title": "Somaspor - Ankaraspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Soma Nazım Yavuz"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318566",
+     "fetchedAt": "2026-12-26T15:55:48+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:48+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "manisa",
+   "title": "Soma Zafer Spor Ve Gençlik - Telsiz Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Soma Atatürk Stadı"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 1. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=350121",
+     "fetchedAt": "2026-12-26T15:55:48+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:48+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

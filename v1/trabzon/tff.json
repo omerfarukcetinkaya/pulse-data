@@ -1,0 +1,264 @@
+{
+ "schemaVersion": 1,
+ "city": "trabzon",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:56:18Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sebat SK - Seza Çimento Elazığspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ortahisar Yavuz Selim Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318542",
+     "fetchedAt": "2026-12-26T15:56:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sebat SK - Efor Çay Erbaaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ortahisar Yavuz Selim Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318560",
+     "fetchedAt": "2026-12-26T15:56:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sebat SK - Somaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-13T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ortahisar Yavuz Selim Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318574",
+     "fetchedAt": "2026-12-26T15:56:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "KCT 1461 Trabzon FK - 52 Orduspor FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ortahisar Yavuz Selim Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318853",
+     "fetchedAt": "2026-12-26T15:56:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "KCT 1461 Trabzon FK - 12 Bingöl Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ortahisar Yavuz Selim Stadı"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318871",
+     "fetchedAt": "2026-12-26T15:56:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Trabzonspor - Galatasaray",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kadir Özcan Tesisleri Çim Saha"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320712",
+     "fetchedAt": "2026-12-26T15:56:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Trabzonspor - Amed Sportif Faaliyetler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-21T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kadir Özcan Tesisleri Çim Saha"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320774",
+     "fetchedAt": "2026-12-26T15:56:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Trabzonspor - Şile Bilgidoğa Sportif Yatırım Hizmetleri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-03T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kadir Özcan Tesisleri Çim Saha"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320791",
+     "fetchedAt": "2026-12-26T15:56:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:18+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Trabzonspor - Safi MCL Bentonit Ünye Kadın SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-02T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kadir Özcan Tesisleri Çim Saha"
+   },
+   "performers": [],
+   "description": "Suwen Kadın Futbol Süper Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320802",
+     "fetchedAt": "2026-12-26T15:56:18+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:18+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

@@ -1,0 +1,572 @@
+{
+ "schemaVersion": 1,
+ "city": "van",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2026-12-26T12:56:21Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Büyülü Prens",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Zamanın bir yerinde, uzak diyarların birinde, herkesin çok sevdiği bir prens varmış. Bu prensin heykelini, iyi yürekli ve yardım sever bir çocuğun kibritleri ısıtmış. Prensimiz, Büyülü Prens olmuş. Ülkesindeki tüm canlıları seven “Erdemli” prensin iyilik gücü, soğuk bir kış gecesinde, kibrit satan küçük bir kızın çocuk kalbinde karşılık bulmuş. Küçük kız, çaresizliğin ortasındayken Büyülü Prens’ten “Erdemli İnsan”ın tarifini öğrenmiş. Prensin ve küçük kızın yardımsever kalbinden tüm ihtiyacı olanlara iyilik akıvermiş. Yardım ettikçe mutlu olmuşlar. Erdemli bir kızın yaktığı kibrit çöpü, en…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/buyulu-prens-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/buyulu-prens",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Büyülü Prens",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Zamanın bir yerinde, uzak diyarların birinde, herkesin çok sevdiği bir prens varmış. Bu prensin heykelini, iyi yürekli ve yardım sever bir çocuğun kibritleri ısıtmış. Prensimiz, Büyülü Prens olmuş. Ülkesindeki tüm canlıları seven “Erdemli” prensin iyilik gücü, soğuk bir kış gecesinde, kibrit satan küçük bir kızın çocuk kalbinde karşılık bulmuş. Küçük kız, çaresizliğin ortasındayken Büyülü Prens’ten “Erdemli İnsan”ın tarifini öğrenmiş. Prensin ve küçük kızın yardımsever kalbinden tüm ihtiyacı olanlara iyilik akıvermiş. Yardım ettikçe mutlu olmuşlar. Erdemli bir kızın yaktığı kibrit çöpü, en…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/buyulu-prens-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/buyulu-prens",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Toti İle Poti",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erhan Gökgücü DT Genç Sahne",
+    "address": "Şerefiye Mahallesi, M. Fevzi Çakmak Caddesi No:20, İpekyolu/Van"
+   },
+   "performers": [],
+   "description": "Toti ile Poti, kumpanyalarıyla kasaba kasaba dolaşan iki sevimli clowndur. Gittikleri her yerde çocukları hem eğlendirip güldürür hem de onlara sanatı öğretirler. Sıcacık dostlukları, uğradıkları her yerde yepyeni bir serüvene dönüşür. Eğer bir gün kumpanyaları sizin de şehrinize uğrarsa; müzikli, danslı, resimli ve eğlence dolu maceralarına sizleri de ortak ederler. Şimdiden keyifli seyirler!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/toti-ile-poti-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/toti-ile-poti",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Toti İle Poti",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erhan Gökgücü DT Genç Sahne",
+    "address": "Şerefiye Mahallesi, M. Fevzi Çakmak Caddesi No:20, İpekyolu/Van"
+   },
+   "performers": [],
+   "description": "Toti ile Poti, kumpanyalarıyla kasaba kasaba dolaşan iki sevimli clowndur. Gittikleri her yerde çocukları hem eğlendirip güldürür hem de onlara sanatı öğretirler. Sıcacık dostlukları, uğradıkları her yerde yepyeni bir serüvene dönüşür. Eğer bir gün kumpanyaları sizin de şehrinize uğrarsa; müzikli, danslı, resimli ve eğlence dolu maceralarına sizleri de ortak ederler. Şimdiden keyifli seyirler!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/toti-ile-poti-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/toti-ile-poti",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Papağan Kaçtı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Dışarıdaki hayatın yuvasından daha eğlenceli olduğunu sanan papağan Armağan, Rüstem Dede ve Gül Nine’nin sıcacık yuvasından kaçarak düşlerindeki Papağan Adası’nı aramaya çıkar. Ancak bilmediği sokaklarda onu nelerin beklediğinden habersizdir. Üstelik kurnaz Sarıkarga’nın da Armağan’ın yuvasında gözü vardır! Kara kukla tekniğinin büyüsü ve neşeli şarkılarla hayat bulan bu serüven, çocukları sevginin, güvenin ve aile olmanın dünyadaki en büyük armağan olduğunu keşfetmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/papagan-kacti-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/papagan-kacti",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Grönholm Metodu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İspanyol Yazar Jordi Galceran, acımasız iş dünyasının yeniden tanımlandığı “profesyonellik” ve “fedakarlık” kavramlarını sorgularken, insanların zaaflarının bu mücadeledeki yerini kara bir komedi içinde sunuyor. Bir akşamüstü, şık bir plaza… Büyük bir şirketin satış müdürlüğü pozisyonu için son aşama…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gronholm-metodu-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Grönholm Metodu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İspanyol Yazar Jordi Galceran, acımasız iş dünyasının yeniden tanımlandığı “profesyonellik” ve “fedakarlık” kavramlarını sorgularken, insanların zaaflarının bu mücadeledeki yerini kara bir komedi içinde sunuyor. Bir akşamüstü, şık bir plaza… Büyük bir şirketin satış müdürlüğü pozisyonu için son aşama…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gronholm-metodu-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Grönholm Metodu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İspanyol Yazar Jordi Galceran, acımasız iş dünyasının yeniden tanımlandığı “profesyonellik” ve “fedakarlık” kavramlarını sorgularken, insanların zaaflarının bu mücadeledeki yerini kara bir komedi içinde sunuyor. Bir akşamüstü, şık bir plaza… Büyük bir şirketin satış müdürlüğü pozisyonu için son aşama…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gronholm-metodu-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Grönholm Metodu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İspanyol Yazar Jordi Galceran, acımasız iş dünyasının yeniden tanımlandığı “profesyonellik” ve “fedakarlık” kavramlarını sorgularken, insanların zaaflarının bu mücadeledeki yerini kara bir komedi içinde sunuyor. Bir akşamüstü, şık bir plaza… Büyük bir şirketin satış müdürlüğü pozisyonu için son aşama…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gronholm-metodu-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Grönholm Metodu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İspanyol Yazar Jordi Galceran, acımasız iş dünyasının yeniden tanımlandığı “profesyonellik” ve “fedakarlık” kavramlarını sorgularken, insanların zaaflarının bu mücadeledeki yerini kara bir komedi içinde sunuyor. Bir akşamüstü, şık bir plaza… Büyük bir şirketin satış müdürlüğü pozisyonu için son aşama…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gronholm-metodu-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Karar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İnsan, yaşamın olağan akışı içinde karşılaşabileceği tehlikeleri öngörmekle bu tehlikelerin sonuçlarını peşinen kabul etmiş sayılabilir mi? Kaçırılan uçağın ağzına kadar dolu bir stadyuma düşürülmesi istenmektedir, uçak düşmeden yolcularıyla beraber imha edilmiştir. Stadyumdaki kalabalık mı, uçaktaki insanlar mı? İki şeyin kıyası rakamlarla ölçülebilir mi; yoksa \"şey\" dediğimiz “şey” insan olunca kriterler değişir mi? Ölümün iyisi var mıdır; hissediş ile adalet kime ve neye göre tartılmalıdır? Peki, bu ihtimallerin ortasında insan, hangi vicdanla ve hangi yasayla bir hükmü kurabilir? Karar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karar-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karar",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Karar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İnsan, yaşamın olağan akışı içinde karşılaşabileceği tehlikeleri öngörmekle bu tehlikelerin sonuçlarını peşinen kabul etmiş sayılabilir mi? Kaçırılan uçağın ağzına kadar dolu bir stadyuma düşürülmesi istenmektedir, uçak düşmeden yolcularıyla beraber imha edilmiştir. Stadyumdaki kalabalık mı, uçaktaki insanlar mı? İki şeyin kıyası rakamlarla ölçülebilir mi; yoksa \"şey\" dediğimiz “şey” insan olunca kriterler değişir mi? Ölümün iyisi var mıdır; hissediş ile adalet kime ve neye göre tartılmalıdır? Peki, bu ihtimallerin ortasında insan, hangi vicdanla ve hangi yasayla bir hükmü kurabilir? Karar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karar-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karar",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Karar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İnsan, yaşamın olağan akışı içinde karşılaşabileceği tehlikeleri öngörmekle bu tehlikelerin sonuçlarını peşinen kabul etmiş sayılabilir mi? Kaçırılan uçağın ağzına kadar dolu bir stadyuma düşürülmesi istenmektedir, uçak düşmeden yolcularıyla beraber imha edilmiştir. Stadyumdaki kalabalık mı, uçaktaki insanlar mı? İki şeyin kıyası rakamlarla ölçülebilir mi; yoksa \"şey\" dediğimiz “şey” insan olunca kriterler değişir mi? Ölümün iyisi var mıdır; hissediş ile adalet kime ve neye göre tartılmalıdır? Peki, bu ihtimallerin ortasında insan, hangi vicdanla ve hangi yasayla bir hükmü kurabilir? Karar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karar-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karar",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Karar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İnsan, yaşamın olağan akışı içinde karşılaşabileceği tehlikeleri öngörmekle bu tehlikelerin sonuçlarını peşinen kabul etmiş sayılabilir mi? Kaçırılan uçağın ağzına kadar dolu bir stadyuma düşürülmesi istenmektedir, uçak düşmeden yolcularıyla beraber imha edilmiştir. Stadyumdaki kalabalık mı, uçaktaki insanlar mı? İki şeyin kıyası rakamlarla ölçülebilir mi; yoksa \"şey\" dediğimiz “şey” insan olunca kriterler değişir mi? Ölümün iyisi var mıdır; hissediş ile adalet kime ve neye göre tartılmalıdır? Peki, bu ihtimallerin ortasında insan, hangi vicdanla ve hangi yasayla bir hükmü kurabilir? Karar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karar-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karar",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Karar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İnsan, yaşamın olağan akışı içinde karşılaşabileceği tehlikeleri öngörmekle bu tehlikelerin sonuçlarını peşinen kabul etmiş sayılabilir mi? Kaçırılan uçağın ağzına kadar dolu bir stadyuma düşürülmesi istenmektedir, uçak düşmeden yolcularıyla beraber imha edilmiştir. Stadyumdaki kalabalık mı, uçaktaki insanlar mı? İki şeyin kıyası rakamlarla ölçülebilir mi; yoksa \"şey\" dediğimiz “şey” insan olunca kriterler değişir mi? Ölümün iyisi var mıdır; hissediş ile adalet kime ve neye göre tartılmalıdır? Peki, bu ihtimallerin ortasında insan, hangi vicdanla ve hangi yasayla bir hükmü kurabilir? Karar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karar-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karar",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Karar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İnsan, yaşamın olağan akışı içinde karşılaşabileceği tehlikeleri öngörmekle bu tehlikelerin sonuçlarını peşinen kabul etmiş sayılabilir mi? Kaçırılan uçağın ağzına kadar dolu bir stadyuma düşürülmesi istenmektedir, uçak düşmeden yolcularıyla beraber imha edilmiştir. Stadyumdaki kalabalık mı, uçaktaki insanlar mı? İki şeyin kıyası rakamlarla ölçülebilir mi; yoksa \"şey\" dediğimiz “şey” insan olunca kriterler değişir mi? Ölümün iyisi var mıdır; hissediş ile adalet kime ve neye göre tartılmalıdır? Peki, bu ihtimallerin ortasında insan, hangi vicdanla ve hangi yasayla bir hükmü kurabilir? Karar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karar-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karar",
+     "fetchedAt": "2026-12-26T15:56:21+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:21+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

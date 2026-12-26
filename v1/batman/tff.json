@@ -1,0 +1,152 @@
+{
+ "schemaVersion": 1,
+ "city": "batman",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:54:56Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Batman Petrol Spor - Orfa Yapı Pendikspor Futbol",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T13:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Batman Şehir Stadı"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318281",
+     "fetchedAt": "2026-12-26T15:54:56+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:56+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Batman Petrol Spor - SMS Grup Sarıyer",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Batman Şehir Stadı"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318304",
+     "fetchedAt": "2026-12-26T15:54:56+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:56+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Batman Petrol Spor - Artı Değer Van Spor FK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-07T00:00:00+03:00",
+   "timeTbd": true,
+   "venue": {
+    "name": "Batman Şehir Stadı"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=318327",
+     "fetchedAt": "2026-12-26T15:54:56+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:56+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "1955 Batman Belediyespor - Asenalar Kadın Futbol SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T14:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "19 Mayıs Sentetik 3 Nolu Saha"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=375012",
+     "fetchedAt": "2026-12-26T15:54:56+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:56+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Asenalar Kadın Futbol SK - Kahramanmaraş Anadolu SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Aydın Konak Semt Sahası"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=375005",
+     "fetchedAt": "2026-12-26T15:54:56+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:56+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

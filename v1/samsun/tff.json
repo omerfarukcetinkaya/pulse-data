@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "city": "samsun",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:56:04Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "Samsun Yabancılar Pazarı SK - Kılıçaslan Yıldızspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T12:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Halim Batur Suni Çim"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374982",
+     "fetchedAt": "2026-12-26T15:56:04+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:04+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "Samsun Yabancılar Pazarı SK - Karabük Gençlerbirliği Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Halim Batur Suni Çim"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374970",
+     "fetchedAt": "2026-12-26T15:56:04+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:56:04+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

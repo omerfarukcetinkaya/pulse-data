@@ -1,0 +1,180 @@
+{
+ "schemaVersion": 1,
+ "city": "eskisehir",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:55:14Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "eskisehir",
+   "title": "Eskişehir Anadolu Spor Faaliyetleri - Kepez Spor Futbol",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Osmangazi Üniversitesi Futbol Sahası"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319621",
+     "fetchedAt": "2026-12-26T15:55:14+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:14+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "eskisehir",
+   "title": "Eskişehirspor Kulübü - Uşak Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Prof. Dr. Fethi Heper Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319638",
+     "fetchedAt": "2026-12-26T15:55:14+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:14+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "eskisehir",
+   "title": "Eskişehirspor Kulübü - Bigaspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Prof. Dr. Fethi Heper Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319639",
+     "fetchedAt": "2026-12-26T15:55:14+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:14+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "eskisehir",
+   "title": "Eskişehir Anadolu Spor Faaliyetleri - Söke 1970 SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Osmangazi Üniversitesi Futbol Sahası"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319653",
+     "fetchedAt": "2026-12-26T15:55:14+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:14+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "eskisehir",
+   "title": "Eskişehirspor Kulübü - 1922 Akşehir SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Prof. Dr. Fethi Heper Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 3. Lig maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=319365",
+     "fetchedAt": "2026-12-26T15:55:14+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:14+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "eskisehir",
+   "title": "Eskişehirspor Kulübü - Faroz Grup Pendik Güven Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Behiç Erkin Spor Kompleksi"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 2. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=374925",
+     "fetchedAt": "2026-12-26T15:55:14+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:14+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

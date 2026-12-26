@@ -1,0 +1,808 @@
+{
+ "schemaVersion": 1,
+ "city": "izmir",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:55Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "TNK | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T22:00:00+03:00",
+   "endsAt": "2027-01-15T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Skaff PSM Alsancak",
+    "lat": 38.438263,
+    "lng": 27.143137
+   },
+   "performers": [],
+   "description": "TNK, 15 Ocak 202 7 akşamı İmge Yapım organizasyonuyla Skaff PSM Alsancak'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/26082026101408-img_2889.png",
+   "priceMin": 550.0,
+   "priceMax": 650.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tnk-skaff-psm-alsancak/12632321",
+     "priceMin": 550.0,
+     "priceMax": 650.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tnk-skaff-psm-alsancak/12632321",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "The Rent | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "endsAt": "2027-01-16T21:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İstinyeArt %100 Performans Arena",
+    "address": "Bahçelerarası Mh Şehit Binbaşı Ali Resmi Tufan Sok. No:3, 35330 Balçova/İzmir",
+    "lat": 38.3994999,
+    "lng": 27.0682872
+   },
+   "performers": [],
+   "description": "Hayatınızın yükünü taşımaktan sıkıldınız mı? Bırakın, başkası taşısın. Hem de sizin bedeninizde! Uzun zamandır evli olan Defne ve Murat'ın evliliği, bitmeyen tartışmalar ve tükenen heyecan arasında sıkışıp kalmıştır. Ta ki Murat, kendi bedenini kiraya vererek bir süreliğine hayatından uzaklaşmasını sağlayan The Rent adlı sıra dışı uygulamayla tanışana kadar... Bu fikir, ikilinin hayatında beklenmedik gelişmelere yol açar. Aşkı, evliliği, sadakati ve kimliği absürt bir mizahla sorgulayan KİRALIK – THE RENT ile başka bir hayatın mümkün olup olmadığını keşfetmeye hazır mısınız? Bir süreliğine…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/06122026202037-the-rent-final-horizontal.jpg",
+   "priceMin": 1650.0,
+   "priceMax": 2300.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-rent-istinyeart-performance-arena-etkinlik-biletleri/14455321",
+     "priceMin": 1650.0,
+     "priceMax": 2300.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/the-rent-istinyeart-performance-arena-etkinlik-biletleri/14455321",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Seda Bağcan Yeni Yıl Konseri | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-18T20:00:00+03:00",
+   "endsAt": "2027-01-18T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmed Adnan Saygun Sanat Merkezi - İzmir",
+    "address": "Mehmet Ali Akman, Mahallesi, Mithatpaşa Cd. No:1087, 35290 Konak/İzmir"
+   },
+   "performers": [],
+   "description": "Bolluk Bereket Mantraları ile 2027’ye Merhaba Yeni bir yıl, yeni niyetler, sonsuz olasılıklar… Uluslararası mantra müziği sanatçısı, besteci ve Amoroso Korolarının kurucusu Seda Bağcan, 2027 yılını bolluk, bereket, sevgi, sağlık ve huzur niyetleriyle karşılamak üzere İzmirli müzikseverlerle buluşuyor. Kadim mantraları çağdaş müzikle harmanlayan sanatçı, farklı kültürlerin spiritüel bilgeliğini müziğin evrensel diliyle buluşturarak dinleyicilerini eşsiz bir içsel yolculuğa davet ediyor. Bu özel gecede Asatoma, Gayatri, Aap Sahaae, Ra Ma Da Sa ve Lakshmi Kubera gibi kadim mantraların yanı sıra…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/07122026130303-seda-bagcan-yeni-yil-konseri-bileti-izmir-adnan-saygun-sanat-merkezi-passo.jpg",
+   "priceMin": 1777.0,
+   "priceMax": 2000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seda-bagcan-yeni-yil-konseri-bileti-izmir-adnan-saygun-sanat-merkezi-passo/14470320",
+     "priceMin": 1777.0,
+     "priceMax": 2000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seda-bagcan-yeni-yil-konseri-bileti-izmir-adnan-saygun-sanat-merkezi-passo/14470320",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Eksi 30 - Büyük Kino Tribute Konseri | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T22:00:00+03:00",
+   "endsAt": "2027-01-23T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Skaff PSM Alsancak",
+    "lat": 38.438263,
+    "lng": 27.143137
+   },
+   "performers": [],
+   "description": "Eksi 30 - Büyük Kino Tribute Konseri, İmge Yapım organizasyonuyla 22 Ocak 2027 Cuma akşamı Skaff PSM Alsancak İzmir'de müzikseverlerle buluşuyor. Konser biletiniz Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/18112026172647-kino_tribute_1920_x_1080_piksel_kino.png",
+   "priceMin": 500.0,
+   "priceMax": 750.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/eksi-30-buyuk-kino-tribute-konseri-skaff-psm-alsancak-izmir/14132320",
+     "priceMin": 500.0,
+     "priceMax": 750.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/eksi-30-buyuk-kino-tribute-konseri-skaff-psm-alsancak-izmir/14132320",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Arctic Monkeys Tribute | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T22:00:00+03:00",
+   "endsAt": "2027-01-23T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Cliff Venue",
+    "address": "Erzene Mah., Fevzi Çakmak Cd. 25-13, 35100 (Büyükpark Karşısı) Bornova/İzmir",
+    "lat": 38.46363,
+    "lng": 27.218102
+   },
+   "performers": [],
+   "description": "Arctic Monkeys Tribute, İmge Yapım organizasyonuyla Cliff Venue İzmir'de müzikseverlerle buluşuyor. Arctic Monkeys Tribute İzmir etkinlik biletiniz Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/21102026114506-artic_monkey.png",
+   "priceMin": 450.0,
+   "priceMax": 800.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/arctic-monkeys-tribute-cliff-venue-izmir/14092319",
+     "priceMin": 450.0,
+     "priceMax": 800.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/arctic-monkeys-tribute-cliff-venue-izmir/14092319",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Bülent Ortaçgil | Kadın Sesi Değmiş Şarkılar | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T22:00:00+03:00",
+   "endsAt": "2027-01-29T23:59:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "SoldOut Performance Hall - İzmir",
+    "address": "Cahar Dudayev mah. Mavibahçe AVM A Blok K: 3 D:40/30 Karşıyaka / İZMİR",
+    "lat": 38.472614,
+    "lng": 27.075173
+   },
+   "performers": [],
+   "description": "Bülent Ortaçgil | Kadın Sesi Değmiş Şarkılar biletleri Passo'da! Bülent Ortaçgil ile birlikte sahne alacaklar sanatçılar; Ceylan Ertem Jehan Barbur",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/10122026103254-bulent.jpg",
+   "priceMin": 999.5,
+   "priceMax": 1499.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bulent-ortacgil-kadin-sesi-degmis-sarkilar-soldout-performance-hall-izmir-biletleri/14524319",
+     "priceMin": 999.5,
+     "priceMax": 1499.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bulent-ortacgil-kadin-sesi-degmis-sarkilar-soldout-performance-hall-izmir-biletleri/14524319",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Yavuz Çetin Tribute by Yavuzcan Çetin | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T22:00:00+03:00",
+   "endsAt": "2027-01-30T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Skaff PSM Alsancak",
+    "lat": 38.438263,
+    "lng": 27.143137
+   },
+   "performers": [],
+   "description": "Yavuz Çetin Tribute by Yavuzcan Çetin, İmge Yapım organizasyonuyla 29 Ocak 2027 Cuma akşamı Skaff PSM Alsancak İzmir'de müzikseverlerle buluşuyor. Yavuz Çetin Tribute İzmir konser biletiniz Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/16112026114902-27102026123946-yavuz_cetin.png",
+   "priceMin": 400.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yavuz-cetin-tribute-by-yavuzcan-cetin-skaff-psm-alsancak-izmir/14098319",
+     "priceMin": 400.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yavuz-cetin-tribute-by-yavuzcan-cetin-skaff-psm-alsancak-izmir/14098319",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Winnie The Pooh | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T13:00:00+03:00",
+   "endsAt": "2027-01-30T13:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Nazım Hikmet Kültür Merkezi - İzmir",
+    "address": "Anafartalar Caddesi No: 20 OS-KA Pasajı 35250 Konak / İzmir"
+   },
+   "performers": [],
+   "description": "Winnie the Pooh Christopher Robin ve Pooh en iyi arkadaşlardır. Pooh, diğer arkadaşlarıyla birlikte Yüz Dönüm Ormanı’nda yaşamaktadır. Christopher Robin onlara her macerada eşlik eder. Bu ormanın diğer sakinleri Tavşan, Eeyore, Piglet ve Baykuş dostluğun en güzel yönlerini bizlere göstermektedir. Balı bitmek üzere olan Pooh ormanda arkadaşlarının yardımıyla en sevdiği yiyeceği bulmak için bir maceraya çıkar ve dostları onun en büyük yardımcısıdır. Birbirine hem çok benzeyen hem de birbirinden bir o kadar farklı dostlar bakalım bu macerada neler yaşayacaklar. Uyarlayan/Yöneten: Mehmet Emir…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/17122026122329-yty.jpeg",
+   "priceMin": 763.0,
+   "priceMax": 763.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/winnie-the-pooh-nazim-hikmet-kultur-merkezi-biletleri/14637319",
+     "priceMin": 763.0,
+     "priceMax": 763.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/winnie-the-pooh-nazim-hikmet-kultur-merkezi-biletleri/14637319",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Winnie The Pooh | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T15:00:00+03:00",
+   "endsAt": "2027-01-30T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Nazım Hikmet Kültür Merkezi - İzmir",
+    "address": "Anafartalar Caddesi No: 20 OS-KA Pasajı 35250 Konak / İzmir"
+   },
+   "performers": [],
+   "description": "Winnie the Pooh Christopher Robin ve Pooh en iyi arkadaşlardır. Pooh, diğer arkadaşlarıyla birlikte Yüz Dönüm Ormanı’nda yaşamaktadır. Christopher Robin onlara her macerada eşlik eder. Bu ormanın diğer sakinleri Tavşan, Eeyore, Piglet ve Baykuş dostluğun en güzel yönlerini bizlere göstermektedir. Balı bitmek üzere olan Pooh ormanda arkadaşlarının yardımıyla en sevdiği yiyeceği bulmak için bir maceraya çıkar ve dostları onun en büyük yardımcısıdır. Birbirine hem çok benzeyen hem de birbirinden bir o kadar farklı dostlar bakalım bu macerada neler yaşayacaklar. Uyarlayan/Yöneten: Mehmet Emir…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/17122026122228-yty.jpeg",
+   "priceMin": 763.0,
+   "priceMax": 763.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/winnie-the-pooh-nazim-hikmet-kultur-merkezi-biletleri/14629320",
+     "priceMin": 763.0,
+     "priceMax": 763.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/winnie-the-pooh-nazim-hikmet-kultur-merkezi-biletleri/14629320",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Aşkım Kapışmak - Tek Hücreliler | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-04T20:30:00+03:00",
+   "endsAt": "2027-02-04T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bostanlı Suat Taşer Tiyatrosu - İzmir",
+    "address": "Bostanlı, Hasan Ali Yücel Blv., 35540 Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Aşkım Kapışmak, yeni gösterisi \"Tek Hücreliler\" ile sahnede! Günümüz erkeklerinin \"prenseslik hallerini\", flört yorgunu kadınları, erkek beyninin bilinmeyen yönlerini, dedikoducu erkekleri, 2030'lu yıllarda ilişkilerin evrileceği boyutları ve travmatik astrologları mizahi bir dille ele alıyor. Üç ay boyunca yalnızca erkeklerle aynı evde yaşayan Aşkım Kapışmak; \"tek hücreliler\" olarak tanımladığı erkek profillerini; \"içimizdeki çocuk\", \"manifestleme\" ve \"para frekansı\" gibi popüler avutucu ritüelleri; toplum psikolojisini ve gelecek öngörülerini müzik, dans ve stand-up ile harmanlayarak…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09122026170045-askim1920.jpg",
+   "priceMin": 1008.0,
+   "priceMax": 1848.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/askim-kapismak-tek-hucreliler-bostanli-suat-taser-tiyatrosu-biletleri/14508320",
+     "priceMin": 1008.0,
+     "priceMax": 1848.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/askim-kapismak-tek-hucreliler-bostanli-suat-taser-tiyatrosu-biletleri/14508320",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "comedy"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Karanlıkta Kumpas | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-16T20:30:00+03:00",
+   "endsAt": "2027-02-16T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İstinyeArt %100 Performans Arena",
+    "address": "Bahçelerarası Mh Şehit Binbaşı Ali Resmi Tufan Sok. No:3, 35330 Balçova/İzmir",
+    "lat": 38.3994999,
+    "lng": 27.0682872
+   },
+   "performers": [],
+   "description": "ŞAFAK SEZER’DEN KAHKAHA DOLU BİR POLİSİYE MACERA! Dışarıda hayatı durduran bir kar fırtınası; içeride ise orta çağ şatolarını andıran izole, lüks bir çiftlik evi… Eğlenceli ve sıra dışı çalışanlar, dişli bir eski eş, hırslı bir ortak, yasak bir aşk ve maskeli esrarengiz bir konuk... Yatırım uzmanı Evren’in 60. yaş günü kutlaması için bir araya gelen altı kişi... İntikam, para ve ihanet kokan bu eğlenceli masada tam mumlar üflenecekken elektrikler aniden kesilir. Evren, sırtına saplanan pasta bıçağıyla yere yığılır! Yollar kapalı, jeneratörün yakıtı bitmek üzere ve katil hâlâ odada! Olay…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/08122026134256-karanlikta_kumpas.jpg",
+   "priceMin": 1400.0,
+   "priceMax": 1960.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/karanlikta-kumpas-istinyeart-performance-arena-etkinlik-biletleri/14488320",
+     "priceMin": 1400.0,
+     "priceMax": 1960.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/karanlikta-kumpas-istinyeart-performance-arena-etkinlik-biletleri/14488320",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Onur Özdemir \"Sakin Tribute\" | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-19T20:30:00+03:00",
+   "endsAt": "2027-02-19T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Skaff PSM Alsancak",
+    "lat": 38.438263,
+    "lng": 27.143137
+   },
+   "performers": [],
+   "description": "Onur Özdemir, “Sakin Tribute” projesiyle İzmir’de müzikseverlerle buluşuyor. Onur Özdemir “Sakin Tribute”, İmge Yapım organizasyonuyla Skaff PSM Alsancak’ta müzikseverlerle buluşuyor. İzmir konser biletiniz Passo’da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11082026182111-img_2892.png",
+   "priceMin": 900.0,
+   "priceMax": 900.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/onur-ozdemir-sakin-tribute-skaff-psm-alsancak/13551319",
+     "priceMin": 900.0,
+     "priceMax": 900.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/onur-ozdemir-sakin-tribute-skaff-psm-alsancak/13551319",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kirli Sepeti | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-20T21:00:00+03:00",
+   "endsAt": "2027-02-20T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "İstinyeArt %100 Performans Arena",
+    "address": "Bahçelerarası Mh Şehit Binbaşı Ali Resmi Tufan Sok. No:3, 35330 Balçova/İzmir",
+    "lat": 38.3994999,
+    "lng": 27.0682872
+   },
+   "performers": [],
+   "description": "Kirli Sepeti Bugüne kadar onlarca filmde, dizide ve skeçte yüzlerce karaktere hayat verdiler. Ama şimdi sahne onların! Kendi hikayelerini anlatacaklar... Üstelik bugüne kadar kimseye anlatmadıkları, en ‘gerzek’ ama bir o kadar gerçek anılarını canlandıracaklar. Kirli sepeti açıldığında kahkahalar havada uçuşacak. Eğer bu sırların döküldüğü anı kaçırmak istemiyorsan, yerini al. Kirli sepeti gerzek hikayelerden uyarlanmıştır. Biletleri Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/24112026135333-1920x1080_kirli_sepeti.jpg",
+   "priceMin": 1650.0,
+   "priceMax": 2000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kirli-sepeti-istinyeart-performance-arena-etkinlik-biletleri/14250319",
+     "priceMin": 1650.0,
+     "priceMax": 2000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kirli-sepeti-istinyeart-performance-arena-etkinlik-biletleri/14250319",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Depeche Mode Party | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-26T22:00:00+03:00",
+   "endsAt": "2027-02-27T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Skaff PSM Alsancak",
+    "lat": 38.438263,
+    "lng": 27.143137
+   },
+   "performers": [],
+   "description": "DEPECHE MODE PARTY İZMİR'DE! Depeche Mode'un karanlık, elektronik ve zamansız müzik dünyasına adanmış özel bir gece müzikseverleri bekliyor! İmge Yapım organizasyonuyla 26 Şubat 2027 Cuma akşamı Skaff PSM Alsancak'ta gerçekleşecek Depeche Mode Party'de synth-pop, new wave ve alternatif müziğin kendine özgü atmosferi gece boyunca hissedilecek. Depeche Mode'un yıllara meydan okuyan müzikal dünyasına eşlik etmek ve özel bir gece yaşamak için yerinizi alın!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09122026084826-28082026143355-13.jpg",
+   "priceMin": 475.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/depeche-mode-party-skaff-psm-alsancak/14506320",
+     "priceMin": 475.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/depeche-mode-party-skaff-psm-alsancak/14506320",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Onurr “Methiyeler” | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-16T22:00:00+03:00",
+   "endsAt": "2027-04-17T00:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Skaff PSM Alsancak",
+    "lat": 38.438263,
+    "lng": 27.143137
+   },
+   "performers": [],
+   "description": "ONURR “METHİYELER” İZMİR'DE! Onurr, “Methiyeler” projesiyle İzmir'de müzikseverlerle buluşuyor. İmge Yapım organizasyonuyla 16 Nisan 2027 Cuma akşamı Skaff PSM Alsancak İzmir'de gerçekleşecek konserde Onurr, kendine özgü müzikal dünyasını ve sahne enerjisini dinleyicileriyle paylaşacak. Pop müziğin farklı renklerini ve canlı performansı bir araya getiren bu özel gecede yerinizi alın!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11082026182842-img_2891.png",
+   "priceMin": 450.0,
+   "priceMax": 750.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/onurr-methiyeler-skaff-psm-alsancak-izmir/14590319",
+     "priceMin": 450.0,
+     "priceMax": 750.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/onurr-methiyeler-skaff-psm-alsancak-izmir/14590319",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Tan Taşçı - TACHO | Bornova",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-26T21:00:00+03:00",
+   "endsAt": "2027-05-26T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Aşık Veysel Açık Hava Tiyatrosu",
+    "address": "Kızılay, Bornova Gençlik ve htSpor Park İçi Yolu, 35030 Bornova/İzmir",
+    "lat": 38.4682665,
+    "lng": 27.2061802
+   },
+   "performers": [],
+   "description": "2027’nin ritmi değişiyor! ☀️🌴 Tan Taşçı’nın yeni albümü, yeni personası ve yepyeni sahne dünyası “TACHO” için geri sayım başladı! Bu özel turne, açılışında İstanbul’un iki yakasını birleştiriyor. 18 Nisan’da Volkswagen Arena’da, 21 Nisan’da Ülker Spor ve Etkinlik Salonu’nda başlayacak TACHO serüveni; Ankara, İzmir ve Antalya ile devam edecek. Yeni bir sound, yeni bir enerji, bambaşka bir atmosfer… 2027 çok farklı olacak!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/25112026155457-ana_gorsel_1920x1080_2.jpg",
+   "priceMin": 1695.0,
+   "priceMax": 10735.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-bornova-asik-veysel-acik-hava-tiyatrosu/14264319",
+     "priceMin": 1695.0,
+     "priceMax": 10735.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-bornova-asik-veysel-acik-hava-tiyatrosu/14264319",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Tan Taşçı - TACHO | Bornova",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-27T21:00:00+03:00",
+   "endsAt": "2027-05-27T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Aşık Veysel Açık Hava Tiyatrosu",
+    "address": "Kızılay, Bornova Gençlik ve htSpor Park İçi Yolu, 35030 Bornova/İzmir",
+    "lat": 38.4682665,
+    "lng": 27.2061802
+   },
+   "performers": [],
+   "description": "2027’nin ritmi değişiyor! ☀️🌴 Tan Taşçı’nın yeni albümü, yeni personası ve yepyeni sahne dünyası “TACHO” için geri sayım başladı! Bu özel turne, açılışında İstanbul’un iki yakasını birleştiriyor. 18 Nisan’da Volkswagen Arena’da, 21 Nisan’da Ülker Spor ve Etkinlik Salonu’nda başlayacak TACHO serüveni; Ankara, İzmir ve Antalya ile devam edecek. Yeni bir sound, yeni bir enerji, bambaşka bir atmosfer… 2027 çok farklı olacak!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/25112026155457-ana_gorsel_1920x1080_2.jpg",
+   "priceMin": 1695.0,
+   "priceMax": 10735.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-bornova-asik-veysel-acik-hava-tiyatrosu/14267319",
+     "priceMin": 1695.0,
+     "priceMax": 10735.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-bornova-asik-veysel-acik-hava-tiyatrosu/14267319",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Blackbriar | İzmir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-10-08T20:00:00+03:00",
+   "endsAt": "2027-10-08T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "SoldOut Performance Hall - İzmir",
+    "address": "Cahar Dudayev mah. Mavibahçe AVM A Blok K: 3 D:40/30 Karşıyaka / İZMİR",
+    "lat": 38.472614,
+    "lng": 27.075173
+   },
+   "performers": [],
+   "description": "Gotik ve senfonik metalin büyüleyici sesi Blackbriar, 8 Ekim 2027’de ilk kez İzmir SoldOut Performance Hall sahnesinde! Hollandalı senfonik ve gotik metal sahnesinin son yıllardaki en dikkat çeken temsilcilerinden Blackbriar, üç şehri kapsayan bir programla ilk Türkiye turnesine çıkacak. 2025’te İstanbul'da verdikleri ve tüm biletleri tükenen kapalı gişe konserin ardından, grubu canlı izleme fırsatı bu kez üç şehre yayılıyor. Ekip, Vera Müzik organizasyonu ve Karnaval medya sponsorluğunda gerçekleşecek turne kapsamında 7 Ekim’de Ankara SoldOut Performance Hall, 8 Ekim’de İzmir SoldOut…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/28112026141929-black_izm.jpg",
+   "priceMin": 1120.0,
+   "priceMax": 1120.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/blackbriar-soldout-performance-hall-biletleri/12234320",
+     "priceMin": 1120.0,
+     "priceMax": 1120.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/blackbriar-soldout-performance-hall-biletleri/12234320",
+     "fetchedAt": "2026-12-19T10:17:55+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:55+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

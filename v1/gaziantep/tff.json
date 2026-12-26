@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "city": "gaziantep",
+ "source": "TFF",
+ "generatedAt": "2026-12-26T12:55:15Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Gazikentspor - Adana İdman Yurdu Spor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Batur Stadı"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 1. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=350173",
+     "fetchedAt": "2026-12-26T15:55:15+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:15+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Gaziantep Safir SK - Genç Ülküm SK",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Batur Stadı"
+   },
+   "performers": [],
+   "description": "TFF Kadınlar 1. Ligi maçı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "TFF",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=350171",
+     "fetchedAt": "2026-12-26T15:55:15+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:55:15+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

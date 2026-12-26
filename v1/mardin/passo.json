@@ -1,0 +1,188 @@
+{
+ "schemaVersion": 1,
+ "city": "mardin",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:03Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Koma Amed | Mardin",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T20:00:00+03:00",
+   "endsAt": "2026-12-19T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yay Grand Otel Konferans Salonu - Mardin",
+    "address": "Diyarbakır Yolu Üzeri 1.Km Artuklu/MARDİN",
+    "lat": 37.3366471,
+    "lng": 40.6938812
+   },
+   "performers": [],
+   "description": "Koma Amed Arista Ajans Organizasyon ile Mardin’de! Koma Amed, 1988 yılında Ankara’da, çoğunluğu Hacettepe Üniversitesi Tıp Fakültesi öğrencilerinden oluşan bir grup genç tarafından kuruldu. Grup ilk albümleri 'Kulîlka Azadî' (1990) ve ikinci albümleri 'Agir û Mirov' (1995) ile geleneksel halk ezgilerini ve kendi bestelerini çağdaş, evrensel bir müzik anlayışıyla sunarak Kürtçe müzik tarihinde birçok ilke imza attı ve büyük ilgiyle karşılandı. Tamamı kendi derlemelerinden oluşan üçüncü albümleri 'Dergûş' (1997) geleneksel Kürt müziğinin yerelden evrensele ulaşması ve dünya müziği…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/16112026120027-koma_amde.png",
+   "priceMin": 1000.0,
+   "priceMax": 3000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/koma-amed-konser-biletleri-mardin-yay-grand-otel-konferans-salonu/13996320",
+     "priceMin": 1000.0,
+     "priceMax": 3000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/koma-amed-konser-biletleri-mardin-yay-grand-otel-konferans-salonu/13996320",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Emir Can İğrek | Mardin",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-27T20:00:00+03:00",
+   "endsAt": "2026-12-27T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Yay Grand Otel Konferans Salonu - Mardin",
+    "address": "Diyarbakır Yolu Üzeri 1.Km Artuklu/MARDİN",
+    "lat": 37.3366471,
+    "lng": 40.6938812
+   },
+   "performers": [],
+   "description": "Emir Can İğrek Arista Ajans Organizasyon ile Mardin’de! Türk müziğinin en güçlü söz yazarlarından ve sahne performanslarıyla dinleyicileri derinden etkileyen Emir Can İğrek, hayranlarıyla buluşuyor! “Geçmiş Geçmişte” , “Kor”, “Ali Cabbar”, “Can Dostum”, “Nalan” ve milyonların kalbine dokunan birçok eşsiz eseriyle Emir Can İğrek, hayranlarına unutulmaz bir gece yaşatacak. Duygusal şarkılar, güçlü bir sahne performansı ve binlerce müzikseverin eşlik edeceği bu özel gecede sen de yerini al. Bileti tükenmeden satın al, bu eşsiz konser deneyimini kaçırma!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/05112026143656-emircan_igrek.jpeg",
+   "priceMin": 1000.0,
+   "priceMax": 3000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/emir-can-igrek-konser-biletleri-mardin-yay-grand-otel-konferans-salonu/13948322",
+     "priceMin": 1000.0,
+     "priceMax": 3000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/emir-can-igrek-konser-biletleri-mardin-yay-grand-otel-konferans-salonu/13948322",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Düş Sokağı Sakinleri | Mardin",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-04T20:00:00+03:00",
+   "endsAt": "2027-02-04T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mardin Artuklu Üniversitesi AKM - Vali Kılıçlar Salonu",
+    "address": "Mardin Artuklu Üniversitesi Yenişehir Yerleşkesi, Diyarbakır Yolu - Yenişehir MERKEZ / Mardin"
+   },
+   "performers": [],
+   "description": "DÜŞ SOKAĞI SAKİNLERİ 25 YIL SONRA GERİ DÖNDÜ! Türk alternatif müziğinin hafızalara kazınan grubu Düş Sokağı Sakinleri, yıllar sonra yeniden sahneye çıkarak dinleyicisiyle buluşuyor. Kendine özgü tarzı ve duygusal şarkılarıyla bir döneme damga vuran grup, unutulmaz bir konser için geri dönüyor. Bayhan Müzik organizasyonuyla gerçekleşecek bu özel konser, 04 Şubat 2027 Perşembe akşamı Mardin Artuklu Üniversitesi AKM - Vali Kılıçlar Salonu'nda müzikseverlerle buluşacak. “Sevdan Bir Ateş”, “Hüzün Kovan Kuşu”, “Veremem Sana Acımı”, “Gayret Et Güzelim” gibi hafızalara kazınan eserleriyle Düş Sokağı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/24112026143445-dss.jpg",
+   "priceMin": 1000.0,
+   "priceMax": 1500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/dus-sokagi-sakinleri-mardin-artuklu-universitesi-akm-vali-kiliclar-salonu/14215320",
+     "priceMin": 1000.0,
+     "priceMax": 1500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/dus-sokagi-sakinleri-mardin-artuklu-universitesi-akm-vali-kiliclar-salonu/14215320",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mardin",
+   "title": "Baba | Mardin",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-12T20:00:00+03:00",
+   "endsAt": "2027-02-12T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mardin Artuklu Üniversitesi AKM - Vali Kılıçlar Salonu",
+    "address": "Mardin Artuklu Üniversitesi Yenişehir Yerleşkesi, Diyarbakır Yolu - Yenişehir MERKEZ / Mardin"
+   },
+   "performers": [],
+   "description": "Baba (Tek perde) Zamanın akışı giderek çözülürken, hafızanın ince çizgileri silikleşti; tanıdık yüzler yabancılaştı; bildik olanın sınırları kayboldu. Gerçek ile hayal, dün ile bugün, baba kız arasındaki bağın içinde eriyip birbirine karıştı. \"Baba\", hatırlamanın ve unutmanın arasında salınan bu yolculuğa dair bir deneyim sunarak zamanın karşısında insan olmanın anlamını yeniden düşündürüyor. 12 yaş ve üzeri seyirciler için uygundur. Orijinal Adı: Le Père Yazan: Florian Zeller Çeviren: Ezgi Coşkun Yöneten: Muharrem Özcan Dekor Tasarımı: Kerem Çetinel Kostüm Tasarımı: Makbule Mercan Hareket…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/06112026131803-babayeni.jpg",
+   "priceMin": 3640.0,
+   "priceMax": 3640.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-mardin-artuklu-universitesi-biletleri/13975319",
+     "priceMin": 3640.0,
+     "priceMax": 3640.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-mardin-artuklu-universitesi-biletleri/13975319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

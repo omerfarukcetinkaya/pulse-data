@@ -1,0 +1,796 @@
+{
+ "schemaVersion": 1,
+ "city": "ankara",
+ "source": "Devlet Opera ve Balesi",
+ "generatedAt": "2026-12-26T12:54:37Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "HEKİMOĞLU",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3377/afis/whatsapp_image_2026-10-30_at_11.25.33.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721678&Signature=3nMZpWLyEFftk5HlmPueVGNbcE4%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/hekimoglu-3377",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "LE NOZZE DI FIGARO ''FİGARO’NUN DÜĞÜNÜ''",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3373/afis/whatsapp_image_2026-09-04_at_13.53.34.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721679&Signature=4k2%2FQRdti1Wpuz2JXWYOITEY9Ak%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/le-nozze-di-figaro-figaronun-dugunu-3373",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "MÜZE KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANADOLU MEDENİYETLERİ MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2245/afis/muze_konserleri.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721679&Signature=zQU6pBRbuDj%2FXIaaTp7Wvuvb2es%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/muze-konseri-2245",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "YENİ YIL KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/538/afis/whatsapp_image_2026-12-03_at_13.38.53.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721680&Signature=6VVZUZOAOhk8hLWhLJfVYyHosZo%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/yeni-yil-konseri-538",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "YENİ YIL KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-04T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO ADA ANA SALON"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/538/afis/whatsapp_image_2026-12-03_at_13.38.53.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721680&Signature=6VVZUZOAOhk8hLWhLJfVYyHosZo%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/yeni-yil-konseri-538",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "MÜZE KONSERİ \"ÇOCUKLAR İÇİN MÜZİK VE OPERA\"",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CUMHURİYET MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2812/afis/cocuklar_icin_muze_konserleri_nisan_2025_yzsz.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721680&Signature=Ypk1t%2FMc4U6oq1jsLDpd0Zw3Y…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/muze-konseri-cocuklar-icin-muzik-ve-opera-2812",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "LE NOZZE DI FIGARO ''FİGARO’NUN DÜĞÜNÜ''",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3373/afis/whatsapp_image_2026-09-04_at_13.53.34.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721679&Signature=4k2%2FQRdti1Wpuz2JXWYOITEY9Ak%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/le-nozze-di-figaro-figaronun-dugunu-3373",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "FREKANS",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3288/afis/frekans_asill_20.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721681&Signature=0jJ4oSP0myAOq%2BNVvCfoqXKqJnU%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/frekans-3288",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "OPERALARDAN/OPERETLERE",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO ADA ANKARA MAVİ SALON"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3435/afis/2_hikaye_-_1080x1920_(4).webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721681&Signature=F8X%2FkaoOqVu4t%2B8LVY3YIc2F3Q0%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/operalardanoperetlere-3435",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ATATÜRK SANAT MERKEZİ ÇANKAYA KIRMIZI SALON"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/114/afis/findikkiran__afis_guncel.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721681&Signature=Bten5PAe9fV5yICYftMKOxjHsN8%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-114",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "CARMEN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-11T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1356/afis/carmen_afis.jpeg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721682&Signature=2e%2FR3kF8vUBytND1dQ%2F08ndGeGs%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/carmen-1356",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "MÜZE KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANADOLU MEDENİYETLERİ MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2245/afis/muze_konserleri.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721679&Signature=zQU6pBRbuDj%2FXIaaTp7Wvuvb2es%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/muze-konseri-2245",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ATATÜRK SANAT MERKEZİ ÇANKAYA KIRMIZI SALON"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/114/afis/findikkiran__afis_guncel.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721681&Signature=Bten5PAe9fV5yICYftMKOxjHsN8%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-114",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "LE NOZZE DI FIGARO ''FİGARO’NUN DÜĞÜNÜ''",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3373/afis/whatsapp_image_2026-09-04_at_13.53.34.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721679&Signature=4k2%2FQRdti1Wpuz2JXWYOITEY9Ak%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/le-nozze-di-figaro-figaronun-dugunu-3373",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "ANATOLIAN SOPRANOS''HER ŞARKI BİR SEVDA''",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO ADA ANKARA MAVİ SALON"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3436/afis/2_hikaye_-_1080x1920_(5).webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721682&Signature=MOw5960r1107WZiboFT5IN8wGgI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/anatolian-sopranosher-sarki-bir-sevda-3436",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ATATÜRK SANAT MERKEZİ ÇANKAYA KIRMIZI SALON"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/114/afis/findikkiran__afis_guncel.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721681&Signature=Bten5PAe9fV5yICYftMKOxjHsN8%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-114",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "ÇOCUKLAR İÇİN MÜZİK VE OPERA",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO ADA ANKARA MAVİ SALON"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2865/afis/2_hikaye_-_1080x1920_(4).webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721682&Signature=vu0nQ4UySW5qf8oB%2FZQ22chpLZw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/cocuklar-icin-muzik-ve-opera-2865",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "DON GIOVANNI (PİYANOLU VERSİYON)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3251/afis/don_gi.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721682&Signature=hXHsI9vw1XcFPTjdhV3JOZ84YD0%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/don-giovanni-piyanolu-versiyon-3251",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "HEKİMOĞLU",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-18T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3377/afis/whatsapp_image_2026-10-30_at_11.25.33.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721678&Signature=3nMZpWLyEFftk5HlmPueVGNbcE4%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/hekimoglu-3377",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "MÜZE KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-19T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CUMHURİYET MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2245/afis/muze_konserleri.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721679&Signature=zQU6pBRbuDj%2FXIaaTp7Wvuvb2es%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/muze-konseri-2245",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "LE NOZZE DI FIGARO ''FİGARO’NUN DÜĞÜNÜ''",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3373/afis/whatsapp_image_2026-09-04_at_13.53.34.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721679&Signature=4k2%2FQRdti1Wpuz2JXWYOITEY9Ak%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/le-nozze-di-figaro-figaronun-dugunu-3373",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ATATÜRK SANAT MERKEZİ ÇANKAYA KIRMIZI SALON"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/114/afis/findikkiran__afis_guncel.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721681&Signature=Bten5PAe9fV5yICYftMKOxjHsN8%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-114",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ATATÜRK SANAT MERKEZİ ÇANKAYA KIRMIZI SALON"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/114/afis/findikkiran__afis_guncel.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721681&Signature=Bten5PAe9fV5yICYftMKOxjHsN8%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-114",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "DON GIOVANNI (PİYANOLU VERSİYON)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3251/afis/don_gi.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721682&Signature=hXHsI9vw1XcFPTjdhV3JOZ84YD0%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/don-giovanni-piyanolu-versiyon-3251",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "BARIŞ ORMANI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T12:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3165/afis/baris_ormani.jpeg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721683&Signature=bgeOPA%2FjKA4e4XSiXF7YzQSVuh4%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/baris-ormani-3165",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "MÜZE KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-26T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANADOLU MEDENİYETLERİ MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2245/afis/muze_konserleri.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721679&Signature=zQU6pBRbuDj%2FXIaaTp7Wvuvb2es%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/muze-konseri-2245",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "ÇOCUKLAR İÇİN MÜZİK VE OPERA",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "CSO ADA ANKARA MAVİ SALON"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2865/afis/2_hikaye_-_1080x1920_(4).webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721682&Signature=vu0nQ4UySW5qf8oB%2FZQ22chpLZw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/cocuklar-icin-muzik-ve-opera-2865",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ankara",
+   "title": "ANADOLU NEFESLİ BEŞLİSİ ''DEL MUNDO''",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "OPERA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3434/afis/whatsapp_image_2026-12-18_at_11.13.42.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798721683&Signature=dPAyfydDfQ6X4iMI3LXaak6obkw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/anadolu-nefesli-beslisi-del-mundo-3434",
+     "fetchedAt": "2026-12-26T15:54:37+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-26T15:54:37+03:00",
+   "categoryHint": "classical"
+  }
+ ]
+}
