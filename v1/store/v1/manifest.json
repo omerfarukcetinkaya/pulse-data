@@ -1,0 +1,6557 @@
+{
+ "schemaVersion": 1,
+ "cities": [
+  {
+   "id": "adana",
+   "names": {
+    "tr": "Adana",
+    "en": "Adana"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 37.0,
+   "lng": 35.3213,
+   "eventCount": 1,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Tüyap",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-24T15:30:05+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-01",
+     "path": "cities/adana/2027-01.cb033563c5b53004.json",
+     "count": 1,
+     "sha": "cb033563c5b53004",
+     "bytes": 670
+    }
+   ],
+   "storeSafe": 1
+  },
+  {
+   "id": "amman",
+   "names": {
+    "tr": "Amman",
+    "en": "Amman"
+   },
+   "country": "JO",
+   "timezone": "Asia/Amman",
+   "currency": "JOD",
+   "lat": 31.9539,
+   "lng": 35.9106,
+   "eventCount": 3,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Jordan Official Calendar",
+     "ok": true,
+     "count": 3,
+     "checkedAt": "2026-12-26T09:58:32+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/amman/2026-12.e78bdc4c74bb72fc.json",
+     "count": 2,
+     "sha": "e78bdc4c74bb72fc",
+     "bytes": 957
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/amman/2027-02.a7946d67a62aa962.json",
+     "count": 1,
+     "sha": "a7946d67a62aa962",
+     "bytes": 526
+    }
+   ],
+   "storeSafe": 3
+  },
+  {
+   "id": "ankara",
+   "names": {
+    "tr": "Ankara",
+    "en": "Ankara"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 39.9208,
+   "lng": 32.8541,
+   "eventCount": 216,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Ve Sahne Panora",
+     "ok": true,
+     "count": 155,
+     "checkedAt": "2026-12-26T09:58:32+03:00"
+    },
+    {
+     "name": "Çankaya Belediyesi",
+     "ok": true,
+     "count": 44,
+     "checkedAt": "2026-12-26T09:58:32+03:00"
+    },
+    {
+     "name": "İktisadi Bağımsızlık Müzesi",
+     "ok": true,
+     "count": 5,
+     "checkedAt": "2026-12-26T09:58:32+03:00"
+    },
+    {
+     "name": "CerModern",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T21:59:25+03:00"
+    },
+    {
+     "name": "Institut français",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T21:59:25+03:00"
+    },
+    {
+     "name": "Bilkent Konser Salonu",
+     "ok": true,
+     "count": 12,
+     "checkedAt": "2026-12-26T09:58:32+03:00"
+    },
+    {
+     "name": "Hacettepe Üniversitesi",
+     "ok": true,
+     "count": 1,
+     "checkedAt": "2026-12-26T09:58:32+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/ankara/2026-12.aad22e76c6339171.json",
+     "count": 60,
+     "sha": "aad22e76c6339171",
+     "bytes": 59434
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/ankara/2027-01.fbbc1f61f63cdf36.json",
+     "count": 143,
+     "sha": "fbbc1f61f63cdf36",
+     "bytes": 155442
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/ankara/2027-02.60d0d594ee096e5c.json",
+     "count": 8,
+     "sha": "60d0d594ee096e5c",
+     "bytes": 7587
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/ankara/2027-03.1b434010988ff232.json",
+     "count": 2,
+     "sha": "1b434010988ff232",
+     "bytes": 1385
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/ankara/2027-04.96ecbdb70be77971.json",
+     "count": 3,
+     "sha": "96ecbdb70be77971",
+     "bytes": 2030
+    }
+   ],
+   "storeSafe": 216
+  },
+  {
+   "id": "antalya",
+   "names": {
+    "tr": "Antalya",
+    "en": "Antalya"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 36.8969,
+   "lng": 30.7133,
+   "eventCount": 12,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Akdeniz Üniversitesi",
+     "ok": true,
+     "count": 2,
+     "checkedAt": "2026-12-26T09:58:33+03:00"
+    },
+    {
+     "name": "Muratpaşa Belediyesi",
+     "ok": true,
+     "count": 10,
+     "checkedAt": "2026-12-26T09:58:33+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/antalya/2026-12.9095eb352284b70c.json",
+     "count": 12,
+     "sha": "9095eb352284b70c",
+     "bytes": 7873
+    }
+   ],
+   "storeSafe": 12
+  },
+  {
+   "id": "atlanta",
+   "names": {
+    "tr": "Atlanta",
+    "en": "Atlanta"
+   },
+   "country": "US",
+   "timezone": "America/New_York",
+   "currency": "USD",
+   "lat": 33.749,
+   "lng": -84.388,
+   "eventCount": 88,
+   "updatedAt": "2026-12-26T06:01:20-05:00",
+   "sources": [
+    {
+     "name": "Atlanta Botanical Garden",
+     "ok": true,
+     "count": 88,
+     "checkedAt": "2026-12-26T01:58:32-05:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/atlanta/2026-12.617d26725c1c5e97.json",
+     "count": 8,
+     "sha": "617d26725c1c5e97",
+     "bytes": 8682
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/atlanta/2027-01.9e99574dd406e0ce.json",
+     "count": 12,
+     "sha": "9e99574dd406e0ce",
+     "bytes": 13460
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/atlanta/2027-02.9777e85abceb9585.json",
+     "count": 18,
+     "sha": "9777e85abceb9585",
+     "bytes": 19537
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/atlanta/2027-03.d98bc624ed4e6634.json",
+     "count": 19,
+     "sha": "d98bc624ed4e6634",
+     "bytes": 20675
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/atlanta/2027-04.0f8de76aa1732d56.json",
+     "count": 25,
+     "sha": "0f8de76aa1732d56",
+     "bytes": 27940
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/atlanta/2027-05.982236bea44276ef.json",
+     "count": 4,
+     "sha": "982236bea44276ef",
+     "bytes": 4572
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/atlanta/2027-06.e81427e3527d55ff.json",
+     "count": 2,
+     "sha": "e81427e3527d55ff",
+     "bytes": 2299
+    }
+   ],
+   "storeSafe": 88
+  },
+  {
+   "id": "barcelona",
+   "names": {
+    "tr": "Barselona",
+    "en": "Barcelona"
+   },
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "currency": "EUR",
+   "lat": 41.3874,
+   "lng": 2.1686,
+   "eventCount": 32,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Guia BCN Musica",
+     "ok": true,
+     "count": 6,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    },
+    {
+     "name": "Guia BCN Espectacles",
+     "ok": true,
+     "count": 6,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    },
+    {
+     "name": "Guia BCN Festes",
+     "ok": true,
+     "count": 4,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    },
+    {
+     "name": "Guia BCN Exposicions",
+     "ok": true,
+     "count": 6,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    },
+    {
+     "name": "Guia BCN Infants",
+     "ok": true,
+     "count": 6,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    },
+    {
+     "name": "Guia BCN Fires",
+     "ok": true,
+     "count": 5,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/barcelona/2026-12.d5ff104f40f177ca.json",
+     "count": 31,
+     "sha": "d5ff104f40f177ca",
+     "bytes": 21025
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/barcelona/2027-01.d548f9739acda60a.json",
+     "count": 1,
+     "sha": "d548f9739acda60a",
+     "bytes": 656
+    }
+   ],
+   "storeSafe": 32
+  },
+  {
+   "id": "belgrade",
+   "names": {
+    "tr": "Belgrad",
+    "en": "Belgrade"
+   },
+   "country": "RS",
+   "timezone": "Europe/Belgrade",
+   "currency": "RSD",
+   "lat": 44.7866,
+   "lng": 20.4489,
+   "eventCount": 127,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Sava Centar",
+     "ok": true,
+     "count": 39,
+     "checkedAt": "2026-12-26T07:58:30+01:00"
+    },
+    {
+     "name": "Narodno pozorište Beograd",
+     "ok": true,
+     "count": 88,
+     "checkedAt": "2026-12-26T07:58:30+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/belgrade/2026-12.a20319c516f2dce5.json",
+     "count": 16,
+     "sha": "a20319c516f2dce5",
+     "bytes": 10254
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/belgrade/2027-01.70c18bcb98bb7815.json",
+     "count": 49,
+     "sha": "70c18bcb98bb7815",
+     "bytes": 31192
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/belgrade/2027-02.c8ce5018dc7b2316.json",
+     "count": 30,
+     "sha": "c8ce5018dc7b2316",
+     "bytes": 18930
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/belgrade/2027-03.efa644bb8b730dab.json",
+     "count": 24,
+     "sha": "efa644bb8b730dab",
+     "bytes": 15201
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/belgrade/2027-04.638b1d62eb8021d6.json",
+     "count": 4,
+     "sha": "638b1d62eb8021d6",
+     "bytes": 2435
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/belgrade/2027-05.9785b7e180e62038.json",
+     "count": 1,
+     "sha": "9785b7e180e62038",
+     "bytes": 670
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/belgrade/2027-06.9a0e327722d82c70.json",
+     "count": 1,
+     "sha": "9a0e327722d82c70",
+     "bytes": 642
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/belgrade/2027-10.f03f09b602a69c8d.json",
+     "count": 2,
+     "sha": "f03f09b602a69c8d",
+     "bytes": 1286
+    }
+   ],
+   "storeSafe": 127
+  },
+  {
+   "id": "bengaluru",
+   "names": {
+    "tr": "Bengaluru",
+    "en": "Bengaluru"
+   },
+   "country": "IN",
+   "timezone": "Asia/Kolkata",
+   "currency": "INR",
+   "lat": 12.9716,
+   "lng": 77.5946,
+   "eventCount": 12,
+   "updatedAt": "2026-12-26T16:31:20+05:30",
+   "sources": [
+    {
+     "name": "Bangalore International Centre",
+     "ok": true,
+     "count": 12,
+     "checkedAt": "2026-12-26T12:28:31+05:30"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-01",
+     "path": "cities/bengaluru/2027-01.6558ff00695fea7a.json",
+     "count": 12,
+     "sha": "6558ff00695fea7a",
+     "bytes": 7393
+    }
+   ],
+   "storeSafe": 12
+  },
+  {
+   "id": "berlin",
+   "names": {
+    "tr": "Berlin",
+    "en": "Berlin"
+   },
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "currency": "EUR",
+   "lat": 52.52,
+   "lng": 13.405,
+   "eventCount": 137,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Staatsoper Berlin",
+     "ok": true,
+     "count": 128,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    },
+    {
+     "name": "Berliner Weihnachtsmärkte",
+     "ok": true,
+     "count": 10,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/berlin/2026-12.9884ea83ce98c087.json",
+     "count": 16,
+     "sha": "9884ea83ce98c087",
+     "bytes": 16846
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/berlin/2027-01.0510b67ec01408d9.json",
+     "count": 36,
+     "sha": "0510b67ec01408d9",
+     "bytes": 28554
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/berlin/2027-02.1bc385854859c9a4.json",
+     "count": 39,
+     "sha": "1bc385854859c9a4",
+     "bytes": 26793
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/berlin/2027-03.0f9a0c525adcf0bd.json",
+     "count": 26,
+     "sha": "0f9a0c525adcf0bd",
+     "bytes": 17916
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/berlin/2027-04.34d3d5c0e0deb2f1.json",
+     "count": 20,
+     "sha": "34d3d5c0e0deb2f1",
+     "bytes": 15719
+    }
+   ],
+   "storeSafe": 137
+  },
+  {
+   "id": "bilbao",
+   "names": {
+    "tr": "Bilbao",
+    "en": "Bilbao"
+   },
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "currency": "EUR",
+   "lat": 43.263,
+   "lng": -2.935,
+   "eventCount": 1188,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Kulturklik",
+     "ok": true,
+     "count": 1208,
+     "checkedAt": "2026-12-26T07:58:30+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/bilbao/2026-12.bbc28c0e0c24c439.json",
+     "count": 272,
+     "sha": "bbc28c0e0c24c439",
+     "bytes": 218943
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/bilbao/2027-01.d97e73692da8882a.json",
+     "count": 318,
+     "sha": "d97e73692da8882a",
+     "bytes": 252207
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/bilbao/2027-02.e6bb3666167cb19f.json",
+     "count": 230,
+     "sha": "e6bb3666167cb19f",
+     "bytes": 180731
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/bilbao/2027-03.6b0092fb530a2723.json",
+     "count": 126,
+     "sha": "6b0092fb530a2723",
+     "bytes": 101232
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/bilbao/2027-04.2e1dc1a8c8dde1aa.json",
+     "count": 127,
+     "sha": "2e1dc1a8c8dde1aa",
+     "bytes": 100543
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/bilbao/2027-05.fd8dff66dadb8b63.json",
+     "count": 60,
+     "sha": "fd8dff66dadb8b63",
+     "bytes": 48331
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/bilbao/2027-06.9f2560003eab9e70.json",
+     "count": 26,
+     "sha": "9f2560003eab9e70",
+     "bytes": 21339
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/bilbao/2027-07.b1ba73594fb88a14.json",
+     "count": 5,
+     "sha": "b1ba73594fb88a14",
+     "bytes": 4164
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/bilbao/2027-09.75489d18e50f8c24.json",
+     "count": 4,
+     "sha": "75489d18e50f8c24",
+     "bytes": 3209
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/bilbao/2027-10.cd13ee0de0aa548c.json",
+     "count": 11,
+     "sha": "cd13ee0de0aa548c",
+     "bytes": 9196
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/bilbao/2027-11.b0a2fc2f0ad756c9.json",
+     "count": 5,
+     "sha": "b0a2fc2f0ad756c9",
+     "bytes": 4027
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/bilbao/2027-12.2727afda231828ae.json",
+     "count": 4,
+     "sha": "2727afda231828ae",
+     "bytes": 3268
+    }
+   ],
+   "storeSafe": 1188
+  },
+  {
+   "id": "bordeaux",
+   "names": {
+    "tr": "Bordeaux",
+    "en": "Bordeaux"
+   },
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "currency": "EUR",
+   "lat": 44.8378,
+   "lng": -0.5792,
+   "eventCount": 3520,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "OpenAgenda",
+     "ok": true,
+     "count": 3788,
+     "checkedAt": "2026-12-26T07:58:31+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/bordeaux/2026-12.24f5ef84c18b56e0.json",
+     "count": 253,
+     "sha": "24f5ef84c18b56e0",
+     "bytes": 272799
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/bordeaux/2027-01.8a89664c12f6216a.json",
+     "count": 941,
+     "sha": "8a89664c12f6216a",
+     "bytes": 975425
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/bordeaux/2027-02.033c57fe832820dc.json",
+     "count": 693,
+     "sha": "033c57fe832820dc",
+     "bytes": 721973
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/bordeaux/2027-03.769218c53450f55a.json",
+     "count": 598,
+     "sha": "769218c53450f55a",
+     "bytes": 616662
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/bordeaux/2027-04.7fd6c1b324fd0481.json",
+     "count": 408,
+     "sha": "7fd6c1b324fd0481",
+     "bytes": 423124
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/bordeaux/2027-05.69efa6847ad6206c.json",
+     "count": 303,
+     "sha": "69efa6847ad6206c",
+     "bytes": 314381
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/bordeaux/2027-06.9ae8b4a83ffa9f06.json",
+     "count": 216,
+     "sha": "9ae8b4a83ffa9f06",
+     "bytes": 222764
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/bordeaux/2027-07.9bad939a23b71501.json",
+     "count": 54,
+     "sha": "9bad939a23b71501",
+     "bytes": 56465
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/bordeaux/2027-08.6e865bda6e7e4fbf.json",
+     "count": 9,
+     "sha": "6e865bda6e7e4fbf",
+     "bytes": 8901
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/bordeaux/2027-09.f563b5f642f81074.json",
+     "count": 15,
+     "sha": "f563b5f642f81074",
+     "bytes": 15303
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/bordeaux/2027-10.af722d190d3dda24.json",
+     "count": 11,
+     "sha": "af722d190d3dda24",
+     "bytes": 11539
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/bordeaux/2027-11.4cacd03c8f95fe9a.json",
+     "count": 11,
+     "sha": "4cacd03c8f95fe9a",
+     "bytes": 10850
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/bordeaux/2027-12.6f4379ffbcc8eddc.json",
+     "count": 6,
+     "sha": "6f4379ffbcc8eddc",
+     "bytes": 5870
+    },
+    {
+     "month": "2028-01",
+     "path": "cities/bordeaux/2028-01.fed1f952cbfe4a54.json",
+     "count": 1,
+     "sha": "fed1f952cbfe4a54",
+     "bytes": 1029
+    },
+    {
+     "month": "2028-02",
+     "path": "cities/bordeaux/2028-02.b600c542c35e0d49.json",
+     "count": 1,
+     "sha": "b600c542c35e0d49",
+     "bytes": 1029
+    }
+   ],
+   "storeSafe": 3520
+  },
+  {
+   "id": "boston",
+   "names": {
+    "tr": "Boston",
+    "en": "Boston"
+   },
+   "country": "US",
+   "timezone": "America/New_York",
+   "currency": "USD",
+   "lat": 42.3601,
+   "lng": -71.0589,
+   "eventCount": 23,
+   "updatedAt": "2026-12-26T06:01:20-05:00",
+   "sources": [
+    {
+     "name": "The Freedom Trail",
+     "ok": true,
+     "count": 23,
+     "checkedAt": "2026-12-26T01:58:32-05:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/boston/2026-12.341f694377216745.json",
+     "count": 18,
+     "sha": "341f694377216745",
+     "bytes": 12076
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/boston/2027-01.f06b2b23084349e4.json",
+     "count": 4,
+     "sha": "f06b2b23084349e4",
+     "bytes": 2852
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/boston/2027-02.0fc53f0f996e68cf.json",
+     "count": 1,
+     "sha": "0fc53f0f996e68cf",
+     "bytes": 730
+    }
+   ],
+   "storeSafe": 23
+  },
+  {
+   "id": "bratislava",
+   "names": {
+    "tr": "Bratislava",
+    "en": "Bratislava"
+   },
+   "country": "SK",
+   "timezone": "Europe/Bratislava",
+   "currency": "EUR",
+   "lat": 48.1486,
+   "lng": 17.1077,
+   "eventCount": 54,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Slovak National Theatre",
+     "ok": true,
+     "count": 10,
+     "checkedAt": "2026-12-26T07:58:28+01:00"
+    },
+    {
+     "name": "Slovak Philharmonic",
+     "ok": true,
+     "count": 44,
+     "checkedAt": "2026-12-26T07:58:28+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/bratislava/2026-12.62fc4d2f7feecf2b.json",
+     "count": 11,
+     "sha": "62fc4d2f7feecf2b",
+     "bytes": 7857
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/bratislava/2027-01.59738aedbe1b5959.json",
+     "count": 9,
+     "sha": "59738aedbe1b5959",
+     "bytes": 5850
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/bratislava/2027-02.864a6660b2e6c550.json",
+     "count": 8,
+     "sha": "864a6660b2e6c550",
+     "bytes": 5249
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/bratislava/2027-03.275c407b57bef49f.json",
+     "count": 9,
+     "sha": "275c407b57bef49f",
+     "bytes": 5765
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/bratislava/2027-04.82e10af23de4a7c0.json",
+     "count": 15,
+     "sha": "82e10af23de4a7c0",
+     "bytes": 9634
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/bratislava/2027-05.6065e82b0b057b8a.json",
+     "count": 2,
+     "sha": "6065e82b0b057b8a",
+     "bytes": 1294
+    }
+   ],
+   "storeSafe": 54
+  },
+  {
+   "id": "brisbane",
+   "names": {
+    "tr": "Brisbane",
+    "en": "Brisbane"
+   },
+   "country": "AU",
+   "timezone": "Australia/Brisbane",
+   "currency": "AUD",
+   "lat": -27.4698,
+   "lng": 153.0251,
+   "eventCount": 2771,
+   "updatedAt": "2026-12-26T21:01:20+10:00",
+   "sources": [
+    {
+     "name": "Brisbane City Council",
+     "ok": true,
+     "count": 3282,
+     "checkedAt": "2026-12-26T16:58:31+10:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/brisbane/2026-12.e0719557191b5000.json",
+     "count": 142,
+     "sha": "e0719557191b5000",
+     "bytes": 174439
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/brisbane/2027-01.cc3e0fccc6e0a9d4.json",
+     "count": 1225,
+     "sha": "cc3e0fccc6e0a9d4",
+     "bytes": 1428922
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/brisbane/2027-02.b0fe6e05696ae6ad.json",
+     "count": 312,
+     "sha": "b0fe6e05696ae6ad",
+     "bytes": 418326
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/brisbane/2027-03.8ffb9f54dc73bc08.json",
+     "count": 252,
+     "sha": "8ffb9f54dc73bc08",
+     "bytes": 340815
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/brisbane/2027-04.dccae9f88b5da55d.json",
+     "count": 117,
+     "sha": "dccae9f88b5da55d",
+     "bytes": 164968
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/brisbane/2027-05.bee4ad93e3c653e8.json",
+     "count": 102,
+     "sha": "bee4ad93e3c653e8",
+     "bytes": 145149
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/brisbane/2027-06.8da2778a94eb7fe5.json",
+     "count": 90,
+     "sha": "8da2778a94eb7fe5",
+     "bytes": 129739
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/brisbane/2027-07.4119d5b711a42b34.json",
+     "count": 74,
+     "sha": "4119d5b711a42b34",
+     "bytes": 108203
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/brisbane/2027-08.b77226354d1f71d2.json",
+     "count": 56,
+     "sha": "b77226354d1f71d2",
+     "bytes": 83686
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/brisbane/2027-09.6a193f4ff941bc13.json",
+     "count": 69,
+     "sha": "6a193f4ff941bc13",
+     "bytes": 100810
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/brisbane/2027-10.8f07a6f176693601.json",
+     "count": 58,
+     "sha": "8f07a6f176693601",
+     "bytes": 86321
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/brisbane/2027-11.8a006c2ea2ea57ac.json",
+     "count": 72,
+     "sha": "8a006c2ea2ea57ac",
+     "bytes": 104111
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/brisbane/2027-12.e3763561b167bb95.json",
+     "count": 48,
+     "sha": "e3763561b167bb95",
+     "bytes": 71335
+    },
+    {
+     "month": "2028-01",
+     "path": "cities/brisbane/2028-01.0b6ca50f5c7ad50b.json",
+     "count": 15,
+     "sha": "0b6ca50f5c7ad50b",
+     "bytes": 19516
+    },
+    {
+     "month": "2028-02",
+     "path": "cities/brisbane/2028-02.ffcafdb9d29b6dac.json",
+     "count": 12,
+     "sha": "ffcafdb9d29b6dac",
+     "bytes": 15626
+    },
+    {
+     "month": "2028-03",
+     "path": "cities/brisbane/2028-03.425f357a6e0c8c2d.json",
+     "count": 12,
+     "sha": "425f357a6e0c8c2d",
+     "bytes": 15626
+    },
+    {
+     "month": "2028-04",
+     "path": "cities/brisbane/2028-04.d9e4edca23bb9065.json",
+     "count": 15,
+     "sha": "d9e4edca23bb9065",
+     "bytes": 19516
+    },
+    {
+     "month": "2028-05",
+     "path": "cities/brisbane/2028-05.76bc05dc8a2a1b22.json",
+     "count": 12,
+     "sha": "76bc05dc8a2a1b22",
+     "bytes": 15626
+    },
+    {
+     "month": "2028-06",
+     "path": "cities/brisbane/2028-06.ee920ccf3a531842.json",
+     "count": 12,
+     "sha": "ee920ccf3a531842",
+     "bytes": 15626
+    },
+    {
+     "month": "2028-07",
+     "path": "cities/brisbane/2028-07.fd925a4489de7e88.json",
+     "count": 15,
+     "sha": "fd925a4489de7e88",
+     "bytes": 19516
+    },
+    {
+     "month": "2028-08",
+     "path": "cities/brisbane/2028-08.0ac53c500e378a16.json",
+     "count": 12,
+     "sha": "0ac53c500e378a16",
+     "bytes": 15626
+    },
+    {
+     "month": "2028-09",
+     "path": "cities/brisbane/2028-09.112856d3bd5a0d76.json",
+     "count": 13,
+     "sha": "112856d3bd5a0d76",
+     "bytes": 16984
+    },
+    {
+     "month": "2028-10",
+     "path": "cities/brisbane/2028-10.22bbc7e2e9fb67c3.json",
+     "count": 14,
+     "sha": "22bbc7e2e9fb67c3",
+     "bytes": 18158
+    },
+    {
+     "month": "2028-11",
+     "path": "cities/brisbane/2028-11.03d240b5c6c5b544.json",
+     "count": 12,
+     "sha": "03d240b5c6c5b544",
+     "bytes": 15626
+    },
+    {
+     "month": "2028-12",
+     "path": "cities/brisbane/2028-12.cd22f5d9cc370e1f.json",
+     "count": 10,
+     "sha": "cd22f5d9cc370e1f",
+     "bytes": 12917
+    }
+   ],
+   "storeSafe": 2771
+  },
+  {
+   "id": "brno",
+   "names": {
+    "tr": "Brno",
+    "en": "Brno"
+   },
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "currency": "CZK",
+   "lat": 49.1951,
+   "lng": 16.6068,
+   "eventCount": 299,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Národní divadlo Brno",
+     "ok": true,
+     "count": 13,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    },
+    {
+     "name": "Filharmonie Brno",
+     "ok": true,
+     "count": 12,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    },
+    {
+     "name": "GO TO BRNO",
+     "ok": true,
+     "count": 276,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/brno/2026-12.b7467f71009e81c4.json",
+     "count": 76,
+     "sha": "b7467f71009e81c4",
+     "bytes": 92831
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/brno/2027-01.07d518153de0e7d6.json",
+     "count": 101,
+     "sha": "07d518153de0e7d6",
+     "bytes": 137613
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/brno/2027-02.9f35e8b315979dc3.json",
+     "count": 52,
+     "sha": "9f35e8b315979dc3",
+     "bytes": 74564
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/brno/2027-03.a7ad13d401b3ef67.json",
+     "count": 24,
+     "sha": "a7ad13d401b3ef67",
+     "bytes": 35500
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/brno/2027-04.2bb6376e2afdd751.json",
+     "count": 18,
+     "sha": "2bb6376e2afdd751",
+     "bytes": 27546
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/brno/2027-05.8017837ae27bb8fd.json",
+     "count": 14,
+     "sha": "8017837ae27bb8fd",
+     "bytes": 21159
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/brno/2027-06.f4056a332593332d.json",
+     "count": 8,
+     "sha": "f4056a332593332d",
+     "bytes": 12447
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/brno/2027-08.3bd483e07b21e7e5.json",
+     "count": 2,
+     "sha": "3bd483e07b21e7e5",
+     "bytes": 2701
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/brno/2027-12.31e04e4721ef6290.json",
+     "count": 3,
+     "sha": "31e04e4721ef6290",
+     "bytes": 4467
+    },
+    {
+     "month": "2028-02",
+     "path": "cities/brno/2028-02.69ae6d11f99db628.json",
+     "count": 1,
+     "sha": "69ae6d11f99db628",
+     "bytes": 1067
+    }
+   ],
+   "storeSafe": 299
+  },
+  {
+   "id": "budapest",
+   "names": {
+    "tr": "Budapeşte",
+    "en": "Budapest"
+   },
+   "country": "HU",
+   "timezone": "Europe/Budapest",
+   "currency": "HUF",
+   "lat": 47.4979,
+   "lng": 19.0402,
+   "eventCount": 15,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Hungarian State Opera",
+     "ok": true,
+     "count": 15,
+     "checkedAt": "2026-12-26T07:58:32+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/budapest/2026-12.abafb0f862a7906a.json",
+     "count": 15,
+     "sha": "abafb0f862a7906a",
+     "bytes": 8258
+    }
+   ],
+   "storeSafe": 15
+  },
+  {
+   "id": "bursa",
+   "names": {
+    "tr": "Bursa",
+    "en": "Bursa"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 40.1885,
+   "lng": 29.061,
+   "eventCount": 41,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Bursa Büyükşehir Belediyesi",
+     "ok": true,
+     "count": 15,
+     "checkedAt": "2026-12-26T09:58:33+03:00"
+    },
+    {
+     "name": "Nilüfer Belediyesi",
+     "ok": true,
+     "count": 4,
+     "checkedAt": "2026-12-26T09:58:33+03:00"
+    },
+    {
+     "name": "Osmangazi Belediyesi",
+     "ok": true,
+     "count": 3,
+     "checkedAt": "2026-12-26T09:58:33+03:00"
+    },
+    {
+     "name": "Tüyap",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-24T15:30:04+03:00"
+    },
+    {
+     "name": "Merinos AKKM",
+     "ok": true,
+     "count": 15,
+     "checkedAt": "2026-12-26T09:58:33+03:00"
+    },
+    {
+     "name": "Yıldırım Belediyesi",
+     "ok": true,
+     "count": 3,
+     "checkedAt": "2026-12-26T09:58:33+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/bursa/2026-12.eb1cb509186ac09e.json",
+     "count": 22,
+     "sha": "eb1cb509186ac09e",
+     "bytes": 14166
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/bursa/2027-01.0a97702aa23b21cc.json",
+     "count": 12,
+     "sha": "0a97702aa23b21cc",
+     "bytes": 8116
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/bursa/2027-02.765fdc977aeba11e.json",
+     "count": 4,
+     "sha": "765fdc977aeba11e",
+     "bytes": 2810
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/bursa/2027-04.0da1072550af0440.json",
+     "count": 2,
+     "sha": "0da1072550af0440",
+     "bytes": 1334
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/bursa/2027-12.7eeadd5e81823e69.json",
+     "count": 1,
+     "sha": "7eeadd5e81823e69",
+     "bytes": 742
+    }
+   ],
+   "storeSafe": 41
+  },
+  {
+   "id": "cairo",
+   "names": {
+    "tr": "Kahire",
+    "en": "Cairo"
+   },
+   "country": "EG",
+   "timezone": "Africa/Cairo",
+   "currency": "EGP",
+   "lat": 30.0444,
+   "lng": 31.2357,
+   "eventCount": 15,
+   "updatedAt": "2026-12-26T13:01:20+02:00",
+   "sources": [
+    {
+     "name": "Cairo Opera House",
+     "ok": true,
+     "count": 15,
+     "checkedAt": "2026-12-26T08:58:30+02:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/cairo/2026-12.7b17342033a6d2ea.json",
+     "count": 15,
+     "sha": "7b17342033a6d2ea",
+     "bytes": 9328
+    }
+   ],
+   "storeSafe": 15
+  },
+  {
+   "id": "cape-town",
+   "names": {
+    "tr": "Cape Town",
+    "en": "Cape Town"
+   },
+   "country": "ZA",
+   "timezone": "Africa/Johannesburg",
+   "currency": "ZAR",
+   "lat": -33.9249,
+   "lng": 18.4241,
+   "eventCount": 17,
+   "updatedAt": "2026-12-26T13:01:20+02:00",
+   "sources": [
+    {
+     "name": "Artscape",
+     "ok": true,
+     "count": 34,
+     "checkedAt": "2026-12-26T08:58:33+02:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/cape-town/2026-12.aef0b73168277771.json",
+     "count": 2,
+     "sha": "aef0b73168277771",
+     "bytes": 1575
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/cape-town/2027-02.32e64e03c2c88e73.json",
+     "count": 9,
+     "sha": "32e64e03c2c88e73",
+     "bytes": 7045
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/cape-town/2027-03.7ddafb8e1abb538b.json",
+     "count": 2,
+     "sha": "7ddafb8e1abb538b",
+     "bytes": 1615
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/cape-town/2027-05.6a0599f5bb9d447b.json",
+     "count": 1,
+     "sha": "6a0599f5bb9d447b",
+     "bytes": 818
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/cape-town/2027-06.31c70c480e00d28a.json",
+     "count": 2,
+     "sha": "31c70c480e00d28a",
+     "bytes": 1663
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/cape-town/2027-12.a796aab9b528194d.json",
+     "count": 1,
+     "sha": "a796aab9b528194d",
+     "bytes": 795
+    }
+   ],
+   "storeSafe": 17
+  },
+  {
+   "id": "cluj-napoca",
+   "names": {
+    "tr": "Cluj-Napoca",
+    "en": "Cluj-Napoca"
+   },
+   "country": "RO",
+   "timezone": "Europe/Bucharest",
+   "currency": "RON",
+   "lat": 46.7712,
+   "lng": 23.6236,
+   "eventCount": 6,
+   "updatedAt": "2026-12-26T13:01:20+02:00",
+   "sources": [
+    {
+     "name": "Filarmonica Transilvania",
+     "ok": true,
+     "count": 6,
+     "checkedAt": "2026-12-26T08:58:28+02:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/cluj-napoca/2026-12.dd8300cf10755189.json",
+     "count": 2,
+     "sha": "dd8300cf10755189",
+     "bytes": 1569
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/cluj-napoca/2027-01.a9ea1725ce4a381b.json",
+     "count": 4,
+     "sha": "a9ea1725ce4a381b",
+     "bytes": 3130
+    }
+   ],
+   "storeSafe": 6
+  },
+  {
+   "id": "cologne",
+   "names": {
+    "tr": "Köln",
+    "en": "Cologne"
+   },
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "currency": "EUR",
+   "lat": 50.9375,
+   "lng": 6.9603,
+   "eventCount": 229,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Stadt Köln Veranstaltungen",
+     "ok": true,
+     "count": 230,
+     "checkedAt": "2026-12-26T07:58:30+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/cologne/2026-12.dfc7bc0f925f85db.json",
+     "count": 7,
+     "sha": "dfc7bc0f925f85db",
+     "bytes": 6024
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/cologne/2027-01.04d3ea12f2e67338.json",
+     "count": 133,
+     "sha": "04d3ea12f2e67338",
+     "bytes": 115431
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/cologne/2027-02.b7f449794238184f.json",
+     "count": 56,
+     "sha": "b7f449794238184f",
+     "bytes": 48509
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/cologne/2027-03.717cb60aaa757206.json",
+     "count": 13,
+     "sha": "717cb60aaa757206",
+     "bytes": 11438
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/cologne/2027-04.fd91e6df7e067d04.json",
+     "count": 6,
+     "sha": "fd91e6df7e067d04",
+     "bytes": 5185
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/cologne/2027-05.78deb523c5502335.json",
+     "count": 6,
+     "sha": "78deb523c5502335",
+     "bytes": 5008
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/cologne/2027-06.f17ab680ba874e45.json",
+     "count": 5,
+     "sha": "f17ab680ba874e45",
+     "bytes": 4368
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/cologne/2027-07.167b615d58873c70.json",
+     "count": 1,
+     "sha": "167b615d58873c70",
+     "bytes": 809
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/cologne/2027-10.357f34d2e35b9a79.json",
+     "count": 2,
+     "sha": "357f34d2e35b9a79",
+     "bytes": 1711
+    }
+   ],
+   "storeSafe": 229
+  },
+  {
+   "id": "delhi",
+   "names": {
+    "tr": "Delhi",
+    "en": "Delhi"
+   },
+   "country": "IN",
+   "timezone": "Asia/Kolkata",
+   "currency": "INR",
+   "lat": 28.6139,
+   "lng": 77.209,
+   "eventCount": 4,
+   "updatedAt": "2026-12-26T16:31:20+05:30",
+   "sources": [
+    {
+     "name": "India Habitat Centre",
+     "ok": true,
+     "count": 8,
+     "checkedAt": "2026-12-26T12:28:28+05:30"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/delhi/2026-12.14115acbf6f12a22.json",
+     "count": 4,
+     "sha": "14115acbf6f12a22",
+     "bytes": 2880
+    }
+   ],
+   "storeSafe": 4
+  },
+  {
+   "id": "denizli",
+   "names": {
+    "tr": "Denizli",
+    "en": "Denizli"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 37.7765,
+   "lng": 29.0864,
+   "eventCount": 5,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Pamukkale Üniversitesi",
+     "ok": true,
+     "count": 4,
+     "checkedAt": "2026-12-26T09:58:30+03:00"
+    },
+    {
+     "name": "Tüyap",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-24T15:30:13+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/denizli/2026-12.c8407e5894f9121e.json",
+     "count": 1,
+     "sha": "c8407e5894f9121e",
+     "bytes": 534
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/denizli/2027-03.77431a57ab4c3fc4.json",
+     "count": 1,
+     "sha": "77431a57ab4c3fc4",
+     "bytes": 546
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/denizli/2027-05.6e240138259ab2dc.json",
+     "count": 2,
+     "sha": "6e240138259ab2dc",
+     "bytes": 1100
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/denizli/2027-10.8b335e0d567e6cfc.json",
+     "count": 1,
+     "sha": "8b335e0d567e6cfc",
+     "bytes": 644
+    }
+   ],
+   "storeSafe": 5
+  },
+  {
+   "id": "denver",
+   "names": {
+    "tr": "Denver",
+    "en": "Denver"
+   },
+   "country": "US",
+   "timezone": "America/Denver",
+   "currency": "USD",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "eventCount": 19,
+   "updatedAt": "2026-12-26T04:01:20-07:00",
+   "sources": [
+    {
+     "name": "Denver Center for the Performing Arts",
+     "ok": true,
+     "count": 21,
+     "checkedAt": "2026-12-25T23:58:32-07:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/denver/2026-12.fbfedee4bf1df019.json",
+     "count": 4,
+     "sha": "fbfedee4bf1df019",
+     "bytes": 4606
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/denver/2027-01.a86694da6900fe21.json",
+     "count": 2,
+     "sha": "a86694da6900fe21",
+     "bytes": 2346
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/denver/2027-02.3197e024b107ce4c.json",
+     "count": 2,
+     "sha": "3197e024b107ce4c",
+     "bytes": 2459
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/denver/2027-03.35e15ecc1672c2ba.json",
+     "count": 2,
+     "sha": "35e15ecc1672c2ba",
+     "bytes": 2169
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/denver/2027-04.301cb05eeec1f3d2.json",
+     "count": 5,
+     "sha": "301cb05eeec1f3d2",
+     "bytes": 5830
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/denver/2027-05.baf41485bd9d816c.json",
+     "count": 2,
+     "sha": "baf41485bd9d816c",
+     "bytes": 2255
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/denver/2027-08.3053cee7391f5a00.json",
+     "count": 1,
+     "sha": "3053cee7391f5a00",
+     "bytes": 1160
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/denver/2027-09.5862af5066fc18ff.json",
+     "count": 1,
+     "sha": "5862af5066fc18ff",
+     "bytes": 1133
+    }
+   ],
+   "storeSafe": 19
+  },
+  {
+   "id": "diyarbakir",
+   "names": {
+    "tr": "Diyarbakır",
+    "en": "Diyarbakir"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 37.9144,
+   "lng": 40.2306,
+   "eventCount": 2,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Diyarbakır Büyükşehir Belediyesi",
+     "ok": true,
+     "count": 1,
+     "checkedAt": "2026-12-26T09:58:33+03:00"
+    },
+    {
+     "name": "Tüyap",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-24T15:30:05+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/diyarbakir/2026-12.5bb82cead2e3ac1e.json",
+     "count": 1,
+     "sha": "5bb82cead2e3ac1e",
+     "bytes": 607
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/diyarbakir/2027-09.4fd508a3f5b6a4aa.json",
+     "count": 1,
+     "sha": "4fd508a3f5b6a4aa",
+     "bytes": 697
+    }
+   ],
+   "storeSafe": 2
+  },
+  {
+   "id": "eskisehir",
+   "names": {
+    "tr": "Eskişehir",
+    "en": "Eskisehir"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 39.7767,
+   "lng": 30.5206,
+   "eventCount": 77,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Anadolu Üniversitesi",
+     "ok": true,
+     "count": 75,
+     "checkedAt": "2026-12-26T09:58:30+03:00"
+    },
+    {
+     "name": "Tüyap",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-24T15:30:13+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/eskisehir/2026-12.43cbf5eeed8824ae.json",
+     "count": 19,
+     "sha": "43cbf5eeed8824ae",
+     "bytes": 11965
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/eskisehir/2027-01.d5ad28d320401b4b.json",
+     "count": 9,
+     "sha": "d5ad28d320401b4b",
+     "bytes": 5771
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/eskisehir/2027-02.e1ad0fff344f979c.json",
+     "count": 3,
+     "sha": "e1ad0fff344f979c",
+     "bytes": 2235
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/eskisehir/2027-03.a1059e14c5be129b.json",
+     "count": 7,
+     "sha": "a1059e14c5be129b",
+     "bytes": 4378
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/eskisehir/2027-04.f799a8721ae4a766.json",
+     "count": 16,
+     "sha": "f799a8721ae4a766",
+     "bytes": 10208
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/eskisehir/2027-05.91f2da74d4305c99.json",
+     "count": 14,
+     "sha": "91f2da74d4305c99",
+     "bytes": 8762
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/eskisehir/2027-06.fe26c30bb6a767e7.json",
+     "count": 6,
+     "sha": "fe26c30bb6a767e7",
+     "bytes": 3876
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/eskisehir/2027-07.981e95e2e530abd7.json",
+     "count": 1,
+     "sha": "981e95e2e530abd7",
+     "bytes": 707
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/eskisehir/2027-09.e37b1f659c6cbecf.json",
+     "count": 1,
+     "sha": "e37b1f659c6cbecf",
+     "bytes": 719
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/eskisehir/2027-10.3121aeb119acb09b.json",
+     "count": 1,
+     "sha": "3121aeb119acb09b",
+     "bytes": 745
+    }
+   ],
+   "storeSafe": 77
+  },
+  {
+   "id": "fukuoka",
+   "names": {
+    "tr": "Fukuoka",
+    "en": "Fukuoka"
+   },
+   "country": "JP",
+   "timezone": "Asia/Tokyo",
+   "currency": "JPY",
+   "lat": 33.5904,
+   "lng": 130.4017,
+   "eventCount": 14,
+   "updatedAt": "2026-12-26T20:01:20+09:00",
+   "sources": [
+    {
+     "name": "Hakataza",
+     "ok": true,
+     "count": 14,
+     "checkedAt": "2026-12-26T15:58:33+09:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/fukuoka/2026-12.9e4977033bf76136.json",
+     "count": 1,
+     "sha": "9e4977033bf76136",
+     "bytes": 706
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/fukuoka/2027-01.d00cf692c30d5629.json",
+     "count": 2,
+     "sha": "d00cf692c30d5629",
+     "bytes": 1330
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/fukuoka/2027-02.83f2f88c92c3dfed.json",
+     "count": 1,
+     "sha": "83f2f88c92c3dfed",
+     "bytes": 719
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/fukuoka/2027-03.6746e568b9026169.json",
+     "count": 2,
+     "sha": "6746e568b9026169",
+     "bytes": 1298
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/fukuoka/2027-04.2e428590202f858a.json",
+     "count": 2,
+     "sha": "2e428590202f858a",
+     "bytes": 1353
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/fukuoka/2027-05.461498beb8d98d62.json",
+     "count": 5,
+     "sha": "461498beb8d98d62",
+     "bytes": 3209
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/fukuoka/2027-06.c75415460d83a053.json",
+     "count": 1,
+     "sha": "c75415460d83a053",
+     "bytes": 689
+    }
+   ],
+   "storeSafe": 14
+  },
+  {
+   "id": "gaziantep",
+   "names": {
+    "tr": "Gaziantep",
+    "en": "Gaziantep"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 37.0662,
+   "lng": 37.3833,
+   "eventCount": 2,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Gaziantep Kültür Sanat",
+     "ok": true,
+     "count": 2,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/gaziantep/2026-12.9da7ee39feac8bb6.json",
+     "count": 2,
+     "sha": "9da7ee39feac8bb6",
+     "bytes": 1513
+    }
+   ],
+   "storeSafe": 2
+  },
+  {
+   "id": "gdansk",
+   "names": {
+    "tr": "Gdansk",
+    "en": "Gdańsk"
+   },
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "currency": "PLN",
+   "lat": 54.352,
+   "lng": 18.6466,
+   "eventCount": 1,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Opera Bałtycka",
+     "ok": true,
+     "count": 1,
+     "checkedAt": "2026-12-26T07:58:30+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/gdansk/2026-12.3eeab8dbcef3cfbb.json",
+     "count": 1,
+     "sha": "3eeab8dbcef3cfbb",
+     "bytes": 610
+    }
+   ],
+   "storeSafe": 1
+  },
+  {
+   "id": "geneva",
+   "names": {
+    "tr": "Cenevre",
+    "en": "Geneva"
+   },
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "currency": "CHF",
+   "lat": 46.2044,
+   "lng": 6.1432,
+   "eventCount": 2194,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "OpenAgenda",
+     "ok": true,
+     "count": 2262,
+     "checkedAt": "2026-12-26T07:58:32+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/geneva/2026-12.a2ee31264a4e5c26.json",
+     "count": 69,
+     "sha": "a2ee31264a4e5c26",
+     "bytes": 75002
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/geneva/2027-01.636c2c4eea1a5c1b.json",
+     "count": 502,
+     "sha": "636c2c4eea1a5c1b",
+     "bytes": 534140
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/geneva/2027-02.28cdcde98110ab83.json",
+     "count": 376,
+     "sha": "28cdcde98110ab83",
+     "bytes": 403770
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/geneva/2027-03.44cbbfd1ac2b8bf2.json",
+     "count": 437,
+     "sha": "44cbbfd1ac2b8bf2",
+     "bytes": 471108
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/geneva/2027-04.6d2b9c8c748de43f.json",
+     "count": 263,
+     "sha": "6d2b9c8c748de43f",
+     "bytes": 277967
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/geneva/2027-05.66211ae36df1bea7.json",
+     "count": 251,
+     "sha": "66211ae36df1bea7",
+     "bytes": 265618
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/geneva/2027-06.3891abbd5213dbd6.json",
+     "count": 151,
+     "sha": "3891abbd5213dbd6",
+     "bytes": 158209
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/geneva/2027-07.43abefa84c31a2a2.json",
+     "count": 32,
+     "sha": "43abefa84c31a2a2",
+     "bytes": 33113
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/geneva/2027-08.75497daaadc1caa6.json",
+     "count": 32,
+     "sha": "75497daaadc1caa6",
+     "bytes": 32928
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/geneva/2027-09.d03bc6c3b1361a9c.json",
+     "count": 48,
+     "sha": "d03bc6c3b1361a9c",
+     "bytes": 49365
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/geneva/2027-10.841d5272daa7d7b2.json",
+     "count": 13,
+     "sha": "841d5272daa7d7b2",
+     "bytes": 13707
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/geneva/2027-11.0b94c7acd7363fc9.json",
+     "count": 15,
+     "sha": "0b94c7acd7363fc9",
+     "bytes": 15730
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/geneva/2027-12.c5130e6aba2a7840.json",
+     "count": 5,
+     "sha": "c5130e6aba2a7840",
+     "bytes": 5189
+    }
+   ],
+   "storeSafe": 2194
+  },
+  {
+   "id": "helsinki",
+   "names": {
+    "tr": "Helsinki",
+    "en": "Helsinki"
+   },
+   "country": "FI",
+   "timezone": "Europe/Helsinki",
+   "currency": "EUR",
+   "lat": 60.1699,
+   "lng": 24.9384,
+   "eventCount": 5582,
+   "updatedAt": "2026-12-26T13:01:20+02:00",
+   "sources": [
+    {
+     "name": "Helsinki Linked Events",
+     "ok": true,
+     "count": 5803,
+     "checkedAt": "2026-12-26T08:58:33+02:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/helsinki/2026-12.f1e0ae38c91c7bc6.json",
+     "count": 284,
+     "sha": "f1e0ae38c91c7bc6",
+     "bytes": 268163
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/helsinki/2027-01.764981680909bd4a.json",
+     "count": 1139,
+     "sha": "764981680909bd4a",
+     "bytes": 1080713
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/helsinki/2027-02.f7a62bf5c7b63ed2.json",
+     "count": 1159,
+     "sha": "f7a62bf5c7b63ed2",
+     "bytes": 1111434
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/helsinki/2027-03.7614e3bd5847ec03.json",
+     "count": 1210,
+     "sha": "7614e3bd5847ec03",
+     "bytes": 1143695
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/helsinki/2027-04.9daa0c6e72615440.json",
+     "count": 1019,
+     "sha": "9daa0c6e72615440",
+     "bytes": 955992
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/helsinki/2027-05.2e85ded9d64566a5.json",
+     "count": 706,
+     "sha": "2e85ded9d64566a5",
+     "bytes": 643011
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/helsinki/2027-06.61c36e272cdacec4.json",
+     "count": 65,
+     "sha": "61c36e272cdacec4",
+     "bytes": 60117
+    }
+   ],
+   "storeSafe": 5582
+  },
+  {
+   "id": "houston",
+   "names": {
+    "tr": "Houston",
+    "en": "Houston"
+   },
+   "country": "US",
+   "timezone": "America/Chicago",
+   "currency": "USD",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "eventCount": 228,
+   "updatedAt": "2026-12-26T05:01:20-06:00",
+   "sources": [
+    {
+     "name": "Hobby Center",
+     "ok": true,
+     "count": 578,
+     "checkedAt": "2026-12-26T00:58:32-06:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-01",
+     "path": "cities/houston/2027-01.2cd4e5fa3de10f69.json",
+     "count": 45,
+     "sha": "2cd4e5fa3de10f69",
+     "bytes": 42006
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/houston/2027-02.3761590d541b877c.json",
+     "count": 46,
+     "sha": "3761590d541b877c",
+     "bytes": 43266
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/houston/2027-03.11dac7d40ac7e6ed.json",
+     "count": 27,
+     "sha": "11dac7d40ac7e6ed",
+     "bytes": 25497
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/houston/2027-04.80dca72304f8a589.json",
+     "count": 30,
+     "sha": "80dca72304f8a589",
+     "bytes": 27868
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/houston/2027-05.8e32df3ddc900c5e.json",
+     "count": 14,
+     "sha": "8e32df3ddc900c5e",
+     "bytes": 12755
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/houston/2027-06.af45a6f4d3b7d4ab.json",
+     "count": 29,
+     "sha": "af45a6f4d3b7d4ab",
+     "bytes": 27568
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/houston/2027-07.2029830c06d240e3.json",
+     "count": 29,
+     "sha": "2029830c06d240e3",
+     "bytes": 26640
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/houston/2027-08.c3761c099c6ba4e8.json",
+     "count": 8,
+     "sha": "c3761c099c6ba4e8",
+     "bytes": 7393
+    }
+   ],
+   "storeSafe": 228
+  },
+  {
+   "id": "hyderabad",
+   "names": {
+    "tr": "Haydarabad",
+    "en": "Hyderabad"
+   },
+   "country": "IN",
+   "timezone": "Asia/Kolkata",
+   "currency": "INR",
+   "lat": 17.385,
+   "lng": 78.4867,
+   "eventCount": 14,
+   "updatedAt": "2026-12-26T16:31:20+05:30",
+   "sources": [
+    {
+     "name": "Lamakaan",
+     "ok": true,
+     "count": 14,
+     "checkedAt": "2026-12-26T12:28:31+05:30"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/hyderabad/2026-12.7e3de520c2b31cb0.json",
+     "count": 7,
+     "sha": "7e3de520c2b31cb0",
+     "bytes": 7690
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/hyderabad/2027-01.51c16c9c8308cd35.json",
+     "count": 7,
+     "sha": "51c16c9c8308cd35",
+     "bytes": 8240
+    }
+   ],
+   "storeSafe": 14
+  },
+  {
+   "id": "istanbul",
+   "names": {
+    "tr": "İstanbul",
+    "en": "Istanbul"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 41.037,
+   "lng": 28.985,
+   "eventCount": 689,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Sites",
+     "ok": true,
+     "count": 231,
+     "checkedAt": "2026-12-25T15:46:53+00:00"
+    },
+    {
+     "name": "Zorlu PSM",
+     "ok": true,
+     "count": 20,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "DasDas",
+     "ok": true,
+     "count": 65,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "KüçükÇiftlik Park",
+     "ok": true,
+     "count": 5,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Kozyatağı Kültür Merkezi",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T21:59:23+03:00"
+    },
+    {
+     "name": "Şehir Tiyatroları",
+     "ok": true,
+     "count": 252,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Kültür İstanbul (İBB)",
+     "ok": true,
+     "count": 14,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Ataşehir Kültür Sanat",
+     "ok": true,
+     "count": 11,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Beylikdüzü Belediyesi",
+     "ok": true,
+     "count": 2,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Caddebostan Kültür Merkezi",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T21:59:23+03:00"
+    },
+    {
+     "name": "Süreyya Operası",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T21:59:23+03:00"
+    },
+    {
+     "name": "Barış Manço Kültür Merkezi",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T21:59:23+03:00"
+    },
+    {
+     "name": "Bakırköy Belediyesi",
+     "ok": true,
+     "count": 2,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "İş Sanat Konser Salonu",
+     "ok": true,
+     "count": 14,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "İş Bankası Resim ve Heykel Müzesi",
+     "ok": true,
+     "count": 14,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Türkiye İş Bankası Müzesi",
+     "ok": true,
+     "count": 4,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Alan Kadıköy",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T21:59:23+03:00"
+    },
+    {
+     "name": "Halis Kurtça Kültür Merkezi",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T21:59:23+03:00"
+    },
+    {
+     "name": "Kadıköy Sinematek/Sinema Evi",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T21:59:23+03:00"
+    },
+    {
+     "name": "Tarih, Edebiyat ve Sanat Kütüphanesi",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T21:59:23+03:00"
+    },
+    {
+     "name": "Yeldeğirmeni Sanat",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T21:59:23+03:00"
+    },
+    {
+     "name": "Akbank Sanat",
+     "ok": true,
+     "count": 8,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Nardis Jazz Club",
+     "ok": true,
+     "count": 4,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Nardis Jazz Club (next month)",
+     "ok": true,
+     "count": 26,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "TÜYAP Fuarları",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-24T15:30:05+03:00"
+    },
+    {
+     "name": "Salt",
+     "ok": true,
+     "count": 5,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Beykoz Belediyesi",
+     "ok": true,
+     "count": 7,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Sultangazi Belediyesi",
+     "ok": true,
+     "count": 6,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Babylon",
+     "ok": true,
+     "count": 30,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Sakıp Sabancı Müzesi",
+     "ok": true,
+     "count": 4,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "İKSV",
+     "ok": true,
+     "count": 15,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Halis Kurtça Çocuk Atölyeleri",
+     "ok": true,
+     "count": 82,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Ümraniye Kültür Sanat",
+     "ok": true,
+     "count": 4,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/istanbul/2026-12.9c2f7d96548f340b.json",
+     "count": 164,
+     "sha": "9c2f7d96548f340b",
+     "bytes": 124028
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/istanbul/2027-01.e161d67557c076a6.json",
+     "count": 443,
+     "sha": "e161d67557c076a6",
+     "bytes": 294846
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/istanbul/2027-02.7ed212757285c31e.json",
+     "count": 40,
+     "sha": "7ed212757285c31e",
+     "bytes": 28270
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/istanbul/2027-03.f1cab0d898eb0f06.json",
+     "count": 10,
+     "sha": "f1cab0d898eb0f06",
+     "bytes": 6500
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/istanbul/2027-04.2432b4a56011a8e0.json",
+     "count": 9,
+     "sha": "2432b4a56011a8e0",
+     "bytes": 7086
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/istanbul/2027-05.c0ef81ca8c501c9a.json",
+     "count": 5,
+     "sha": "c0ef81ca8c501c9a",
+     "bytes": 3553
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/istanbul/2027-06.403d77e9e008cab8.json",
+     "count": 3,
+     "sha": "403d77e9e008cab8",
+     "bytes": 2475
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/istanbul/2027-07.bfa411b5b90c934b.json",
+     "count": 2,
+     "sha": "bfa411b5b90c934b",
+     "bytes": 1274
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/istanbul/2027-09.5de9c2b518387b12.json",
+     "count": 4,
+     "sha": "5de9c2b518387b12",
+     "bytes": 2872
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/istanbul/2027-10.942c337e58e27c9b.json",
+     "count": 3,
+     "sha": "942c337e58e27c9b",
+     "bytes": 2100
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/istanbul/2027-12.e57b2200ebe7bd46.json",
+     "count": 4,
+     "sha": "e57b2200ebe7bd46",
+     "bytes": 2877
+    },
+    {
+     "month": "2028-05",
+     "path": "cities/istanbul/2028-05.536698c12350da84.json",
+     "count": 1,
+     "sha": "536698c12350da84",
+     "bytes": 756
+    },
+    {
+     "month": "2028-09",
+     "path": "cities/istanbul/2028-09.dd86e3c69c1073ee.json",
+     "count": 1,
+     "sha": "dd86e3c69c1073ee",
+     "bytes": 762
+    }
+   ],
+   "storeSafe": 689
+  },
+  {
+   "id": "izmir",
+   "names": {
+    "tr": "İzmir",
+    "en": "Izmir"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 38.4237,
+   "lng": 27.1428,
+   "eventCount": 87,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Institut français",
+     "ok": true,
+     "count": 7,
+     "checkedAt": "2026-12-26T09:58:30+03:00"
+    },
+    {
+     "name": "İzmir Devlet Senfoni Orkestrası",
+     "ok": true,
+     "count": 20,
+     "checkedAt": "2026-12-26T09:58:30+03:00"
+    },
+    {
+     "name": "Arkas Sanat",
+     "ok": true,
+     "count": 5,
+     "checkedAt": "2026-12-26T09:58:30+03:00"
+    },
+    {
+     "name": "Sold Out Performance Hall",
+     "ok": true,
+     "count": 20,
+     "checkedAt": "2026-12-26T09:58:30+03:00"
+    },
+    {
+     "name": "Sahne Tozu Tiyatrosu",
+     "ok": true,
+     "count": 23,
+     "checkedAt": "2026-12-26T09:58:30+03:00"
+    },
+    {
+     "name": "Nesin Matematik Köyü",
+     "ok": true,
+     "count": 12,
+     "checkedAt": "2026-12-26T09:58:30+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/izmir/2026-12.65db89d0ba919247.json",
+     "count": 19,
+     "sha": "65db89d0ba919247",
+     "bytes": 14607
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/izmir/2027-01.47eed87074895df6.json",
+     "count": 37,
+     "sha": "47eed87074895df6",
+     "bytes": 35640
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/izmir/2027-02.9aaf466718bd03da.json",
+     "count": 16,
+     "sha": "9aaf466718bd03da",
+     "bytes": 12980
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/izmir/2027-03.67dd95b6aa16bceb.json",
+     "count": 4,
+     "sha": "67dd95b6aa16bceb",
+     "bytes": 2613
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/izmir/2027-04.a8efc4421b040fec.json",
+     "count": 5,
+     "sha": "a8efc4421b040fec",
+     "bytes": 3391
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/izmir/2027-05.cdfe5cbfc984fa33.json",
+     "count": 4,
+     "sha": "cdfe5cbfc984fa33",
+     "bytes": 2719
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/izmir/2027-06.db8bf8e9f5b63462.json",
+     "count": 2,
+     "sha": "db8bf8e9f5b63462",
+     "bytes": 1281
+    }
+   ],
+   "storeSafe": 87
+  },
+  {
+   "id": "kirsehir",
+   "names": {
+    "tr": "Kırşehir",
+    "en": "Kirsehir"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 39.1425,
+   "lng": 34.1709,
+   "eventCount": 3,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Kırşehir Belediyesi",
+     "ok": true,
+     "count": 3,
+     "checkedAt": "2026-12-26T09:58:32+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/kirsehir/2026-12.e6b133f933ae96f9.json",
+     "count": 3,
+     "sha": "e6b133f933ae96f9",
+     "bytes": 2111
+    }
+   ],
+   "storeSafe": 3
+  },
+  {
+   "id": "kocaeli",
+   "names": {
+    "tr": "Kocaeli",
+    "en": "Kocaeli"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 40.7654,
+   "lng": 29.9408,
+   "eventCount": 5,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Gebze Belediyesi",
+     "ok": true,
+     "count": 3,
+     "checkedAt": "2026-12-26T09:58:33+03:00"
+    },
+    {
+     "name": "Darıca Belediyesi",
+     "ok": true,
+     "count": 2,
+     "checkedAt": "2026-12-26T09:58:33+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/kocaeli/2026-12.137ed58d87550c77.json",
+     "count": 5,
+     "sha": "137ed58d87550c77",
+     "bytes": 3175
+    }
+   ],
+   "storeSafe": 5
+  },
+  {
+   "id": "konya",
+   "names": {
+    "tr": "Konya",
+    "en": "Konya"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 37.8746,
+   "lng": 32.4932,
+   "eventCount": 3,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Tüyap",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-24T15:30:13+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-04",
+     "path": "cities/konya/2027-04.c192411e18e66787.json",
+     "count": 1,
+     "sha": "c192411e18e66787",
+     "bytes": 692
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/konya/2027-10.e861e1ecf68d9d66.json",
+     "count": 2,
+     "sha": "e861e1ecf68d9d66",
+     "bytes": 1295
+    }
+   ],
+   "storeSafe": 3
+  },
+  {
+   "id": "kuala-lumpur",
+   "names": {
+    "tr": "Kuala Lumpur",
+    "en": "Kuala Lumpur"
+   },
+   "country": "MY",
+   "timezone": "Asia/Kuala_Lumpur",
+   "currency": "MYR",
+   "lat": 3.139,
+   "lng": 101.6869,
+   "eventCount": 12,
+   "updatedAt": "2026-12-26T19:01:20+08:00",
+   "sources": [
+    {
+     "name": "KLPac",
+     "ok": true,
+     "count": 12,
+     "checkedAt": "2026-12-26T14:58:31+08:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/kuala-lumpur/2026-12.0c3bebcc51944f4d.json",
+     "count": 1,
+     "sha": "0c3bebcc51944f4d",
+     "bytes": 706
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/kuala-lumpur/2027-01.3e936b61b94631a4.json",
+     "count": 11,
+     "sha": "3e936b61b94631a4",
+     "bytes": 6870
+    }
+   ],
+   "storeSafe": 12
+  },
+  {
+   "id": "kuwait-city",
+   "names": {
+    "tr": "Kuveyt",
+    "en": "Kuwait City"
+   },
+   "country": "KW",
+   "timezone": "Asia/Kuwait",
+   "currency": "KWD",
+   "lat": 29.3759,
+   "lng": 47.9774,
+   "eventCount": 7,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Sheikh Jaber Al-Ahmad Cultural Centre",
+     "ok": true,
+     "count": 7,
+     "checkedAt": "2026-12-26T09:58:33+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-01",
+     "path": "cities/kuwait-city/2027-01.f9f1473ba7dcf7c7.json",
+     "count": 6,
+     "sha": "f9f1473ba7dcf7c7",
+     "bytes": 4110
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/kuwait-city/2027-02.e3e47e56a706a3f4.json",
+     "count": 1,
+     "sha": "e3e47e56a706a3f4",
+     "bytes": 677
+    }
+   ],
+   "storeSafe": 7
+  },
+  {
+   "id": "lausanne",
+   "names": {
+    "tr": "Lozan",
+    "en": "Lausanne"
+   },
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "currency": "CHF",
+   "lat": 46.5197,
+   "lng": 6.6323,
+   "eventCount": 37,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Orchestre de Chambre de Lausanne",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T19:59:25+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-01",
+     "path": "cities/lausanne/2027-01.01c932af282e51c6.json",
+     "count": 7,
+     "sha": "01c932af282e51c6",
+     "bytes": 4261
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/lausanne/2027-02.c9375a913457c904.json",
+     "count": 6,
+     "sha": "c9375a913457c904",
+     "bytes": 3661
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/lausanne/2027-03.7130ccd765031a20.json",
+     "count": 4,
+     "sha": "7130ccd765031a20",
+     "bytes": 2468
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/lausanne/2027-04.aa4e746a645021e4.json",
+     "count": 8,
+     "sha": "aa4e746a645021e4",
+     "bytes": 4864
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/lausanne/2027-05.96b29f06605c7b84.json",
+     "count": 10,
+     "sha": "96b29f06605c7b84",
+     "bytes": 6293
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/lausanne/2027-06.f3f636318fba2587.json",
+     "count": 2,
+     "sha": "f3f636318fba2587",
+     "bytes": 1257
+    }
+   ],
+   "storeSafe": 37
+  },
+  {
+   "id": "lille",
+   "names": {
+    "tr": "Lille",
+    "en": "Lille"
+   },
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "currency": "EUR",
+   "lat": 50.6292,
+   "lng": 3.0573,
+   "eventCount": 2968,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "OpenAgenda",
+     "ok": true,
+     "count": 3112,
+     "checkedAt": "2026-12-26T07:58:30+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/lille/2026-12.652b8fdd4933bfbc.json",
+     "count": 156,
+     "sha": "652b8fdd4933bfbc",
+     "bytes": 159610
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/lille/2027-01.944765b2467d2b35.json",
+     "count": 816,
+     "sha": "944765b2467d2b35",
+     "bytes": 839682
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/lille/2027-02.9fa6d161e3e0ff59.json",
+     "count": 545,
+     "sha": "9fa6d161e3e0ff59",
+     "bytes": 559321
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/lille/2027-03.1e9134a00ca1fe59.json",
+     "count": 526,
+     "sha": "1e9134a00ca1fe59",
+     "bytes": 540101
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/lille/2027-04.ef89379804c7383b.json",
+     "count": 333,
+     "sha": "ef89379804c7383b",
+     "bytes": 340364
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/lille/2027-05.c66eae2c0aeb2549.json",
+     "count": 209,
+     "sha": "c66eae2c0aeb2549",
+     "bytes": 214015
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/lille/2027-06.d98ad0d842316ce7.json",
+     "count": 141,
+     "sha": "d98ad0d842316ce7",
+     "bytes": 141137
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/lille/2027-07.eb6a7ca966719d5e.json",
+     "count": 96,
+     "sha": "eb6a7ca966719d5e",
+     "bytes": 102586
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/lille/2027-08.dd0fa473ec8326b1.json",
+     "count": 46,
+     "sha": "dd0fa473ec8326b1",
+     "bytes": 47412
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/lille/2027-09.04b0e54c98d271ec.json",
+     "count": 25,
+     "sha": "04b0e54c98d271ec",
+     "bytes": 24376
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/lille/2027-10.ab86f8aac747b02e.json",
+     "count": 17,
+     "sha": "ab86f8aac747b02e",
+     "bytes": 17569
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/lille/2027-11.36a33fe82b7deeb2.json",
+     "count": 19,
+     "sha": "36a33fe82b7deeb2",
+     "bytes": 19615
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/lille/2027-12.599a6c5afba6b128.json",
+     "count": 15,
+     "sha": "599a6c5afba6b128",
+     "bytes": 14785
+    },
+    {
+     "month": "2028-01",
+     "path": "cities/lille/2028-01.94487085a7db37cd.json",
+     "count": 10,
+     "sha": "94487085a7db37cd",
+     "bytes": 10798
+    },
+    {
+     "month": "2028-02",
+     "path": "cities/lille/2028-02.7766c7ccc4a31ad7.json",
+     "count": 5,
+     "sha": "7766c7ccc4a31ad7",
+     "bytes": 5781
+    },
+    {
+     "month": "2028-03",
+     "path": "cities/lille/2028-03.2cff6963934f2aec.json",
+     "count": 5,
+     "sha": "2cff6963934f2aec",
+     "bytes": 5119
+    },
+    {
+     "month": "2028-04",
+     "path": "cities/lille/2028-04.6718d4248bcfa407.json",
+     "count": 1,
+     "sha": "6718d4248bcfa407",
+     "bytes": 1165
+    },
+    {
+     "month": "2028-05",
+     "path": "cities/lille/2028-05.ccdbcfae50b95671.json",
+     "count": 3,
+     "sha": "ccdbcfae50b95671",
+     "bytes": 3090
+    }
+   ],
+   "storeSafe": 2968
+  },
+  {
+   "id": "lisbon",
+   "names": {
+    "tr": "Lizbon",
+    "en": "Lisbon"
+   },
+   "country": "PT",
+   "timezone": "Europe/Lisbon",
+   "currency": "EUR",
+   "lat": 38.7223,
+   "lng": -9.1393,
+   "eventCount": 110,
+   "updatedAt": "2026-12-26T11:01:20+00:00",
+   "sources": [
+    {
+     "name": "Centro Cultural de Belem",
+     "ok": true,
+     "count": 111,
+     "checkedAt": "2026-12-26T06:58:32+00:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/lisbon/2026-12.81bc86f3f0484839.json",
+     "count": 23,
+     "sha": "81bc86f3f0484839",
+     "bytes": 26660
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/lisbon/2027-01.c4a6c21ca5f332ab.json",
+     "count": 17,
+     "sha": "c4a6c21ca5f332ab",
+     "bytes": 19733
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/lisbon/2027-02.567a6accd5227532.json",
+     "count": 19,
+     "sha": "567a6accd5227532",
+     "bytes": 22321
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/lisbon/2027-03.d9f40838476da37a.json",
+     "count": 16,
+     "sha": "d9f40838476da37a",
+     "bytes": 18707
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/lisbon/2027-04.96c44b5b4b1756e1.json",
+     "count": 13,
+     "sha": "96c44b5b4b1756e1",
+     "bytes": 14957
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/lisbon/2027-05.68a3de3598fe81b1.json",
+     "count": 10,
+     "sha": "68a3de3598fe81b1",
+     "bytes": 11721
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/lisbon/2027-06.11525d0296b26b42.json",
+     "count": 6,
+     "sha": "11525d0296b26b42",
+     "bytes": 7034
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/lisbon/2027-07.a2bb2362456f8b97.json",
+     "count": 2,
+     "sha": "a2bb2362456f8b97",
+     "bytes": 2395
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/lisbon/2027-10.93bb160d567e0479.json",
+     "count": 2,
+     "sha": "93bb160d567e0479",
+     "bytes": 2420
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/lisbon/2027-11.c74612052dcafb38.json",
+     "count": 2,
+     "sha": "c74612052dcafb38",
+     "bytes": 2477
+    }
+   ],
+   "storeSafe": 110
+  },
+  {
+   "id": "lodz",
+   "names": {
+    "tr": "Lodz",
+    "en": "Łódź"
+   },
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "currency": "PLN",
+   "lat": 51.7592,
+   "lng": 19.456,
+   "eventCount": 32,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Filharmonia Łódzka",
+     "ok": true,
+     "count": 18,
+     "checkedAt": "2026-12-26T07:58:28+01:00"
+    },
+    {
+     "name": "Filharmonia Łódzka – dni z kilkoma wydarzeniami",
+     "ok": true,
+     "count": 28,
+     "checkedAt": "2026-12-26T07:58:28+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-01",
+     "path": "cities/lodz/2027-01.35be4df3d28515b4.json",
+     "count": 17,
+     "sha": "35be4df3d28515b4",
+     "bytes": 13165
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/lodz/2027-02.b4c74c51a0748d5d.json",
+     "count": 15,
+     "sha": "b4c74c51a0748d5d",
+     "bytes": 11870
+    }
+   ],
+   "storeSafe": 32
+  },
+  {
+   "id": "lviv",
+   "names": {
+    "tr": "Lviv",
+    "en": "Lviv"
+   },
+   "country": "UA",
+   "timezone": "Europe/Kyiv",
+   "currency": "UAH",
+   "lat": 49.8397,
+   "lng": 24.0297,
+   "eventCount": 54,
+   "updatedAt": "2026-12-26T13:01:20+02:00",
+   "sources": [
+    {
+     "name": "Lviv National Opera",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-25T20:59:25+02:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/lviv/2026-12.5197daffbfe14905.json",
+     "count": 9,
+     "sha": "5197daffbfe14905",
+     "bytes": 6660
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/lviv/2027-01.51ea0ef5cb8d2733.json",
+     "count": 21,
+     "sha": "51ea0ef5cb8d2733",
+     "bytes": 15750
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/lviv/2027-02.66e9763eb7489c9f.json",
+     "count": 14,
+     "sha": "66e9763eb7489c9f",
+     "bytes": 10702
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/lviv/2027-03.5af72dab67291995.json",
+     "count": 10,
+     "sha": "5af72dab67291995",
+     "bytes": 7298
+    }
+   ],
+   "storeSafe": 54
+  },
+  {
+   "id": "lyon",
+   "names": {
+    "tr": "Lyon",
+    "en": "Lyon"
+   },
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "currency": "EUR",
+   "lat": 45.764,
+   "lng": 4.8357,
+   "eventCount": 578,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "OpenAgenda",
+     "ok": true,
+     "count": 640,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/lyon/2026-12.1ef0f552fac7ab93.json",
+     "count": 9,
+     "sha": "1ef0f552fac7ab93",
+     "bytes": 9805
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/lyon/2027-01.d890e858b372c187.json",
+     "count": 160,
+     "sha": "d890e858b372c187",
+     "bytes": 169163
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/lyon/2027-02.83ce3076c4651600.json",
+     "count": 123,
+     "sha": "83ce3076c4651600",
+     "bytes": 128192
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/lyon/2027-03.b746d3dc457a4a95.json",
+     "count": 120,
+     "sha": "b746d3dc457a4a95",
+     "bytes": 126238
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/lyon/2027-04.fa63bc1aaa7aa353.json",
+     "count": 62,
+     "sha": "fa63bc1aaa7aa353",
+     "bytes": 61776
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/lyon/2027-05.645bb986c7c3dd90.json",
+     "count": 56,
+     "sha": "645bb986c7c3dd90",
+     "bytes": 59596
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/lyon/2027-06.099f2f4449b9991a.json",
+     "count": 42,
+     "sha": "099f2f4449b9991a",
+     "bytes": 43554
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/lyon/2027-07.f601230d26ec7027.json",
+     "count": 4,
+     "sha": "f601230d26ec7027",
+     "bytes": 3393
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/lyon/2027-12.e361cacd6b7af52d.json",
+     "count": 1,
+     "sha": "e361cacd6b7af52d",
+     "bytes": 1225
+    },
+    {
+     "month": "2028-06",
+     "path": "cities/lyon/2028-06.0fd595db73df8210.json",
+     "count": 1,
+     "sha": "0fd595db73df8210",
+     "bytes": 879
+    }
+   ],
+   "storeSafe": 578
+  },
+  {
+   "id": "madrid",
+   "names": {
+    "tr": "Madrid",
+    "en": "Madrid"
+   },
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "currency": "EUR",
+   "lat": 40.4168,
+   "lng": -3.7038,
+   "eventCount": 1018,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Agenda Madrid",
+     "ok": true,
+     "count": 1079,
+     "checkedAt": "2026-12-26T07:58:28+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/madrid/2026-12.769404fa30643cb9.json",
+     "count": 465,
+     "sha": "769404fa30643cb9",
+     "bytes": 477104
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/madrid/2027-01.9ecec1ea0f22d7e1.json",
+     "count": 418,
+     "sha": "9ecec1ea0f22d7e1",
+     "bytes": 446566
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/madrid/2027-02.897ba1e900d50c89.json",
+     "count": 73,
+     "sha": "897ba1e900d50c89",
+     "bytes": 65395
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/madrid/2027-03.07d174bafe1e946d.json",
+     "count": 56,
+     "sha": "07d174bafe1e946d",
+     "bytes": 50853
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/madrid/2027-04.c4f50d8ae3af5168.json",
+     "count": 6,
+     "sha": "c4f50d8ae3af5168",
+     "bytes": 7048
+    }
+   ],
+   "storeSafe": 1018
+  },
+  {
+   "id": "marseille",
+   "names": {
+    "tr": "Marsilya",
+    "en": "Marseille"
+   },
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "currency": "EUR",
+   "lat": 43.2965,
+   "lng": 5.3698,
+   "eventCount": 1146,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "OpenAgenda",
+     "ok": true,
+     "count": 1217,
+     "checkedAt": "2026-12-26T07:58:32+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/marseille/2026-12.00f82a818a947ec6.json",
+     "count": 187,
+     "sha": "00f82a818a947ec6",
+     "bytes": 193066
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/marseille/2027-01.2dae2caeff1d897d.json",
+     "count": 346,
+     "sha": "2dae2caeff1d897d",
+     "bytes": 350950
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/marseille/2027-02.2c48759264eb9ecd.json",
+     "count": 281,
+     "sha": "2c48759264eb9ecd",
+     "bytes": 283136
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/marseille/2027-03.137e221ee9fb7143.json",
+     "count": 154,
+     "sha": "137e221ee9fb7143",
+     "bytes": 162246
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/marseille/2027-04.b1a40db239e4b27c.json",
+     "count": 107,
+     "sha": "b1a40db239e4b27c",
+     "bytes": 112909
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/marseille/2027-05.292f963d93f1431e.json",
+     "count": 42,
+     "sha": "292f963d93f1431e",
+     "bytes": 45999
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/marseille/2027-06.94fbe97ed20be800.json",
+     "count": 18,
+     "sha": "94fbe97ed20be800",
+     "bytes": 18351
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/marseille/2027-07.f175989dffc3d583.json",
+     "count": 3,
+     "sha": "f175989dffc3d583",
+     "bytes": 3232
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/marseille/2027-09.3db148b5f9621852.json",
+     "count": 2,
+     "sha": "3db148b5f9621852",
+     "bytes": 2064
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/marseille/2027-10.58e4fc11b140d490.json",
+     "count": 1,
+     "sha": "58e4fc11b140d490",
+     "bytes": 985
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/marseille/2027-11.64d5241538b90b7e.json",
+     "count": 2,
+     "sha": "64d5241538b90b7e",
+     "bytes": 2264
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/marseille/2027-12.efdc28c19a3dc20a.json",
+     "count": 3,
+     "sha": "efdc28c19a3dc20a",
+     "bytes": 3117
+    }
+   ],
+   "storeSafe": 1146
+  },
+  {
+   "id": "medellin",
+   "names": {
+    "tr": "Medellin",
+    "en": "Medellín"
+   },
+   "country": "CO",
+   "timezone": "America/Bogota",
+   "currency": "COP",
+   "lat": 6.2442,
+   "lng": -75.5812,
+   "eventCount": 2,
+   "updatedAt": "2026-12-26T06:01:20-05:00",
+   "sources": [
+    {
+     "name": "Teatro Pablo Tobón Uribe",
+     "ok": true,
+     "count": 2,
+     "checkedAt": "2026-12-26T01:58:33-05:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-01",
+     "path": "cities/medellin/2027-01.f864fa1e1875f548.json",
+     "count": 1,
+     "sha": "f864fa1e1875f548",
+     "bytes": 741
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/medellin/2027-02.74cb85d5907dadea.json",
+     "count": 1,
+     "sha": "74cb85d5907dadea",
+     "bytes": 726
+    }
+   ],
+   "storeSafe": 2
+  },
+  {
+   "id": "mersin",
+   "names": {
+    "tr": "Mersin",
+    "en": "Mersin"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 36.8121,
+   "lng": 34.6415,
+   "eventCount": 2,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Mersin Üniversitesi",
+     "ok": true,
+     "count": 2,
+     "checkedAt": "2026-12-26T09:58:31+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/mersin/2026-12.b17811e24ce38939.json",
+     "count": 2,
+     "sha": "b17811e24ce38939",
+     "bytes": 1845
+    }
+   ],
+   "storeSafe": 2
+  },
+  {
+   "id": "miami",
+   "names": {
+    "tr": "Miami",
+    "en": "Miami"
+   },
+   "country": "US",
+   "timezone": "America/New_York",
+   "currency": "USD",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "eventCount": 849,
+   "updatedAt": "2026-12-26T06:01:20-05:00",
+   "sources": [
+    {
+     "name": "Miami and Beaches",
+     "ok": true,
+     "count": 913,
+     "checkedAt": "2026-12-26T01:58:32-05:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/miami/2026-12.3226580384eb51b2.json",
+     "count": 197,
+     "sha": "3226580384eb51b2",
+     "bytes": 309996
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/miami/2027-01.426d91e8861e5911.json",
+     "count": 300,
+     "sha": "426d91e8861e5911",
+     "bytes": 472543
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/miami/2027-02.1660c81b1a709a4b.json",
+     "count": 140,
+     "sha": "1660c81b1a709a4b",
+     "bytes": 216078
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/miami/2027-03.5e0822538d6a53c9.json",
+     "count": 88,
+     "sha": "5e0822538d6a53c9",
+     "bytes": 131432
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/miami/2027-04.89c2f3be7228558e.json",
+     "count": 66,
+     "sha": "89c2f3be7228558e",
+     "bytes": 100425
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/miami/2027-05.42f8837d2e84406d.json",
+     "count": 31,
+     "sha": "42f8837d2e84406d",
+     "bytes": 46587
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/miami/2027-06.bf85c4d76c3a1483.json",
+     "count": 11,
+     "sha": "bf85c4d76c3a1483",
+     "bytes": 17993
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/miami/2027-07.7b051a0a6f867be8.json",
+     "count": 5,
+     "sha": "7b051a0a6f867be8",
+     "bytes": 8194
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/miami/2027-08.51b7b8d25c1b340c.json",
+     "count": 3,
+     "sha": "51b7b8d25c1b340c",
+     "bytes": 4302
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/miami/2027-09.79132afdaa8df345.json",
+     "count": 4,
+     "sha": "79132afdaa8df345",
+     "bytes": 5505
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/miami/2027-10.f13b7f6be624bdaf.json",
+     "count": 2,
+     "sha": "f13b7f6be624bdaf",
+     "bytes": 2498
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/miami/2027-12.06b17066b72219d8.json",
+     "count": 1,
+     "sha": "06b17066b72219d8",
+     "bytes": 1613
+    },
+    {
+     "month": "2028-02",
+     "path": "cities/miami/2028-02.30a1604cd3a438ef.json",
+     "count": 1,
+     "sha": "30a1604cd3a438ef",
+     "bytes": 1558
+    }
+   ],
+   "storeSafe": 849
+  },
+  {
+   "id": "minneapolis",
+   "names": {
+    "tr": "Minneapolis",
+    "en": "Minneapolis"
+   },
+   "country": "US",
+   "timezone": "America/Chicago",
+   "currency": "USD",
+   "lat": 44.9778,
+   "lng": -93.265,
+   "eventCount": 184,
+   "updatedAt": "2026-12-26T05:01:20-06:00",
+   "sources": [
+    {
+     "name": "First Avenue",
+     "ok": true,
+     "count": 185,
+     "checkedAt": "2026-12-26T00:58:33-06:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/minneapolis/2026-12.613385906ecbe456.json",
+     "count": 6,
+     "sha": "613385906ecbe456",
+     "bytes": 3550
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/minneapolis/2027-01.66783c0059b435e4.json",
+     "count": 34,
+     "sha": "66783c0059b435e4",
+     "bytes": 20679
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/minneapolis/2027-02.e7553f0dd5e135f1.json",
+     "count": 45,
+     "sha": "e7553f0dd5e135f1",
+     "bytes": 27712
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/minneapolis/2027-03.6ad5e3f0afea35bb.json",
+     "count": 42,
+     "sha": "6ad5e3f0afea35bb",
+     "bytes": 27282
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/minneapolis/2027-04.d6e1a77dd379aa44.json",
+     "count": 35,
+     "sha": "d6e1a77dd379aa44",
+     "bytes": 23288
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/minneapolis/2027-05.471e0cec4e5bb9b3.json",
+     "count": 17,
+     "sha": "471e0cec4e5bb9b3",
+     "bytes": 11039
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/minneapolis/2027-06.0eca24a317de1251.json",
+     "count": 4,
+     "sha": "0eca24a317de1251",
+     "bytes": 2558
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/minneapolis/2027-07.42732c1b62e62f50.json",
+     "count": 1,
+     "sha": "42732c1b62e62f50",
+     "bytes": 756
+    }
+   ],
+   "storeSafe": 184
+  },
+  {
+   "id": "monaco",
+   "names": {
+    "tr": "Monako",
+    "en": "Monaco"
+   },
+   "country": "MC",
+   "timezone": "Europe/Monaco",
+   "currency": "EUR",
+   "lat": 43.7384,
+   "lng": 7.4246,
+   "eventCount": 43,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Opéra de Monte-Carlo",
+     "ok": true,
+     "count": 21,
+     "checkedAt": "2026-12-26T07:58:31+01:00"
+    },
+    {
+     "name": "OpenAgenda",
+     "ok": true,
+     "count": 22,
+     "checkedAt": "2026-12-26T07:58:31+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/monaco/2026-12.b63700705b1bde70.json",
+     "count": 26,
+     "sha": "b63700705b1bde70",
+     "bytes": 22586
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/monaco/2027-01.ab85f5efe3ba0cef.json",
+     "count": 5,
+     "sha": "ab85f5efe3ba0cef",
+     "bytes": 2614
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/monaco/2027-02.9afbd2726cf5928c.json",
+     "count": 6,
+     "sha": "9afbd2726cf5928c",
+     "bytes": 2957
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/monaco/2027-03.7979515ff5893052.json",
+     "count": 1,
+     "sha": "7979515ff5893052",
+     "bytes": 602
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/monaco/2027-04.fd77804a77263a23.json",
+     "count": 5,
+     "sha": "fd77804a77263a23",
+     "bytes": 2516
+    }
+   ],
+   "storeSafe": 43
+  },
+  {
+   "id": "montevideo",
+   "names": {
+    "tr": "Montevideo",
+    "en": "Montevideo"
+   },
+   "country": "UY",
+   "timezone": "America/Montevideo",
+   "currency": "UYU",
+   "lat": -34.9011,
+   "lng": -56.1645,
+   "eventCount": 8,
+   "updatedAt": "2026-12-26T08:01:20-03:00",
+   "sources": [
+    {
+     "name": "SODRE Espectáculos",
+     "ok": false,
+     "count": 0,
+     "checkedAt": "2026-12-20T16:14:45-03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/montevideo/2026-12.58ca2138007ed536.json",
+     "count": 2,
+     "sha": "58ca2138007ed536",
+     "bytes": 1328
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/montevideo/2027-02.eae5070f9b036869.json",
+     "count": 2,
+     "sha": "eae5070f9b036869",
+     "bytes": 1270
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/montevideo/2027-03.e26265d07c73281e.json",
+     "count": 3,
+     "sha": "e26265d07c73281e",
+     "bytes": 1837
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/montevideo/2027-04.a7ee2bcb68761f8f.json",
+     "count": 1,
+     "sha": "a7ee2bcb68761f8f",
+     "bytes": 647
+    }
+   ],
+   "storeSafe": 8
+  },
+  {
+   "id": "mugla",
+   "names": {
+    "tr": "Muğla · Bodrum",
+    "en": "Muğla · Bodrum"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 37.05,
+   "lng": 27.85,
+   "eventCount": 12,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Muğla Sıtkı Koçman Üniversitesi",
+     "ok": true,
+     "count": 2,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Bodrum Belediyesi",
+     "ok": true,
+     "count": 10,
+     "checkedAt": "2026-12-26T09:54:20+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/mugla/2026-12.8daa1e78b3425f21.json",
+     "count": 8,
+     "sha": "8daa1e78b3425f21",
+     "bytes": 5368
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/mugla/2027-01.7ddd22e2a51ba71e.json",
+     "count": 3,
+     "sha": "7ddd22e2a51ba71e",
+     "bytes": 2203
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/mugla/2027-05.86c0079c0b36d068.json",
+     "count": 1,
+     "sha": "86c0079c0b36d068",
+     "bytes": 693
+    }
+   ],
+   "storeSafe": 12
+  },
+  {
+   "id": "mumbai",
+   "names": {
+    "tr": "Mumbai",
+    "en": "Mumbai"
+   },
+   "country": "IN",
+   "timezone": "Asia/Kolkata",
+   "currency": "INR",
+   "lat": 19.076,
+   "lng": 72.8777,
+   "eventCount": 35,
+   "updatedAt": "2026-12-26T16:31:20+05:30",
+   "sources": [
+    {
+     "name": "NMACC",
+     "ok": true,
+     "count": 124,
+     "checkedAt": "2026-12-26T12:28:31+05:30"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/mumbai/2026-12.3231c036ccab8a7d.json",
+     "count": 8,
+     "sha": "3231c036ccab8a7d",
+     "bytes": 6911
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/mumbai/2027-01.38149749d837d914.json",
+     "count": 24,
+     "sha": "38149749d837d914",
+     "bytes": 21118
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/mumbai/2027-02.15b88aad3c3ff30a.json",
+     "count": 2,
+     "sha": "15b88aad3c3ff30a",
+     "bytes": 1812
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/mumbai/2027-03.f7f3b3b9b19bce4a.json",
+     "count": 1,
+     "sha": "f7f3b3b9b19bce4a",
+     "bytes": 876
+    }
+   ],
+   "storeSafe": 35
+  },
+  {
+   "id": "nagoya",
+   "names": {
+    "tr": "Nagoya",
+    "en": "Nagoya"
+   },
+   "country": "JP",
+   "timezone": "Asia/Tokyo",
+   "currency": "JPY",
+   "lat": 35.1815,
+   "lng": 136.9066,
+   "eventCount": 7,
+   "updatedAt": "2026-12-26T20:01:20+09:00",
+   "sources": [
+    {
+     "name": "Nagoya Philharmonic",
+     "ok": true,
+     "count": 7,
+     "checkedAt": "2026-12-26T15:58:33+09:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-01",
+     "path": "cities/nagoya/2027-01.99c36415155dd663.json",
+     "count": 1,
+     "sha": "99c36415155dd663",
+     "bytes": 731
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/nagoya/2027-02.029b9075d58b35c0.json",
+     "count": 2,
+     "sha": "029b9075d58b35c0",
+     "bytes": 1385
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/nagoya/2027-03.aaa407521639e4de.json",
+     "count": 4,
+     "sha": "aaa407521639e4de",
+     "bytes": 2885
+    }
+   ],
+   "storeSafe": 7
+  },
+  {
+   "id": "nantes",
+   "names": {
+    "tr": "Nantes",
+    "en": "Nantes"
+   },
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "currency": "EUR",
+   "lat": 47.2184,
+   "lng": -1.5536,
+   "eventCount": 3289,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "OpenAgenda",
+     "ok": true,
+     "count": 3403,
+     "checkedAt": "2026-12-26T07:58:31+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/nantes/2026-12.35810b01250e1d29.json",
+     "count": 203,
+     "sha": "35810b01250e1d29",
+     "bytes": 216924
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/nantes/2027-01.5d9ee267298e4907.json",
+     "count": 811,
+     "sha": "5d9ee267298e4907",
+     "bytes": 845781
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/nantes/2027-02.da747c5c6affcbcf.json",
+     "count": 701,
+     "sha": "da747c5c6affcbcf",
+     "bytes": 731920
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/nantes/2027-03.91a0954892fe196d.json",
+     "count": 630,
+     "sha": "91a0954892fe196d",
+     "bytes": 656684
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/nantes/2027-04.9c894bc0e69a5f8d.json",
+     "count": 453,
+     "sha": "9c894bc0e69a5f8d",
+     "bytes": 476021
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/nantes/2027-05.82643ec98d87651c.json",
+     "count": 239,
+     "sha": "82643ec98d87651c",
+     "bytes": 251354
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/nantes/2027-06.87aa888336faa18e.json",
+     "count": 178,
+     "sha": "87aa888336faa18e",
+     "bytes": 184520
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/nantes/2027-07.8377004c0fa6d315.json",
+     "count": 31,
+     "sha": "8377004c0fa6d315",
+     "bytes": 31823
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/nantes/2027-08.20307e0fbb5fbd8b.json",
+     "count": 2,
+     "sha": "20307e0fbb5fbd8b",
+     "bytes": 1980
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/nantes/2027-09.584dd38c2329828d.json",
+     "count": 14,
+     "sha": "584dd38c2329828d",
+     "bytes": 15456
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/nantes/2027-10.9ff302f9b8c9bb90.json",
+     "count": 13,
+     "sha": "9ff302f9b8c9bb90",
+     "bytes": 14469
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/nantes/2027-11.e5092a1f59417376.json",
+     "count": 7,
+     "sha": "e5092a1f59417376",
+     "bytes": 7106
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/nantes/2027-12.2829a3ea3f5956ac.json",
+     "count": 6,
+     "sha": "2829a3ea3f5956ac",
+     "bytes": 6753
+    },
+    {
+     "month": "2028-03",
+     "path": "cities/nantes/2028-03.29a6ae05a043ba97.json",
+     "count": 1,
+     "sha": "29a6ae05a043ba97",
+     "bytes": 1176
+    }
+   ],
+   "storeSafe": 3289
+  },
+  {
+   "id": "new-york",
+   "names": {
+    "tr": "New York",
+    "en": "New York"
+   },
+   "country": "US",
+   "timezone": "America/New_York",
+   "currency": "USD",
+   "lat": 40.7484,
+   "lng": -73.9857,
+   "eventCount": 377,
+   "updatedAt": "2026-12-26T06:01:20-05:00",
+   "sources": [
+    {
+     "name": "NYC Parks Events",
+     "ok": true,
+     "count": 277,
+     "checkedAt": "2026-12-26T01:58:28-05:00"
+    },
+    {
+     "name": "The Frick Collection",
+     "ok": true,
+     "count": 107,
+     "checkedAt": "2026-12-26T01:58:28-05:00"
+    },
+    {
+     "name": "Symphony Space",
+     "ok": true,
+     "count": 420,
+     "checkedAt": "2026-12-26T01:58:28-05:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/new-york/2026-12.ed1474dd471e5c0d.json",
+     "count": 148,
+     "sha": "ed1474dd471e5c0d",
+     "bytes": 97554
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/new-york/2027-01.9d36956a4014e675.json",
+     "count": 154,
+     "sha": "9d36956a4014e675",
+     "bytes": 102258
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/new-york/2027-02.e2412988c533bf4d.json",
+     "count": 21,
+     "sha": "e2412988c533bf4d",
+     "bytes": 14424
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/new-york/2027-03.d7ddcb5c3304f34a.json",
+     "count": 18,
+     "sha": "d7ddcb5c3304f34a",
+     "bytes": 13173
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/new-york/2027-04.ffb03fe5d2552d3f.json",
+     "count": 13,
+     "sha": "ffb03fe5d2552d3f",
+     "bytes": 9996
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/new-york/2027-05.18f07bc2e8a4bd07.json",
+     "count": 15,
+     "sha": "18f07bc2e8a4bd07",
+     "bytes": 10540
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/new-york/2027-06.d0ed7e8f001fa7f8.json",
+     "count": 8,
+     "sha": "d0ed7e8f001fa7f8",
+     "bytes": 6576
+    }
+   ],
+   "storeSafe": 377
+  },
+  {
+   "id": "nice",
+   "names": {
+    "tr": "Nice",
+    "en": "Nice"
+   },
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "currency": "EUR",
+   "lat": 43.7102,
+   "lng": 7.262,
+   "eventCount": 65,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "OpenAgenda",
+     "ok": true,
+     "count": 65,
+     "checkedAt": "2026-12-26T07:58:32+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/nice/2026-12.80b1961627c5e836.json",
+     "count": 65,
+     "sha": "80b1961627c5e836",
+     "bytes": 59356
+    }
+   ],
+   "storeSafe": 65
+  },
+  {
+   "id": "osaka",
+   "names": {
+    "tr": "Osaka",
+    "en": "Osaka"
+   },
+   "country": "JP",
+   "timezone": "Asia/Tokyo",
+   "currency": "JPY",
+   "lat": 34.6937,
+   "lng": 135.5023,
+   "eventCount": 23,
+   "updatedAt": "2026-12-26T20:01:20+09:00",
+   "sources": [
+    {
+     "name": "Osaka Prefecture Events",
+     "ok": true,
+     "count": 23,
+     "checkedAt": "2026-12-26T15:58:32+09:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/osaka/2026-12.474eff37f62f0b83.json",
+     "count": 5,
+     "sha": "474eff37f62f0b83",
+     "bytes": 4160
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/osaka/2027-01.77f16599eef17c33.json",
+     "count": 18,
+     "sha": "77f16599eef17c33",
+     "bytes": 15579
+    }
+   ],
+   "storeSafe": 23
+  },
+  {
+   "id": "oslo",
+   "names": {
+    "tr": "Oslo",
+    "en": "Oslo"
+   },
+   "country": "NO",
+   "timezone": "Europe/Oslo",
+   "currency": "NOK",
+   "lat": 59.9139,
+   "lng": 10.7522,
+   "eventCount": 224,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Operaen",
+     "ok": true,
+     "count": 93,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    },
+    {
+     "name": "Oslo Konserthus",
+     "ok": true,
+     "count": 137,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/oslo/2026-12.f218e769c2501484.json",
+     "count": 2,
+     "sha": "f218e769c2501484",
+     "bytes": 2372
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/oslo/2027-01.d9e59dc27de930c0.json",
+     "count": 53,
+     "sha": "d9e59dc27de930c0",
+     "bytes": 50379
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/oslo/2027-02.3980ced036c9cc0c.json",
+     "count": 67,
+     "sha": "3980ced036c9cc0c",
+     "bytes": 64738
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/oslo/2027-03.dd4e848d5b1fc9d4.json",
+     "count": 43,
+     "sha": "dd4e848d5b1fc9d4",
+     "bytes": 41463
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/oslo/2027-04.9ce6777f854c76ec.json",
+     "count": 25,
+     "sha": "9ce6777f854c76ec",
+     "bytes": 19367
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/oslo/2027-05.b77291256a3882d7.json",
+     "count": 11,
+     "sha": "b77291256a3882d7",
+     "bytes": 8577
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/oslo/2027-06.57d258feeb1ad8ba.json",
+     "count": 5,
+     "sha": "57d258feeb1ad8ba",
+     "bytes": 3914
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/oslo/2027-08.124682214d870a45.json",
+     "count": 1,
+     "sha": "124682214d870a45",
+     "bytes": 801
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/oslo/2027-09.f5e0516ae3fd672f.json",
+     "count": 4,
+     "sha": "f5e0516ae3fd672f",
+     "bytes": 3207
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/oslo/2027-10.a2f545b6b7c31a14.json",
+     "count": 5,
+     "sha": "a2f545b6b7c31a14",
+     "bytes": 4000
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/oslo/2027-11.275c2033dc82925e.json",
+     "count": 5,
+     "sha": "275c2033dc82925e",
+     "bytes": 3883
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/oslo/2027-12.77a34a0939aec3c7.json",
+     "count": 3,
+     "sha": "77a34a0939aec3c7",
+     "bytes": 2307
+    }
+   ],
+   "storeSafe": 224
+  },
+  {
+   "id": "palermo",
+   "names": {
+    "tr": "Palermo",
+    "en": "Palermo"
+   },
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "currency": "EUR",
+   "lat": 38.1157,
+   "lng": 13.3615,
+   "eventCount": 193,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Teatro Massimo",
+     "ok": true,
+     "count": 227,
+     "checkedAt": "2026-12-26T07:58:32+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/palermo/2026-12.c0f1a976093a86ed.json",
+     "count": 4,
+     "sha": "c0f1a976093a86ed",
+     "bytes": 2152
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/palermo/2027-01.ae4391a1ba64927d.json",
+     "count": 24,
+     "sha": "ae4391a1ba64927d",
+     "bytes": 12557
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/palermo/2027-02.9e13462c462bdd2e.json",
+     "count": 16,
+     "sha": "9e13462c462bdd2e",
+     "bytes": 8417
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/palermo/2027-03.50189169bc119574.json",
+     "count": 32,
+     "sha": "50189169bc119574",
+     "bytes": 16924
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/palermo/2027-04.6ad45ebbe15567b4.json",
+     "count": 36,
+     "sha": "6ad45ebbe15567b4",
+     "bytes": 19049
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/palermo/2027-05.d96dfe36a05c2c57.json",
+     "count": 22,
+     "sha": "d96dfe36a05c2c57",
+     "bytes": 11605
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/palermo/2027-06.d123ccec236ddd42.json",
+     "count": 10,
+     "sha": "d123ccec236ddd42",
+     "bytes": 5095
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/palermo/2027-09.ad7d517e995b983d.json",
+     "count": 14,
+     "sha": "ad7d517e995b983d",
+     "bytes": 7701
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/palermo/2027-10.111b5e518b4daa5c.json",
+     "count": 9,
+     "sha": "111b5e518b4daa5c",
+     "bytes": 4846
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/palermo/2027-11.28543f2f8f259739.json",
+     "count": 15,
+     "sha": "28543f2f8f259739",
+     "bytes": 7692
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/palermo/2027-12.61ff675af946704c.json",
+     "count": 11,
+     "sha": "61ff675af946704c",
+     "bytes": 5745
+    }
+   ],
+   "storeSafe": 193
+  },
+  {
+   "id": "paris",
+   "names": {
+    "tr": "Paris",
+    "en": "Paris"
+   },
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "currency": "EUR",
+   "lat": 48.8566,
+   "lng": 2.3522,
+   "eventCount": 10260,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "ok": true,
+     "count": 4598,
+     "checkedAt": "2026-12-26T07:58:32+01:00"
+    },
+    {
+     "name": "OpenAgenda",
+     "ok": true,
+     "count": 6166,
+     "checkedAt": "2026-12-26T07:58:32+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/paris/2026-12.ee5b0eb14489b3bc.json",
+     "count": 1557,
+     "sha": "ee5b0eb14489b3bc",
+     "bytes": 1571864
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/paris/2027-01.a176410cccec2de7.json",
+     "count": 3379,
+     "sha": "a176410cccec2de7",
+     "bytes": 3394788
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/paris/2027-02.33a37229f09131eb.json",
+     "count": 1749,
+     "sha": "33a37229f09131eb",
+     "bytes": 1784928
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/paris/2027-03.4e88b714f44fc3ca.json",
+     "count": 1491,
+     "sha": "4e88b714f44fc3ca",
+     "bytes": 1513605
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/paris/2027-04.7de5c874c6f1039d.json",
+     "count": 865,
+     "sha": "7de5c874c6f1039d",
+     "bytes": 867892
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/paris/2027-05.30b57331e69b99f0.json",
+     "count": 631,
+     "sha": "30b57331e69b99f0",
+     "bytes": 642790
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/paris/2027-06.4c5cb7aa81ea1f91.json",
+     "count": 449,
+     "sha": "4c5cb7aa81ea1f91",
+     "bytes": 450247
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/paris/2027-07.6a709c70d30107c2.json",
+     "count": 77,
+     "sha": "6a709c70d30107c2",
+     "bytes": 77490
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/paris/2027-08.2cf31860e4e5f277.json",
+     "count": 14,
+     "sha": "2cf31860e4e5f277",
+     "bytes": 15338
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/paris/2027-09.386d36e1def45626.json",
+     "count": 13,
+     "sha": "386d36e1def45626",
+     "bytes": 14040
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/paris/2027-10.0d3803bf6e0c02db.json",
+     "count": 14,
+     "sha": "0d3803bf6e0c02db",
+     "bytes": 14129
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/paris/2027-11.67bef54138ed12a3.json",
+     "count": 14,
+     "sha": "67bef54138ed12a3",
+     "bytes": 14908
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/paris/2027-12.38198a0fe81c1737.json",
+     "count": 7,
+     "sha": "38198a0fe81c1737",
+     "bytes": 7140
+    }
+   ],
+   "storeSafe": 10260
+  },
+  {
+   "id": "philadelphia",
+   "names": {
+    "tr": "Filadelfiya",
+    "en": "Philadelphia"
+   },
+   "country": "US",
+   "timezone": "America/New_York",
+   "currency": "USD",
+   "lat": 39.9526,
+   "lng": -75.1652,
+   "eventCount": 24,
+   "updatedAt": "2026-12-26T06:01:20-05:00",
+   "sources": [
+    {
+     "name": "Wilma Theater",
+     "ok": true,
+     "count": 266,
+     "checkedAt": "2026-12-26T01:58:33-05:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-03",
+     "path": "cities/philadelphia/2027-03.c0fb2cf207149dc5.json",
+     "count": 2,
+     "sha": "c0fb2cf207149dc5",
+     "bytes": 2524
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/philadelphia/2027-04.666274560b2a9125.json",
+     "count": 11,
+     "sha": "666274560b2a9125",
+     "bytes": 13567
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/philadelphia/2027-06.719c4b09ea7b7635.json",
+     "count": 11,
+     "sha": "719c4b09ea7b7635",
+     "bytes": 11290
+    }
+   ],
+   "storeSafe": 24
+  },
+  {
+   "id": "podgorica",
+   "names": {
+    "tr": "Podgorica",
+    "en": "Podgorica"
+   },
+   "country": "ME",
+   "timezone": "Europe/Podgorica",
+   "currency": "EUR",
+   "lat": 42.4304,
+   "lng": 19.2594,
+   "eventCount": 1,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "CNP Repertoar",
+     "ok": true,
+     "count": 1,
+     "checkedAt": "2026-12-26T07:58:31+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/podgorica/2026-12.c7f3e297ec0ef1e3.json",
+     "count": 1,
+     "sha": "c7f3e297ec0ef1e3",
+     "bytes": 534
+    }
+   ],
+   "storeSafe": 1
+  },
+  {
+   "id": "portland",
+   "names": {
+    "tr": "Portland",
+    "en": "Portland"
+   },
+   "country": "US",
+   "timezone": "America/Los_Angeles",
+   "currency": "USD",
+   "lat": 45.5152,
+   "lng": -122.6784,
+   "eventCount": 61,
+   "updatedAt": "2026-12-26T03:01:20-08:00",
+   "sources": [
+    {
+     "name": "Crystal Ballroom",
+     "ok": true,
+     "count": 137,
+     "checkedAt": "2026-12-25T22:58:32-08:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/portland/2026-12.828899bf8781204e.json",
+     "count": 3,
+     "sha": "828899bf8781204e",
+     "bytes": 3060
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/portland/2027-01.8f994ca655d552d9.json",
+     "count": 17,
+     "sha": "8f994ca655d552d9",
+     "bytes": 16698
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/portland/2027-02.15cea1bb8eff0614.json",
+     "count": 13,
+     "sha": "15cea1bb8eff0614",
+     "bytes": 11774
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/portland/2027-03.8d80589b64c2a31a.json",
+     "count": 7,
+     "sha": "8d80589b64c2a31a",
+     "bytes": 6040
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/portland/2027-04.2a9673797cee2db7.json",
+     "count": 7,
+     "sha": "2a9673797cee2db7",
+     "bytes": 6105
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/portland/2027-05.3935bd4b4bc88fa4.json",
+     "count": 9,
+     "sha": "3935bd4b4bc88fa4",
+     "bytes": 7667
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/portland/2027-06.60f1d265fe0391cc.json",
+     "count": 3,
+     "sha": "60f1d265fe0391cc",
+     "bytes": 3153
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/portland/2027-07.a59e9f7a9989ffdc.json",
+     "count": 1,
+     "sha": "a59e9f7a9989ffdc",
+     "bytes": 896
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/portland/2027-10.85c74e396d38fe1c.json",
+     "count": 1,
+     "sha": "85c74e396d38fe1c",
+     "bytes": 1130
+    }
+   ],
+   "storeSafe": 61
+  },
+  {
+   "id": "poznan",
+   "names": {
+    "tr": "Poznan",
+    "en": "Poznań"
+   },
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "currency": "PLN",
+   "lat": 52.4064,
+   "lng": 16.9252,
+   "eventCount": 48,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Teatr Wielki Poznań",
+     "ok": true,
+     "count": 48,
+     "checkedAt": "2026-12-26T07:58:33+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/poznan/2026-12.9de180c44ccb2945.json",
+     "count": 3,
+     "sha": "9de180c44ccb2945",
+     "bytes": 1851
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/poznan/2027-01.d5901712fbcc5eab.json",
+     "count": 24,
+     "sha": "d5901712fbcc5eab",
+     "bytes": 14476
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/poznan/2027-02.9ddba2a231d3573e.json",
+     "count": 16,
+     "sha": "9ddba2a231d3573e",
+     "bytes": 9863
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/poznan/2027-03.8941ac943c56a6dd.json",
+     "count": 5,
+     "sha": "8941ac943c56a6dd",
+     "bytes": 3130
+    }
+   ],
+   "storeSafe": 48
+  },
+  {
+   "id": "prague",
+   "names": {
+    "tr": "Prag",
+    "en": "Prague"
+   },
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "currency": "CZK",
+   "lat": 50.0755,
+   "lng": 14.4378,
+   "eventCount": 524,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "National Theatre Prague",
+     "ok": true,
+     "count": 524,
+     "checkedAt": "2026-12-26T07:58:28+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/prague/2026-12.9396af70bbdf2d69.json",
+     "count": 22,
+     "sha": "9396af70bbdf2d69",
+     "bytes": 11901
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/prague/2027-01.a14ee8c9af50f4f9.json",
+     "count": 90,
+     "sha": "a14ee8c9af50f4f9",
+     "bytes": 47451
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/prague/2027-02.029c61ef0ef4a2bb.json",
+     "count": 76,
+     "sha": "029c61ef0ef4a2bb",
+     "bytes": 39414
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/prague/2027-03.79ffa59f051155f1.json",
+     "count": 85,
+     "sha": "79ffa59f051155f1",
+     "bytes": 44504
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/prague/2027-04.576cfe54db263fed.json",
+     "count": 83,
+     "sha": "576cfe54db263fed",
+     "bytes": 43344
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/prague/2027-05.22f92459e90e3f4f.json",
+     "count": 84,
+     "sha": "22f92459e90e3f4f",
+     "bytes": 43980
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/prague/2027-06.0cf271a46f2bdc62.json",
+     "count": 84,
+     "sha": "0cf271a46f2bdc62",
+     "bytes": 43735
+    }
+   ],
+   "storeSafe": 524
+  },
+  {
+   "id": "reykjavik",
+   "names": {
+    "tr": "Reykjavik",
+    "en": "Reykjavík"
+   },
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik",
+   "currency": "ISK",
+   "lat": 64.1466,
+   "lng": -21.9426,
+   "eventCount": 30,
+   "updatedAt": "2026-12-26T11:01:20+00:00",
+   "sources": [
+    {
+     "name": "Harpa",
+     "ok": true,
+     "count": 30,
+     "checkedAt": "2026-12-26T06:58:32+00:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/reykjavik/2026-12.1c269f164495f317.json",
+     "count": 4,
+     "sha": "1c269f164495f317",
+     "bytes": 2555
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/reykjavik/2027-01.bc841476e13de84e.json",
+     "count": 26,
+     "sha": "bc841476e13de84e",
+     "bytes": 16485
+    }
+   ],
+   "storeSafe": 30
+  },
+  {
+   "id": "rome",
+   "names": {
+    "tr": "Roma",
+    "en": "Rome"
+   },
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "currency": "EUR",
+   "lat": 41.9028,
+   "lng": 12.4964,
+   "eventCount": 15,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Santa Cecilia",
+     "ok": true,
+     "count": 15,
+     "checkedAt": "2026-12-26T07:58:31+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-01",
+     "path": "cities/rome/2027-01.a35a54122f5b0064.json",
+     "count": 15,
+     "sha": "a35a54122f5b0064",
+     "bytes": 10134
+    }
+   ],
+   "storeSafe": 15
+  },
+  {
+   "id": "samsun",
+   "names": {
+    "tr": "Samsun",
+    "en": "Samsun"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 41.2867,
+   "lng": 36.33,
+   "eventCount": 4,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Samsun Büyükşehir Belediyesi",
+     "ok": true,
+     "count": 2,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    },
+    {
+     "name": "Ondokuz Mayıs Üniversitesi",
+     "ok": true,
+     "count": 2,
+     "checkedAt": "2026-12-26T09:58:28+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/samsun/2026-12.cf4de779eb84ac69.json",
+     "count": 4,
+     "sha": "cf4de779eb84ac69",
+     "bytes": 2713
+    }
+   ],
+   "storeSafe": 4
+  },
+  {
+   "id": "san-francisco",
+   "names": {
+    "tr": "San Francisco",
+    "en": "San Francisco"
+   },
+   "country": "US",
+   "timezone": "America/Los_Angeles",
+   "currency": "USD",
+   "lat": 37.7749,
+   "lng": -122.4194,
+   "eventCount": 630,
+   "updatedAt": "2026-12-26T03:01:20-08:00",
+   "sources": [
+    {
+     "name": "American Conservatory Theater",
+     "ok": true,
+     "count": 6,
+     "checkedAt": "2026-12-25T22:58:32-08:00"
+    },
+    {
+     "name": "San Francisco Public Library",
+     "ok": true,
+     "count": 657,
+     "checkedAt": "2026-12-25T22:58:32-08:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/san-francisco/2026-12.26b98db132dfbe2a.json",
+     "count": 111,
+     "sha": "26b98db132dfbe2a",
+     "bytes": 95886
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/san-francisco/2027-01.80c27c043f2f24fd.json",
+     "count": 516,
+     "sha": "80c27c043f2f24fd",
+     "bytes": 452537
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/san-francisco/2027-02.71f4d01f7220ae52.json",
+     "count": 1,
+     "sha": "71f4d01f7220ae52",
+     "bytes": 999
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/san-francisco/2027-04.88ff25b0d680d765.json",
+     "count": 1,
+     "sha": "88ff25b0d680d765",
+     "bytes": 948
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/san-francisco/2027-05.ca37f6e410843cde.json",
+     "count": 1,
+     "sha": "ca37f6e410843cde",
+     "bytes": 960
+    }
+   ],
+   "storeSafe": 630
+  },
+  {
+   "id": "sapporo",
+   "names": {
+    "tr": "Sapporo",
+    "en": "Sapporo"
+   },
+   "country": "JP",
+   "timezone": "Asia/Tokyo",
+   "currency": "JPY",
+   "lat": 43.0618,
+   "lng": 141.3545,
+   "eventCount": 66,
+   "updatedAt": "2026-12-26T20:01:20+09:00",
+   "sources": [
+    {
+     "name": "Kitara",
+     "ok": true,
+     "count": 66,
+     "checkedAt": "2026-12-26T15:58:31+09:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/sapporo/2026-12.4897ebef3e751cd3.json",
+     "count": 4,
+     "sha": "4897ebef3e751cd3",
+     "bytes": 2565
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/sapporo/2027-01.959b1ab466aa530d.json",
+     "count": 26,
+     "sha": "959b1ab466aa530d",
+     "bytes": 16608
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/sapporo/2027-02.1d23bfd9a13b45ce.json",
+     "count": 14,
+     "sha": "1d23bfd9a13b45ce",
+     "bytes": 9806
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/sapporo/2027-03.1b36142062d39a51.json",
+     "count": 16,
+     "sha": "1b36142062d39a51",
+     "bytes": 10734
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/sapporo/2027-04.90510a86a51125c7.json",
+     "count": 6,
+     "sha": "90510a86a51125c7",
+     "bytes": 3870
+    }
+   ],
+   "storeSafe": 66
+  },
+  {
+   "id": "sarajevo",
+   "names": {
+    "tr": "Saraybosna",
+    "en": "Sarajevo"
+   },
+   "country": "BA",
+   "timezone": "Europe/Sarajevo",
+   "currency": "BAM",
+   "lat": 43.8563,
+   "lng": 18.4131,
+   "eventCount": 25,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "National Theatre Sarajevo",
+     "ok": true,
+     "count": 25,
+     "checkedAt": "2026-12-26T07:58:32+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/sarajevo/2026-12.e4c1518c911270f9.json",
+     "count": 4,
+     "sha": "e4c1518c911270f9",
+     "bytes": 2746
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/sarajevo/2027-01.967096897aa13a04.json",
+     "count": 16,
+     "sha": "967096897aa13a04",
+     "bytes": 13102
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/sarajevo/2027-02.445d76c08f1cfdc8.json",
+     "count": 5,
+     "sha": "445d76c08f1cfdc8",
+     "bytes": 4001
+    }
+   ],
+   "storeSafe": 25
+  },
+  {
+   "id": "seattle",
+   "names": {
+    "tr": "Seattle",
+    "en": "Seattle"
+   },
+   "country": "US",
+   "timezone": "America/Los_Angeles",
+   "currency": "USD",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "eventCount": 570,
+   "updatedAt": "2026-12-26T03:01:20-08:00",
+   "sources": [
+    {
+     "name": "Seattle Center",
+     "ok": true,
+     "count": 582,
+     "checkedAt": "2026-12-25T22:58:32-08:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/seattle/2026-12.7c30225bd167dc16.json",
+     "count": 49,
+     "sha": "7c30225bd167dc16",
+     "bytes": 26368
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/seattle/2027-01.945b16b987bc1621.json",
+     "count": 83,
+     "sha": "945b16b987bc1621",
+     "bytes": 44369
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/seattle/2027-02.5dcdf64ca070e6b1.json",
+     "count": 112,
+     "sha": "5dcdf64ca070e6b1",
+     "bytes": 59669
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/seattle/2027-03.939a83ba45dbdc63.json",
+     "count": 99,
+     "sha": "939a83ba45dbdc63",
+     "bytes": 53129
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/seattle/2027-04.1e816e08efcfd909.json",
+     "count": 99,
+     "sha": "1e816e08efcfd909",
+     "bytes": 51620
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/seattle/2027-05.96632a6263b0cc3c.json",
+     "count": 95,
+     "sha": "96632a6263b0cc3c",
+     "bytes": 50314
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/seattle/2027-06.bca16860975ee7c9.json",
+     "count": 22,
+     "sha": "bca16860975ee7c9",
+     "bytes": 12171
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/seattle/2027-07.6cd724f1f05c6afd.json",
+     "count": 6,
+     "sha": "6cd724f1f05c6afd",
+     "bytes": 3069
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/seattle/2027-08.1014a8f5ad75f5c4.json",
+     "count": 4,
+     "sha": "1014a8f5ad75f5c4",
+     "bytes": 2079
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/seattle/2027-09.f12c5062c3f4bab2.json",
+     "count": 1,
+     "sha": "f12c5062c3f4bab2",
+     "bytes": 580
+    }
+   ],
+   "storeSafe": 570
+  },
+  {
+   "id": "sofia",
+   "names": {
+    "tr": "Sofya",
+    "en": "Sofia"
+   },
+   "country": "BG",
+   "timezone": "Europe/Sofia",
+   "currency": "EUR",
+   "lat": 42.6977,
+   "lng": 23.3219,
+   "eventCount": 36,
+   "updatedAt": "2026-12-26T13:01:20+02:00",
+   "sources": [
+    {
+     "name": "Bilet.bg",
+     "ok": true,
+     "count": 36,
+     "checkedAt": "2026-12-26T08:58:32+02:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/sofia/2026-12.e906ccc68fceffa5.json",
+     "count": 23,
+     "sha": "e906ccc68fceffa5",
+     "bytes": 37215
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/sofia/2027-01.cb30b813139dd41f.json",
+     "count": 10,
+     "sha": "cb30b813139dd41f",
+     "bytes": 17351
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/sofia/2027-04.e931a5e184e1b82b.json",
+     "count": 1,
+     "sha": "e931a5e184e1b82b",
+     "bytes": 1652
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/sofia/2027-05.bec510c0ae838107.json",
+     "count": 1,
+     "sha": "bec510c0ae838107",
+     "bytes": 2003
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/sofia/2027-06.70a0792f9f8495b1.json",
+     "count": 1,
+     "sha": "70a0792f9f8495b1",
+     "bytes": 1590
+    }
+   ],
+   "storeSafe": 36
+  },
+  {
+   "id": "strasbourg",
+   "names": {
+    "tr": "Strazburg",
+    "en": "Strasbourg"
+   },
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "currency": "EUR",
+   "lat": 48.5734,
+   "lng": 7.7521,
+   "eventCount": 40,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "OpenAgenda",
+     "ok": true,
+     "count": 40,
+     "checkedAt": "2026-12-26T07:58:34+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/strasbourg/2026-12.f6740eae2f250188.json",
+     "count": 2,
+     "sha": "f6740eae2f250188",
+     "bytes": 2341
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/strasbourg/2027-01.bdcef63ef7c54955.json",
+     "count": 14,
+     "sha": "bdcef63ef7c54955",
+     "bytes": 15926
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/strasbourg/2027-02.c03e8fc246d7ab14.json",
+     "count": 9,
+     "sha": "c03e8fc246d7ab14",
+     "bytes": 10291
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/strasbourg/2027-03.5b16cbde20687200.json",
+     "count": 11,
+     "sha": "5b16cbde20687200",
+     "bytes": 12342
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/strasbourg/2027-04.267564e5e65396d8.json",
+     "count": 3,
+     "sha": "267564e5e65396d8",
+     "bytes": 3281
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/strasbourg/2027-05.9e9b16b6579db56b.json",
+     "count": 1,
+     "sha": "9e9b16b6579db56b",
+     "bytes": 1059
+    }
+   ],
+   "storeSafe": 40
+  },
+  {
+   "id": "tallinn",
+   "names": {
+    "tr": "Tallinn",
+    "en": "Tallinn"
+   },
+   "country": "EE",
+   "timezone": "Europe/Tallinn",
+   "currency": "EUR",
+   "lat": 59.437,
+   "lng": 24.7536,
+   "eventCount": 27,
+   "updatedAt": "2026-12-26T13:01:20+02:00",
+   "sources": [
+    {
+     "name": "Estonia Concert Hall",
+     "ok": true,
+     "count": 10,
+     "checkedAt": "2026-12-26T08:58:32+02:00"
+    },
+    {
+     "name": "ERSO",
+     "ok": true,
+     "count": 17,
+     "checkedAt": "2026-12-26T08:58:32+02:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/tallinn/2026-12.dfe4a3b4557c42a7.json",
+     "count": 5,
+     "sha": "dfe4a3b4557c42a7",
+     "bytes": 2692
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/tallinn/2027-01.bc839eae1ea90d0d.json",
+     "count": 12,
+     "sha": "bc839eae1ea90d0d",
+     "bytes": 6926
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/tallinn/2027-02.dfe478dac93b9241.json",
+     "count": 3,
+     "sha": "dfe478dac93b9241",
+     "bytes": 1754
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/tallinn/2027-03.680b7dd0f55fb618.json",
+     "count": 5,
+     "sha": "680b7dd0f55fb618",
+     "bytes": 2933
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/tallinn/2027-04.ff4590811cb4820e.json",
+     "count": 2,
+     "sha": "ff4590811cb4820e",
+     "bytes": 1198
+    }
+   ],
+   "storeSafe": 27
+  },
+  {
+   "id": "tekirdag",
+   "names": {
+    "tr": "Tekirdağ",
+    "en": "Tekirdag"
+   },
+   "country": "TR",
+   "timezone": "Europe/Istanbul",
+   "currency": "TRY",
+   "lat": 41.1,
+   "lng": 27.65,
+   "eventCount": 2,
+   "updatedAt": "2026-12-26T14:01:20+03:00",
+   "sources": [
+    {
+     "name": "Tekirdağ Büyükşehir Belediyesi",
+     "ok": true,
+     "count": 2,
+     "checkedAt": "2026-12-26T09:58:34+03:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/tekirdag/2026-12.fe3bc004c90ce59b.json",
+     "count": 2,
+     "sha": "fe3bc004c90ce59b",
+     "bytes": 1220
+    }
+   ],
+   "storeSafe": 2
+  },
+  {
+   "id": "thessaloniki",
+   "names": {
+    "tr": "Selanik",
+    "en": "Thessaloniki"
+   },
+   "country": "GR",
+   "timezone": "Europe/Athens",
+   "currency": "EUR",
+   "lat": 40.6401,
+   "lng": 22.9444,
+   "eventCount": 3,
+   "updatedAt": "2026-12-26T13:01:20+02:00",
+   "sources": [
+    {
+     "name": "Thessaloniki State Symphony Orchestra",
+     "ok": true,
+     "count": 3,
+     "checkedAt": "2026-12-26T08:58:31+02:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2027-01",
+     "path": "cities/thessaloniki/2027-01.2c16e1d056e8abfb.json",
+     "count": 3,
+     "sha": "2c16e1d056e8abfb",
+     "bytes": 2555
+    }
+   ],
+   "storeSafe": 3
+  },
+  {
+   "id": "toronto",
+   "names": {
+    "tr": "Toronto",
+    "en": "Toronto"
+   },
+   "country": "CA",
+   "timezone": "America/Toronto",
+   "currency": "CAD",
+   "lat": 43.6532,
+   "lng": -79.3832,
+   "eventCount": 3567,
+   "updatedAt": "2026-12-26T06:01:20-05:00",
+   "sources": [
+    {
+     "name": "Toronto Public Library",
+     "ok": true,
+     "count": 4542,
+     "checkedAt": "2026-12-26T01:58:34-05:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/toronto/2026-12.0d748d6d2c407e3f.json",
+     "count": 187,
+     "sha": "0d748d6d2c407e3f",
+     "bytes": 151861
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/toronto/2027-01.45e3388d6fb631b2.json",
+     "count": 973,
+     "sha": "45e3388d6fb631b2",
+     "bytes": 831000
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/toronto/2027-02.0c3d1c2d4fd778fd.json",
+     "count": 569,
+     "sha": "0c3d1c2d4fd778fd",
+     "bytes": 492806
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/toronto/2027-03.128957ad373688b7.json",
+     "count": 410,
+     "sha": "128957ad373688b7",
+     "bytes": 346669
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/toronto/2027-04.d5e87bb3dfa655fa.json",
+     "count": 288,
+     "sha": "d5e87bb3dfa655fa",
+     "bytes": 242021
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/toronto/2027-05.bac5ef29ac38e46f.json",
+     "count": 261,
+     "sha": "bac5ef29ac38e46f",
+     "bytes": 221897
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/toronto/2027-06.1d2a677f72445ead.json",
+     "count": 252,
+     "sha": "1d2a677f72445ead",
+     "bytes": 211949
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/toronto/2027-07.68531134db4f4131.json",
+     "count": 113,
+     "sha": "68531134db4f4131",
+     "bytes": 89037
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/toronto/2027-08.481d0bff86b50fe7.json",
+     "count": 108,
+     "sha": "481d0bff86b50fe7",
+     "bytes": 85133
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/toronto/2027-09.7ead2f0f006549c3.json",
+     "count": 89,
+     "sha": "7ead2f0f006549c3",
+     "bytes": 69965
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/toronto/2027-10.1f8a62654e026072.json",
+     "count": 97,
+     "sha": "1f8a62654e026072",
+     "bytes": 76506
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/toronto/2027-11.ff5ab7137f5a9d94.json",
+     "count": 96,
+     "sha": "ff5ab7137f5a9d94",
+     "bytes": 75814
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/toronto/2027-12.0bc58cddd5b9fb82.json",
+     "count": 71,
+     "sha": "0bc58cddd5b9fb82",
+     "bytes": 56146
+    },
+    {
+     "month": "2028-01",
+     "path": "cities/toronto/2028-01.1be56f72d35b4e64.json",
+     "count": 5,
+     "sha": "1be56f72d35b4e64",
+     "bytes": 3807
+    },
+    {
+     "month": "2028-02",
+     "path": "cities/toronto/2028-02.0af46248459096e0.json",
+     "count": 5,
+     "sha": "0af46248459096e0",
+     "bytes": 3807
+    },
+    {
+     "month": "2028-03",
+     "path": "cities/toronto/2028-03.3aaed27c71ae8e13.json",
+     "count": 5,
+     "sha": "3aaed27c71ae8e13",
+     "bytes": 3807
+    },
+    {
+     "month": "2028-04",
+     "path": "cities/toronto/2028-04.7f5de290b84a79cf.json",
+     "count": 5,
+     "sha": "7f5de290b84a79cf",
+     "bytes": 3775
+    },
+    {
+     "month": "2028-05",
+     "path": "cities/toronto/2028-05.edf4426741e71b4b.json",
+     "count": 4,
+     "sha": "edf4426741e71b4b",
+     "bytes": 3033
+    },
+    {
+     "month": "2028-06",
+     "path": "cities/toronto/2028-06.4ef8ff5957d540a4.json",
+     "count": 4,
+     "sha": "4ef8ff5957d540a4",
+     "bytes": 3033
+    },
+    {
+     "month": "2028-07",
+     "path": "cities/toronto/2028-07.ca53948407c573c4.json",
+     "count": 5,
+     "sha": "ca53948407c573c4",
+     "bytes": 3775
+    },
+    {
+     "month": "2028-08",
+     "path": "cities/toronto/2028-08.8df4a2dfa2ceee2d.json",
+     "count": 4,
+     "sha": "8df4a2dfa2ceee2d",
+     "bytes": 3033
+    },
+    {
+     "month": "2028-09",
+     "path": "cities/toronto/2028-09.99d7cc30ca1cb916.json",
+     "count": 5,
+     "sha": "99d7cc30ca1cb916",
+     "bytes": 3775
+    },
+    {
+     "month": "2028-10",
+     "path": "cities/toronto/2028-10.74642bcfe71f8e21.json",
+     "count": 4,
+     "sha": "74642bcfe71f8e21",
+     "bytes": 3033
+    },
+    {
+     "month": "2028-11",
+     "path": "cities/toronto/2028-11.2c83b79fec2cb1e1.json",
+     "count": 4,
+     "sha": "2c83b79fec2cb1e1",
+     "bytes": 3033
+    },
+    {
+     "month": "2028-12",
+     "path": "cities/toronto/2028-12.b8bd67874f4bf3c5.json",
+     "count": 3,
+     "sha": "b8bd67874f4bf3c5",
+     "bytes": 2291
+    }
+   ],
+   "storeSafe": 3567
+  },
+  {
+   "id": "toulouse",
+   "names": {
+    "tr": "Toulouse",
+    "en": "Toulouse"
+   },
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "currency": "EUR",
+   "lat": 43.6047,
+   "lng": 1.4442,
+   "eventCount": 3014,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "OpenAgenda",
+     "ok": true,
+     "count": 3268,
+     "checkedAt": "2026-12-26T07:58:28+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/toulouse/2026-12.14eb3852ce25fbd5.json",
+     "count": 356,
+     "sha": "14eb3852ce25fbd5",
+     "bytes": 369772
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/toulouse/2027-01.0057c7a64b12a951.json",
+     "count": 1122,
+     "sha": "0057c7a64b12a951",
+     "bytes": 1156588
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/toulouse/2027-02.e385ba0d5f87673c.json",
+     "count": 617,
+     "sha": "e385ba0d5f87673c",
+     "bytes": 639548
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/toulouse/2027-03.b6f840f417c48c89.json",
+     "count": 436,
+     "sha": "b6f840f417c48c89",
+     "bytes": 430655
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/toulouse/2027-04.9d0f4c8b63c7762f.json",
+     "count": 195,
+     "sha": "9d0f4c8b63c7762f",
+     "bytes": 195274
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/toulouse/2027-05.b42bb0b3473d3fdd.json",
+     "count": 144,
+     "sha": "b42bb0b3473d3fdd",
+     "bytes": 144566
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/toulouse/2027-06.f7752a6892c1843b.json",
+     "count": 72,
+     "sha": "f7752a6892c1843b",
+     "bytes": 71509
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/toulouse/2027-07.92978054b615cf47.json",
+     "count": 15,
+     "sha": "92978054b615cf47",
+     "bytes": 13155
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/toulouse/2027-09.5fba698057c1a33e.json",
+     "count": 5,
+     "sha": "5fba698057c1a33e",
+     "bytes": 4985
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/toulouse/2027-10.d6fc2fc5339e9195.json",
+     "count": 9,
+     "sha": "d6fc2fc5339e9195",
+     "bytes": 8421
+    },
+    {
+     "month": "2027-11",
+     "path": "cities/toulouse/2027-11.31720bf121cf5f3d.json",
+     "count": 10,
+     "sha": "31720bf121cf5f3d",
+     "bytes": 9525
+    },
+    {
+     "month": "2027-12",
+     "path": "cities/toulouse/2027-12.9ae2ae495c6f90f3.json",
+     "count": 11,
+     "sha": "9ae2ae495c6f90f3",
+     "bytes": 10489
+    },
+    {
+     "month": "2028-01",
+     "path": "cities/toulouse/2028-01.b75c704772cbc3ac.json",
+     "count": 6,
+     "sha": "b75c704772cbc3ac",
+     "bytes": 5644
+    },
+    {
+     "month": "2028-02",
+     "path": "cities/toulouse/2028-02.842e283535f6ca86.json",
+     "count": 4,
+     "sha": "842e283535f6ca86",
+     "bytes": 3879
+    },
+    {
+     "month": "2028-03",
+     "path": "cities/toulouse/2028-03.1b5cd1d16147c1fd.json",
+     "count": 2,
+     "sha": "1b5cd1d16147c1fd",
+     "bytes": 2023
+    },
+    {
+     "month": "2028-04",
+     "path": "cities/toulouse/2028-04.9b1fb48b82687995.json",
+     "count": 6,
+     "sha": "9b1fb48b82687995",
+     "bytes": 5829
+    },
+    {
+     "month": "2028-05",
+     "path": "cities/toulouse/2028-05.2e2e74ed7b925ab1.json",
+     "count": 2,
+     "sha": "2e2e74ed7b925ab1",
+     "bytes": 1929
+    },
+    {
+     "month": "2028-09",
+     "path": "cities/toulouse/2028-09.69336bbde251f81d.json",
+     "count": 2,
+     "sha": "69336bbde251f81d",
+     "bytes": 2008
+    }
+   ],
+   "storeSafe": 3014
+  },
+  {
+   "id": "venice",
+   "names": {
+    "tr": "Venedik",
+    "en": "Venice"
+   },
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "currency": "EUR",
+   "lat": 45.4408,
+   "lng": 12.3155,
+   "eventCount": 148,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Teatro La Fenice",
+     "ok": true,
+     "count": 149,
+     "checkedAt": "2026-12-26T07:58:32+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/venice/2026-12.699b163a11deeb00.json",
+     "count": 3,
+     "sha": "699b163a11deeb00",
+     "bytes": 1801
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/venice/2027-01.1a11c4356a28c90e.json",
+     "count": 12,
+     "sha": "1a11c4356a28c90e",
+     "bytes": 7554
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/venice/2027-02.c5e16ec6ea1653b7.json",
+     "count": 21,
+     "sha": "c5e16ec6ea1653b7",
+     "bytes": 12561
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/venice/2027-03.438e994a49620710.json",
+     "count": 18,
+     "sha": "438e994a49620710",
+     "bytes": 10596
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/venice/2027-04.f9b602bdfc88abaf.json",
+     "count": 18,
+     "sha": "f9b602bdfc88abaf",
+     "bytes": 10151
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/venice/2027-05.89e125313dcb5dd1.json",
+     "count": 23,
+     "sha": "89e125313dcb5dd1",
+     "bytes": 13721
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/venice/2027-06.eac855225d988198.json",
+     "count": 11,
+     "sha": "eac855225d988198",
+     "bytes": 6456
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/venice/2027-07.fa3d0b81544133fe.json",
+     "count": 3,
+     "sha": "fa3d0b81544133fe",
+     "bytes": 1919
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/venice/2027-09.778e021b4a1f10c1.json",
+     "count": 19,
+     "sha": "778e021b4a1f10c1",
+     "bytes": 10719
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/venice/2027-10.3b78c1bbb89d166e.json",
+     "count": 20,
+     "sha": "3b78c1bbb89d166e",
+     "bytes": 12105
+    }
+   ],
+   "storeSafe": 148
+  },
+  {
+   "id": "vilnius",
+   "names": {
+    "tr": "Vilnius",
+    "en": "Vilnius"
+   },
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "currency": "EUR",
+   "lat": 54.6872,
+   "lng": 25.2797,
+   "eventCount": 191,
+   "updatedAt": "2026-12-26T13:01:20+02:00",
+   "sources": [
+    {
+     "name": "Lithuanian National Opera and Ballet Theatre",
+     "ok": true,
+     "count": 194,
+     "checkedAt": "2026-12-26T08:58:28+02:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/vilnius/2026-12.6378c2a0986c3789.json",
+     "count": 6,
+     "sha": "6378c2a0986c3789",
+     "bytes": 3784
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/vilnius/2027-01.ea78009faad90c1f.json",
+     "count": 37,
+     "sha": "ea78009faad90c1f",
+     "bytes": 21180
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/vilnius/2027-02.dcd9ace4f4e4e968.json",
+     "count": 32,
+     "sha": "dcd9ace4f4e4e968",
+     "bytes": 18109
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/vilnius/2027-03.057e5652f70e082d.json",
+     "count": 25,
+     "sha": "057e5652f70e082d",
+     "bytes": 13974
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/vilnius/2027-04.7d12d2fd7697b519.json",
+     "count": 36,
+     "sha": "7d12d2fd7697b519",
+     "bytes": 20016
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/vilnius/2027-05.82923c1dfdaec52d.json",
+     "count": 18,
+     "sha": "82923c1dfdaec52d",
+     "bytes": 10428
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/vilnius/2027-06.e2bf658f1261fae4.json",
+     "count": 8,
+     "sha": "e2bf658f1261fae4",
+     "bytes": 4533
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/vilnius/2027-07.aa177f872b9a6690.json",
+     "count": 1,
+     "sha": "aa177f872b9a6690",
+     "bytes": 631
+    },
+    {
+     "month": "2027-09",
+     "path": "cities/vilnius/2027-09.f618f419d22c2578.json",
+     "count": 14,
+     "sha": "f618f419d22c2578",
+     "bytes": 8202
+    },
+    {
+     "month": "2027-10",
+     "path": "cities/vilnius/2027-10.24cc2ec9cd7927a4.json",
+     "count": 14,
+     "sha": "24cc2ec9cd7927a4",
+     "bytes": 7987
+    }
+   ],
+   "storeSafe": 191
+  },
+  {
+   "id": "washington",
+   "names": {
+    "tr": "Washington",
+    "en": "Washington, DC"
+   },
+   "country": "US",
+   "timezone": "America/New_York",
+   "currency": "USD",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "eventCount": 1080,
+   "updatedAt": "2026-12-26T06:01:20-05:00",
+   "sources": [
+    {
+     "name": "National Portrait Gallery",
+     "ok": true,
+     "count": 32,
+     "checkedAt": "2026-12-26T01:58:32-05:00"
+    },
+    {
+     "name": "Anacostia Community Museum",
+     "ok": true,
+     "count": 29,
+     "checkedAt": "2026-12-26T01:58:32-05:00"
+    },
+    {
+     "name": "Smithsonian Events",
+     "ok": true,
+     "count": 1037,
+     "checkedAt": "2026-12-26T01:58:32-05:00"
+    },
+    {
+     "name": "The Anthem",
+     "ok": true,
+     "count": 51,
+     "checkedAt": "2026-12-26T01:58:32-05:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/washington/2026-12.6fa83a2ce3892d48.json",
+     "count": 79,
+     "sha": "6fa83a2ce3892d48",
+     "bytes": 52169
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/washington/2027-01.bb79da17d90537a6.json",
+     "count": 329,
+     "sha": "bb79da17d90537a6",
+     "bytes": 210304
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/washington/2027-02.bf4873526da8e7df.json",
+     "count": 195,
+     "sha": "bf4873526da8e7df",
+     "bytes": 125670
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/washington/2027-03.a88594586c4b1e1a.json",
+     "count": 146,
+     "sha": "a88594586c4b1e1a",
+     "bytes": 90843
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/washington/2027-04.1659f9a13afd8a03.json",
+     "count": 133,
+     "sha": "1659f9a13afd8a03",
+     "bytes": 82318
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/washington/2027-05.f800b45fc1a5ec21.json",
+     "count": 131,
+     "sha": "f800b45fc1a5ec21",
+     "bytes": 81009
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/washington/2027-06.40cb2de101f6f048.json",
+     "count": 66,
+     "sha": "40cb2de101f6f048",
+     "bytes": 40601
+    },
+    {
+     "month": "2027-08",
+     "path": "cities/washington/2027-08.98dea255039e4288.json",
+     "count": 1,
+     "sha": "98dea255039e4288",
+     "bytes": 741
+    }
+   ],
+   "storeSafe": 1080
+  },
+  {
+   "id": "wroclaw",
+   "names": {
+    "tr": "Wroclaw",
+    "en": "Wrocław"
+   },
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "currency": "PLN",
+   "lat": 51.1079,
+   "lng": 17.0385,
+   "eventCount": 157,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Opera Wrocławska",
+     "ok": true,
+     "count": 178,
+     "checkedAt": "2026-12-26T07:58:32+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/wroclaw/2026-12.e3fe0abfd917cbc5.json",
+     "count": 2,
+     "sha": "e3fe0abfd917cbc5",
+     "bytes": 1385
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/wroclaw/2027-01.0971da3911b74031.json",
+     "count": 26,
+     "sha": "0971da3911b74031",
+     "bytes": 17891
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/wroclaw/2027-02.d66f068d99de688c.json",
+     "count": 23,
+     "sha": "d66f068d99de688c",
+     "bytes": 15223
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/wroclaw/2027-03.fc5dabf2c5b79abe.json",
+     "count": 25,
+     "sha": "fc5dabf2c5b79abe",
+     "bytes": 16187
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/wroclaw/2027-04.4329cea86d7419cd.json",
+     "count": 29,
+     "sha": "4329cea86d7419cd",
+     "bytes": 18790
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/wroclaw/2027-05.ac687921a85a673f.json",
+     "count": 27,
+     "sha": "ac687921a85a673f",
+     "bytes": 18120
+    },
+    {
+     "month": "2027-06",
+     "path": "cities/wroclaw/2027-06.7c9c17c5f47132fe.json",
+     "count": 21,
+     "sha": "7c9c17c5f47132fe",
+     "bytes": 13753
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/wroclaw/2027-07.1fd982097068961d.json",
+     "count": 4,
+     "sha": "1fd982097068961d",
+     "bytes": 2529
+    }
+   ],
+   "storeSafe": 157
+  },
+  {
+   "id": "yerevan",
+   "names": {
+    "tr": "Erivan",
+    "en": "Yerevan"
+   },
+   "country": "AM",
+   "timezone": "Asia/Yerevan",
+   "currency": "AMD",
+   "lat": 40.1792,
+   "lng": 44.4991,
+   "eventCount": 74,
+   "updatedAt": "2026-12-26T15:01:20+04:00",
+   "sources": [
+    {
+     "name": "Yerevan Opera Theatre",
+     "ok": true,
+     "count": 74,
+     "checkedAt": "2026-12-26T10:58:31+04:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/yerevan/2026-12.062044732636ff1c.json",
+     "count": 14,
+     "sha": "062044732636ff1c",
+     "bytes": 10505
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/yerevan/2027-01.399353b3e4970f10.json",
+     "count": 22,
+     "sha": "399353b3e4970f10",
+     "bytes": 16005
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/yerevan/2027-02.2c83c80a372c242e.json",
+     "count": 17,
+     "sha": "2c83c80a372c242e",
+     "bytes": 12333
+    },
+    {
+     "month": "2027-03",
+     "path": "cities/yerevan/2027-03.06d89307d06d6163.json",
+     "count": 16,
+     "sha": "06d89307d06d6163",
+     "bytes": 11760
+    },
+    {
+     "month": "2027-04",
+     "path": "cities/yerevan/2027-04.293432bb15ccd471.json",
+     "count": 2,
+     "sha": "293432bb15ccd471",
+     "bytes": 1543
+    },
+    {
+     "month": "2027-05",
+     "path": "cities/yerevan/2027-05.7576128a7b30ed32.json",
+     "count": 1,
+     "sha": "7576128a7b30ed32",
+     "bytes": 756
+    },
+    {
+     "month": "2027-07",
+     "path": "cities/yerevan/2027-07.1455513cb1b4915a.json",
+     "count": 2,
+     "sha": "1455513cb1b4915a",
+     "bytes": 1565
+    }
+   ],
+   "storeSafe": 74
+  },
+  {
+   "id": "zagreb",
+   "names": {
+    "tr": "Zagreb",
+    "en": "Zagreb"
+   },
+   "country": "HR",
+   "timezone": "Europe/Zagreb",
+   "currency": "EUR",
+   "lat": 45.815,
+   "lng": 15.9819,
+   "eventCount": 49,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Koncertna dvorana Vatroslav Lisinski",
+     "ok": true,
+     "count": 50,
+     "checkedAt": "2026-12-26T07:58:32+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/zagreb/2026-12.b0cf93da906d9551.json",
+     "count": 5,
+     "sha": "b0cf93da906d9551",
+     "bytes": 3879
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/zagreb/2027-01.1f14865211355f45.json",
+     "count": 21,
+     "sha": "1f14865211355f45",
+     "bytes": 16103
+    },
+    {
+     "month": "2027-02",
+     "path": "cities/zagreb/2027-02.ed0ee83f977b3764.json",
+     "count": 23,
+     "sha": "ed0ee83f977b3764",
+     "bytes": 17500
+    }
+   ],
+   "storeSafe": 49
+  },
+  {
+   "id": "zurich",
+   "names": {
+    "tr": "Zürih",
+    "en": "Zurich"
+   },
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "currency": "CHF",
+   "lat": 47.3769,
+   "lng": 8.5417,
+   "eventCount": 24,
+   "updatedAt": "2026-12-26T12:01:20+01:00",
+   "sources": [
+    {
+     "name": "Opernhaus Zürich",
+     "ok": true,
+     "count": 50,
+     "checkedAt": "2026-12-26T07:58:34+01:00"
+    }
+   ],
+   "shards": [
+    {
+     "month": "2026-12",
+     "path": "cities/zurich/2026-12.ba07d6d53665afa1.json",
+     "count": 8,
+     "sha": "ba07d6d53665afa1",
+     "bytes": 7712
+    },
+    {
+     "month": "2027-01",
+     "path": "cities/zurich/2027-01.0f01a43a18e16a14.json",
+     "count": 16,
+     "sha": "0f01a43a18e16a14",
+     "bytes": 14357
+    }
+   ],
+   "storeSafe": 24
+  }
+ ],
+ "generatedAt": "2026-12-26T11:01:19+00:00",
+ "storeMode": true,
+ "crawledAt": "2026-12-26T08:31:19+00:00"
+}
