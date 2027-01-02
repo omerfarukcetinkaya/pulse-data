@@ -1,0 +1,57 @@
+{
+ "schemaVersion": 1,
+ "city": "manisa",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:03Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "manisa",
+   "title": "Boşanma Teklifi | Manisa",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-02T20:00:00+03:00",
+   "endsAt": "2027-02-02T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Manisa Büyükşehir Belediyesi Şehir Tiyatrosu",
+    "address": "Yarhasanlar, A, 1706. Sk. No:13, 45020 Manisa",
+    "lat": 38.6151382,
+    "lng": 27.4288564
+   },
+   "performers": [],
+   "description": "Tek Celse Komedi Merve Sevi ve Barbaros Uzunöner’den harika bir komedi.. İktidarı destekleyen bir adam ile muhalefeti destekleyen bir kadının ilişkisi tüm komik ayrıntıları ile sahnede. Farklı partilerin insanları birbirlerini severek bir koalisyon oluşturuyorlar. Adı evlilik olan bir koalisyon. Bu evlilikten istikrar bekleniyor ama pek beklendiği gibi olmuyor. Tartışmaların fitili tanıştıkları anda ateşleniyor ve o ateş hiç sönmüyor. Düğün gününü bile boş geçmiyorlar. Böyle bir evliliğin sonunda haliyle birbirlerine soruyorlar, “Benimle boşanır mısın?” SENİNLE EVLENİR MİYİM?, FREUD’UN…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/18122026095731-bosanma-teklifi-2025-bilet-passo.jpg",
+   "priceMin": 550.0,
+   "priceMax": 550.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-manisa-buyukehir-belediyesi-sehir-tiyatrosu-passo/14653319",
+     "priceMin": 550.0,
+     "priceMax": 550.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-manisa-buyukehir-belediyesi-sehir-tiyatrosu-passo/14653319",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

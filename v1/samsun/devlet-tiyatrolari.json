@@ -1,0 +1,82 @@
+{
+ "schemaVersion": 1,
+ "city": "samsun",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2027-01-02T12:49:19Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "Komşu Köyün Delisi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-19T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Aydın Gün Sahnesi",
+    "address": "Kale Mahallesi, Atatürk Bulvarı No:167, Atatürk Kültür Merkezi, İlkadım/Samsun"
+   },
+   "performers": [],
+   "description": "Yukarı Çavuldur köyünde muhtarlık seçimi yaklaşırken Halis ağa oy toplamak için “icraat” arayışına girer. Her köyde deli olduğunu ama kendi köylerinde eksik olduğunu fark eder ve icraat olarak şart olduğunu düşünür. Oyun, “deli” kavramını sorgularken, asıl deliliğin içimizde olduğunu mizahla ortaya koyar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/komsu-koyun-delisi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+     "fetchedAt": "2027-01-02T15:49:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:19+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "samsun",
+   "title": "Komşu Köyün Delisi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Aydın Gün Sahnesi",
+    "address": "Kale Mahallesi, Atatürk Bulvarı No:167, Atatürk Kültür Merkezi, İlkadım/Samsun"
+   },
+   "performers": [],
+   "description": "Yukarı Çavuldur köyünde muhtarlık seçimi yaklaşırken Halis ağa oy toplamak için “icraat” arayışına girer. Her köyde deli olduğunu ama kendi köylerinde eksik olduğunu fark eder ve icraat olarak şart olduğunu düşünür. Oyun, “deli” kavramını sorgularken, asıl deliliğin içimizde olduğunu mizahla ortaya koyar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/komsu-koyun-delisi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+     "fetchedAt": "2027-01-02T15:49:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:19+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

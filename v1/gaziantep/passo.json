@@ -1,0 +1,102 @@
+{
+ "schemaVersion": 1,
+ "city": "gaziantep",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:47Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Olağanüstü Bir Gece | Gaziantep",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-11T20:30:00+03:00",
+   "endsAt": "2027-01-11T20:40:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şehit Kamil Belediyesi Kültür ve Kongre Merkezi - Gaziantep",
+    "address": "Mücahitler Mah. 6. Cad Sezen Aksu Sok. ŞEHİTKAMİL / Gaziantep",
+    "lat": 37.079832,
+    "lng": 37.357014
+   },
+   "performers": [],
+   "description": "Stefan Zweig’ın insan ruhunun en derin köşelerine dokunan başyapıtlarından “Olağanüstü Bir Gece” sahnede. Bir gecede değişen bir hayatın hikâyesini anlatan bu özel oyun; insanın yalnızlığına, tutkularına, kaybettiklerine ve yeniden hissetme arzusuna çarpıcı bir şekilde ışık tutuyor. Stefan Zweig’ın zamansız anlatımı; sahnede kimi zaman duygusal, kimi zaman ironik, kimi zaman da şaşırtıcı derecede eğlenceli bir atmosfer yaratıyor. Tek kişilik performansıyla Barbaros Uzunöner, seyirciyi sıradan bir gecenin içinde başlayan olağanüstü bir yolculuğa davet ediyor. İç dünyamızın karanlık ve tuhaf…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/05122026104641-olaganustu-bir-gece-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-sehit-kamil-sanat-merkezi-passo/14448320",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-sehit-kamil-sanat-merkezi-passo/14448320",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Baba | Gaziantep",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-15T20:00:00+03:00",
+   "endsAt": "2027-02-15T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Şahinbey Kongre ve Sanat Merkezi - Gaziantep",
+    "address": "Akkent, 27470, Şahinbey ŞAHİNBEY / Gaziantep",
+    "lat": 37.0148179,
+    "lng": 37.3589897
+   },
+   "performers": [],
+   "description": "Baba (Tek perde) Zamanın akışı giderek çözülürken, hafızanın ince çizgileri silikleşti; tanıdık yüzler yabancılaştı; bildik olanın sınırları kayboldu. Gerçek ile hayal, dün ile bugün, baba kız arasındaki bağın içinde eriyip birbirine karıştı. \"Baba\", hatırlamanın ve unutmanın arasında salınan bu yolculuğa dair bir deneyim sunarak zamanın karşısında insan olmanın anlamını yeniden düşündürüyor. 12 yaş ve üzeri seyirciler için uygundur. Orijinal Adı: Le Père Yazan: Florian Zeller Çeviren: Ezgi Coşkun Yöneten: Muharrem Özcan Dekor Tasarımı: Kerem Çetinel Kostüm Tasarımı: Makbule Mercan Hareket…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/07122026165348-babapasso.jpg",
+   "priceMin": 3080.0,
+   "priceMax": 3360.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-gaziantep-sahinbey-kongre-kultur-merkezi-biletleri/14484319",
+     "priceMin": 3080.0,
+     "priceMax": 3360.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-gaziantep-sahinbey-kongre-kultur-merkezi-biletleri/14484319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "schemaVersion": 1,
+ "city": "batman",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2027-01-02T12:48:10Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Gün Eksilmesin Penceremden",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-18T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Batman DT Sahnesi",
+    "address": "Belde Mahallesi. Barış Bulvarı No: 101, Merkez/ Batman"
+   },
+   "performers": [],
+   "description": "Cahit Sıtkı Tarancı’nın doğumundan, Viyana’da öldüğü güne kadar kendi yazdığı anılardan ve şiirlerden oluşan yaşam serüveni; aşkları, arkadaşları, sevdikleri, yakınları, gittiği okullar, ülkeler şehirler, hayal kırıklıkları, sevinçleri, üzüntüleri, kısacası onu şair yapan yaşam hikayesi ve şiirleri ile tiyatro sahnesinde hayat buluyor....",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gun-eksilmesin-penceremden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+     "fetchedAt": "2027-01-02T15:48:10+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:10+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Gün Eksilmesin Penceremden",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-19T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Batman DT Sahnesi",
+    "address": "Belde Mahallesi. Barış Bulvarı No: 101, Merkez/ Batman"
+   },
+   "performers": [],
+   "description": "Cahit Sıtkı Tarancı’nın doğumundan, Viyana’da öldüğü güne kadar kendi yazdığı anılardan ve şiirlerden oluşan yaşam serüveni; aşkları, arkadaşları, sevdikleri, yakınları, gittiği okullar, ülkeler şehirler, hayal kırıklıkları, sevinçleri, üzüntüleri, kısacası onu şair yapan yaşam hikayesi ve şiirleri ile tiyatro sahnesinde hayat buluyor....",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gun-eksilmesin-penceremden-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+     "fetchedAt": "2027-01-02T15:48:10+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:10+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Borderline",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-04T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Batman DT Sahnesi",
+    "address": "Belde Mahallesi. Barış Bulvarı No: 101, Merkez/ Batman"
+   },
+   "performers": [],
+   "description": "Uzun süredir tedavi gören Pavel, bir gün doktoruna tamamen iyileştiğini söyler. Ancak Michel, bu ani değişimin ardındaki nedenleri sorgulamaya başladığında gerçek ile algı arasındaki sınırlar giderek bulanıklaşır. Hasta ve doktor arasında dengeleri sürekli değişen, mizah yüklü bir akıl düellosu başlar. Oyun, duygularını yönetmekte güçlük çeken, benlik algısının sürekli değişime uğradığı sınırda kişilik örüntüsüne sahip Pavel’in Psikiyatristi Michel Dupuis arasındaki terapi seanslarından kesitler sunar. Doktor ve hasta arasındaki ilişkinin dönüşümü üzerinden insan ruhunun kırılganlığını…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/borderline-diyarbakir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/borderline",
+     "fetchedAt": "2027-01-02T15:48:10+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:10+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Borderline",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Batman DT Sahnesi",
+    "address": "Belde Mahallesi. Barış Bulvarı No: 101, Merkez/ Batman"
+   },
+   "performers": [],
+   "description": "Uzun süredir tedavi gören Pavel, bir gün doktoruna tamamen iyileştiğini söyler. Ancak Michel, bu ani değişimin ardındaki nedenleri sorgulamaya başladığında gerçek ile algı arasındaki sınırlar giderek bulanıklaşır. Hasta ve doktor arasında dengeleri sürekli değişen, mizah yüklü bir akıl düellosu başlar. Oyun, duygularını yönetmekte güçlük çeken, benlik algısının sürekli değişime uğradığı sınırda kişilik örüntüsüne sahip Pavel’in Psikiyatristi Michel Dupuis arasındaki terapi seanslarından kesitler sunar. Doktor ve hasta arasındaki ilişkinin dönüşümü üzerinden insan ruhunun kırılganlığını…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/borderline-diyarbakir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/borderline",
+     "fetchedAt": "2027-01-02T15:48:10+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:10+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

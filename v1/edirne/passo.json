@@ -1,0 +1,102 @@
+{
+ "schemaVersion": 1,
+ "city": "edirne",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:47Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "edirne",
+   "title": "Boşanma Teklifi | Edirne",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-03T20:00:00+03:00",
+   "endsAt": "2027-02-03T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Edirne Belediyesi Atatürk Kültür Merkezi",
+    "address": "Şükrüpaşa Mahallesi Şükrüpaşa Caddesi No.24 / B2 MERKEZ / Edirne",
+    "lat": 41.6714496,
+    "lng": 26.5550408
+   },
+   "performers": [],
+   "description": "Tek Celse Komedi Merve Sevi ve Barbaros Uzunöner’den harika bir komedi.. İktidarı destekleyen bir adam ile muhalefeti destekleyen bir kadının ilişkisi tüm komik ayrıntıları ile sahnede. Farklı partilerin insanları birbirlerini severek bir koalisyon oluşturuyorlar. Adı evlilik olan bir koalisyon. Bu evlilikten istikrar bekleniyor ama pek beklendiği gibi olmuyor. Tartışmaların fitili tanıştıkları anda ateşleniyor ve o ateş hiç sönmüyor. Düğün gününü bile boş geçmiyorlar. Böyle bir evliliğin sonunda haliyle birbirlerine soruyorlar, “Benimle boşanır mısın?” SENİNLE EVLENİR MİYİM?, FREUD’UN…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14122026121940-bosanma-teklifi-2025-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-edirne-belediyesi-akm-passo/14572319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-edirne-belediyesi-akm-passo/14572319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "edirne",
+   "title": "Seninle Evlenir miyim? | Edirne",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-17T20:00:00+03:00",
+   "endsAt": "2027-02-17T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Edirne Belediyesi Atatürk Kültür Merkezi",
+    "address": "Şükrüpaşa Mahallesi Şükrüpaşa Caddesi No.24 / B2 MERKEZ / Edirne",
+    "lat": 41.6714496,
+    "lng": 26.5550408
+   },
+   "performers": [],
+   "description": "Haldun Dormen süpervizörlüğünde uzun yıllar sahnelenen ödüllü komedi sahnede. Melda Gür ve Barbaros Uzunöner’in rol aldığı mizah dozu yüksek komedi. Tanışma, sevgili olma, evlenme kararı alma, düğün hazırlıkları, düğün, evlilik hayatı gibi konuların işlendiği bir ilişkiler komedisi. Türkiye’nin en çok sahnelenen oyunlarından biri olan SENİNLE EVLENİR MİYİM? güldürmeye devam ediyor. FREUD’UN İNSANLARI, ETİK ALKOL, BOŞANMA TEKLİFİ oyunlarının yazarı Barbaros Uzunöner’in yazıp yönettiği oyun, sahneleniş tarzı ve kurgusu ile çok eğlendiriyor. “Çok güzel yazılmış, harika bir komedi. Herkesin…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/18122026095216-seninle-evlenirmiyim-tiyatro-bileti-passo.jpg",
+   "priceMin": 550.0,
+   "priceMax": 550.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-edirne-belediyesi-akm-passo/14652319",
+     "priceMin": 550.0,
+     "priceMax": 550.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-edirne-belediyesi-akm-passo/14652319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

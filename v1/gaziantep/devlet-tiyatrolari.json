@@ -1,0 +1,397 @@
+{
+ "schemaVersion": 1,
+ "city": "gaziantep",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2027-01-02T12:48:29Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Otobüs Durağında Üç Bencil",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatrosu Şehitkamil Sahnesi",
+    "address": "Batıkent Mahallesi, Abdulkadir Aksu Bulvarı No:50, Şehitkamil/Gaziantep"
+   },
+   "performers": [],
+   "description": "Oyunumuz; mülkiyetçilik, bencillik, yalnızlık ve iletişimsizlik gibi evrensel temalarıyla çocuklara olduğu kadar yetişkinlere de hitap edecek. Clown oyunculuk biçimiyle, beden performansının yanı sıra farklı anlatım diliyle de ön plana çıkan oyun, savaşların kötülüğünü, insanlara verdiği zararları ve bireylerin duyarsızlığının topluma verdiği zararları işliyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/otobus-duraginda-uc-bencil-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
+     "fetchedAt": "2027-01-02T15:48:29+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:29+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Otobüs Durağında Üç Bencil",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatrosu Şehitkamil Sahnesi",
+    "address": "Batıkent Mahallesi, Abdulkadir Aksu Bulvarı No:50, Şehitkamil/Gaziantep"
+   },
+   "performers": [],
+   "description": "Oyunumuz; mülkiyetçilik, bencillik, yalnızlık ve iletişimsizlik gibi evrensel temalarıyla çocuklara olduğu kadar yetişkinlere de hitap edecek. Clown oyunculuk biçimiyle, beden performansının yanı sıra farklı anlatım diliyle de ön plana çıkan oyun, savaşların kötülüğünü, insanlara verdiği zararları ve bireylerin duyarsızlığının topluma verdiği zararları işliyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/otobus-duraginda-uc-bencil-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
+     "fetchedAt": "2027-01-02T15:48:29+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:29+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Otobüs Durağında Üç Bencil",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatrosu Şehitkamil Sahnesi",
+    "address": "Batıkent Mahallesi, Abdulkadir Aksu Bulvarı No:50, Şehitkamil/Gaziantep"
+   },
+   "performers": [],
+   "description": "Oyunumuz; mülkiyetçilik, bencillik, yalnızlık ve iletişimsizlik gibi evrensel temalarıyla çocuklara olduğu kadar yetişkinlere de hitap edecek. Clown oyunculuk biçimiyle, beden performansının yanı sıra farklı anlatım diliyle de ön plana çıkan oyun, savaşların kötülüğünü, insanlara verdiği zararları ve bireylerin duyarsızlığının topluma verdiği zararları işliyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/otobus-duraginda-uc-bencil-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
+     "fetchedAt": "2027-01-02T15:48:29+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:29+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Otobüs Durağında Üç Bencil",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatrosu Şehitkamil Sahnesi",
+    "address": "Batıkent Mahallesi, Abdulkadir Aksu Bulvarı No:50, Şehitkamil/Gaziantep"
+   },
+   "performers": [],
+   "description": "Oyunumuz; mülkiyetçilik, bencillik, yalnızlık ve iletişimsizlik gibi evrensel temalarıyla çocuklara olduğu kadar yetişkinlere de hitap edecek. Clown oyunculuk biçimiyle, beden performansının yanı sıra farklı anlatım diliyle de ön plana çıkan oyun, savaşların kötülüğünü, insanlara verdiği zararları ve bireylerin duyarsızlığının topluma verdiği zararları işliyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/otobus-duraginda-uc-bencil-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
+     "fetchedAt": "2027-01-02T15:48:29+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:29+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Ölümüne Cinayet",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatrosu Şehitkamil Sahnesi",
+    "address": "Batıkent Mahallesi, Abdulkadir Aksu Bulvarı No:50, Şehitkamil/Gaziantep"
+   },
+   "performers": [],
+   "description": "Bir malikanede işlenen cinayet… Olası pek çok şüpheli, soruşturmayı yürüten beceriksiz bir müfettiş ve onun zeki ve çevik yardımcısı, tabii ki bir de evin uşağı… Yüksek temponun ve bol kahkahanın hakim olduğu bu oyunda katil kim tahmin et!..",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/olumune-cinayet-konya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/olumune-cinayet",
+     "fetchedAt": "2027-01-02T15:48:29+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:29+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Ölümüne Cinayet",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatrosu Şehitkamil Sahnesi",
+    "address": "Batıkent Mahallesi, Abdulkadir Aksu Bulvarı No:50, Şehitkamil/Gaziantep"
+   },
+   "performers": [],
+   "description": "Bir malikanede işlenen cinayet… Olası pek çok şüpheli, soruşturmayı yürüten beceriksiz bir müfettiş ve onun zeki ve çevik yardımcısı, tabii ki bir de evin uşağı… Yüksek temponun ve bol kahkahanın hakim olduğu bu oyunda katil kim tahmin et!..",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/olumune-cinayet-konya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/olumune-cinayet",
+     "fetchedAt": "2027-01-02T15:48:29+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:29+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Ölümüne Cinayet",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatrosu Şehitkamil Sahnesi",
+    "address": "Batıkent Mahallesi, Abdulkadir Aksu Bulvarı No:50, Şehitkamil/Gaziantep"
+   },
+   "performers": [],
+   "description": "Bir malikanede işlenen cinayet… Olası pek çok şüpheli, soruşturmayı yürüten beceriksiz bir müfettiş ve onun zeki ve çevik yardımcısı, tabii ki bir de evin uşağı… Yüksek temponun ve bol kahkahanın hakim olduğu bu oyunda katil kim tahmin et!..",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/olumune-cinayet-konya-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/olumune-cinayet",
+     "fetchedAt": "2027-01-02T15:48:29+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:29+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-27T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatrosu Şehitkamil Sahnesi",
+    "address": "Batıkent Mahallesi, Abdulkadir Aksu Bulvarı No:50, Şehitkamil/Gaziantep"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2027-01-02T15:48:29+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:29+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-27T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatrosu Şehitkamil Sahnesi",
+    "address": "Batıkent Mahallesi, Abdulkadir Aksu Bulvarı No:50, Şehitkamil/Gaziantep"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2027-01-02T15:48:29+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:29+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatrosu Şehitkamil Sahnesi",
+    "address": "Batıkent Mahallesi, Abdulkadir Aksu Bulvarı No:50, Şehitkamil/Gaziantep"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2027-01-02T15:48:29+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:29+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "gaziantep",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatrosu Şehitkamil Sahnesi",
+    "address": "Batıkent Mahallesi, Abdulkadir Aksu Bulvarı No:50, Şehitkamil/Gaziantep"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2027-01-02T15:48:29+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:29+03:00",
+   "categoryHint": "family"
+  }
+ ]
+}

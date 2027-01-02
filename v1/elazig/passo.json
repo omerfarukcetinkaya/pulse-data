@@ -1,0 +1,57 @@
+{
+ "schemaVersion": 1,
+ "city": "elazig",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:47Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "elazig",
+   "title": "Yabancı I Elazığ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T20:00:00+03:00",
+   "endsAt": "2026-12-21T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Elazığ Nurettin Ardıçoğlu Kültür Merkezi",
+    "address": "23040 Elâzığ Merkez/Elazığ",
+    "lat": 38.6699698,
+    "lng": 39.1938687
+   },
+   "performers": [],
+   "description": "Yabancı Tiyatro Oyunu Tek Perde Albert Camus’nün romanından. Cinayet işlediği için değil ama annesinin cenazesinde yeterince üzgün görünmediği için idama mahkûm edilen Meursault onu giyotine gönderenlerin önünde yapacağı son konuşmasına hazırlanır. Meursault bu oyunda ilk ve son kez başından geçenlerin öyküsünü anlatıyor: Var oluşuna kast edenlerin öyküsünü… Cinayet işlediği için değil ama annesinin cenazesinde sütlü kahve ve sigara içtiği için; üstelik bu ahlak dışı tavrını utanmazca kabul ettiği için idama mahkûm edilen Meursault’nun hapsedildiği hücrelerin sonuncusundayız… Birkaç gün önce…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/04122026024637-yty_1.jpg",
+   "priceMin": 612.0,
+   "priceMax": 1012.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yabanci-elazig-nurettin-ardicoglu-kultur-merkezi/14419319",
+     "priceMin": 612.0,
+     "priceMax": 1012.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yabanci-elazig-nurettin-ardicoglu-kultur-merkezi/14419319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

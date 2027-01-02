@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "city": "hatay",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2027-01-02T12:48:33Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "hatay",
+   "title": "Işıltılı Haşerat",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Hatay DT Sahnesi",
+    "address": "Cumhuriyet Mahallesi Gündüz Caddesi No: 1/B, Antakya/ Hatay"
+   },
+   "performers": [],
+   "description": "Ollie ve Jill, küçük evlerinde güçlük içinde yaşayan ve yeni doğacak çocukları için iyi bir gelecek planlayan bir çifttir. Bir gün gelen bir mektup ile tek bir kuruş ödemeden ev sahibi olacaklarının haberini alırlar. “Rüya evlerinin”. Ancak evin bir sürü eksiği vardır ve bu eksiği hiç tahmin etmeyecekleri bir şekilde tamamlayacaklardır. Yani tüm haşerattan kurtularak. Doyumsuzluğu ve tüketim kültürünü seyirciyle yüzleştiren bu oyun size çok basit bir soru soruyor. Siz olsaydınız ne yapardınız?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/isiltili-haserat-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/isiltili-haserat",
+     "fetchedAt": "2027-01-02T15:48:33+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:33+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "hatay",
+   "title": "Işıltılı Haşerat",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Hatay DT Sahnesi",
+    "address": "Cumhuriyet Mahallesi Gündüz Caddesi No: 1/B, Antakya/ Hatay"
+   },
+   "performers": [],
+   "description": "Ollie ve Jill, küçük evlerinde güçlük içinde yaşayan ve yeni doğacak çocukları için iyi bir gelecek planlayan bir çifttir. Bir gün gelen bir mektup ile tek bir kuruş ödemeden ev sahibi olacaklarının haberini alırlar. “Rüya evlerinin”. Ancak evin bir sürü eksiği vardır ve bu eksiği hiç tahmin etmeyecekleri bir şekilde tamamlayacaklardır. Yani tüm haşerattan kurtularak. Doyumsuzluğu ve tüketim kültürünü seyirciyle yüzleştiren bu oyun size çok basit bir soru soruyor. Siz olsaydınız ne yapardınız?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/isiltili-haserat-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/isiltili-haserat",
+     "fetchedAt": "2027-01-02T15:48:33+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:33+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "hatay",
+   "title": "Işıltılı Haşerat",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Hatay DT Sahnesi",
+    "address": "Cumhuriyet Mahallesi Gündüz Caddesi No: 1/B, Antakya/ Hatay"
+   },
+   "performers": [],
+   "description": "Ollie ve Jill, küçük evlerinde güçlük içinde yaşayan ve yeni doğacak çocukları için iyi bir gelecek planlayan bir çifttir. Bir gün gelen bir mektup ile tek bir kuruş ödemeden ev sahibi olacaklarının haberini alırlar. “Rüya evlerinin”. Ancak evin bir sürü eksiği vardır ve bu eksiği hiç tahmin etmeyecekleri bir şekilde tamamlayacaklardır. Yani tüm haşerattan kurtularak. Doyumsuzluğu ve tüketim kültürünü seyirciyle yüzleştiren bu oyun size çok basit bir soru soruyor. Siz olsaydınız ne yapardınız?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/isiltili-haserat-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/isiltili-haserat",
+     "fetchedAt": "2027-01-02T15:48:33+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:33+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

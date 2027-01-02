@@ -1,0 +1,147 @@
+{
+ "schemaVersion": 1,
+ "city": "balikesir",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:46Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "balikesir",
+   "title": "Seninle Evlenir miyim? | Balıkesir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-28T20:30:00+03:00",
+   "endsAt": "2026-12-28T21:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bandırma Barış Manço Kültür Merkezi",
+    "address": "Haydar Çavuş, Cumhuriyet Cd., 10200 Bandırma/Balıkesir",
+    "lat": 40.353705,
+    "lng": 27.967698
+   },
+   "performers": [],
+   "description": "Haldun Dormen süpervizörlüğünde uzun yıllar sahnelenen ödüllü komedi sahnede. Melda Gür ve Barbaros Uzunöner’in rol aldığı mizah dozu yüksek komedi. Tanışma, sevgili olma, evlenme kararı alma, düğün hazırlıkları, düğün, evlilik hayatı gibi konuların işlendiği bir ilişkiler komedisi. Türkiye’nin en çok sahnelenen oyunlarından biri olan SENİNLE EVLENİR MİYİM? güldürmeye devam ediyor. FREUD’UN İNSANLARI, ETİK ALKOL, BOŞANMA TEKLİFİ oyunlarının yazarı Barbaros Uzunöner’in yazıp yönettiği oyun, sahneleniş tarzı ve kurgusu ile çok eğlendiriyor. “Çok güzel yazılmış, harika bir komedi. Herkesin…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/07102025104613-seninle-evlenirmiyim-tiyatro-bileti-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-bandirma-baris-manco-kultur-merkezi-tiyatro/12663319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-bandirma-baris-manco-kultur-merkezi-tiyatro/12663319",
+     "fetchedAt": "2026-12-19T10:17:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:46+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "balikesir",
+   "title": "Baba | Balıkesir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-11T20:00:00+03:00",
+   "endsAt": "2027-01-11T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Balıkesir Avlu KKM - Ertuğrul Salonu",
+    "address": "Gümüşçeşme Mahallesi, Avlu Caddesi, 8054. Sokak, No:28, Altıeylül/Balıkesir",
+    "lat": 39.653577,
+    "lng": 27.899633
+   },
+   "performers": [],
+   "description": "Baba (Tek perde) Zamanın akışı giderek çözülürken, hafızanın ince çizgileri silikleşti; tanıdık yüzler yabancılaştı; bildik olanın sınırları kayboldu. Gerçek ile hayal, dün ile bugün, baba kız arasındaki bağın içinde eriyip birbirine karıştı. \"Baba\", hatırlamanın ve unutmanın arasında salınan bu yolculuğa dair bir deneyim sunarak zamanın karşısında insan olmanın anlamını yeniden düşündürüyor. 12 yaş ve üzeri seyirciler için uygundur. Orijinal Adı: Le Père Yazan: Florian Zeller Çeviren: Ezgi Coşkun Yöneten: Muharrem Özcan Dekor Tasarımı: Kerem Çetinel Kostüm Tasarımı: Makbule Mercan Hareket…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/06112026130627-babayeni.jpg",
+   "priceMin": 3696.0,
+   "priceMax": 3696.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-balikesir-avlu-kkm-erturgrul-salonu-passo/13968320",
+     "priceMin": 3696.0,
+     "priceMax": 3696.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-balikesir-avlu-kkm-erturgrul-salonu-passo/13968320",
+     "fetchedAt": "2026-12-19T10:17:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:46+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "balikesir",
+   "title": "Sabotaj | Balıkesir",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-27T20:00:00+03:00",
+   "endsAt": "2027-01-27T20:55:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bandırma Barış Manço Kültür Merkezi",
+    "address": "Haydar Çavuş, Cumhuriyet Cd., 10200 Bandırma/Balıkesir",
+    "lat": 40.353705,
+    "lng": 27.967698
+   },
+   "performers": [],
+   "description": "Sabotaj Tiyatro Oyunu Barış Atay ve Bülent Emrah Parlak; ülkemiz ve dünyamızdaki yaşanan gelişmeleri, hayatımızın tam ortasına oturan, yaşarken şaşkınlığımızı gizleyemediğimiz ama hemen de alışıp sıradanlaştırdığımız durumları, değişen dünyada her şeyini, ulu orta, küçük bir telefon ekranından paylaşarak kendini ifade eden yeni insanı ve dertlerini, hayatın ta kendisini, bir de kendilerini, biraz politik gülmeceye hevesli, “çok ciddiyet”ten uzak, gevşekliğe de mesafeli olarak ele aldıkları konuları sabote etmeye geliyorlar. Herkesin her konu hakkında fikir sahibi olduğu, konu olabilecek ve…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/08112026033452-20102025225411-yatay.jpg",
+   "priceMin": 812.0,
+   "priceMax": 1462.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/sabotaj-tiyatro-bileti-baris-manco-kultur-merkezi-balikesir-passo/13987319",
+     "priceMin": 812.0,
+     "priceMax": 1462.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/sabotaj-tiyatro-bileti-baris-manco-kultur-merkezi-balikesir-passo/13987319",
+     "fetchedAt": "2026-12-19T10:17:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:46+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

@@ -1,0 +1,2143 @@
+{
+ "schemaVersion": 1,
+ "city": "izmir",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2027-01-02T12:48:43Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Bir Düş Gibi (Cahide Sonku)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatroları Urla AKM Sahnesi",
+    "address": "Sıra Mahallesi, Zafer Caddesi No:80, Urla/İzmir"
+   },
+   "performers": [],
+   "description": "Son oyununun provasını yapmak için seyircisiyle bir araya gelen, Türk tiyatro ve sinemasının ilk dönemlerinde efsaneleşmiş kadın oyuncu ve yönetmenlerinden Cahide Sonku; acıları, hayalleri, başarıları, başarısızlıkları ve aşklarıyla karşımıza çıkıyor. Tutkuyla örülmüş bu acı yüzleşme, bir dönemin Türk sinema ve tiyatro hayatına ışık tutarken aynı zamanda güçlü bir kadın figürünün serüvenini belleğin derinliklerine inerek sunuyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bir-dus-gibi-cahide-sonku-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bir-dus-gibi-cahide-sonku",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Bir Düş Gibi (Cahide Sonku)",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatroları Urla AKM Sahnesi",
+    "address": "Sıra Mahallesi, Zafer Caddesi No:80, Urla/İzmir"
+   },
+   "performers": [],
+   "description": "Son oyununun provasını yapmak için seyircisiyle bir araya gelen, Türk tiyatro ve sinemasının ilk dönemlerinde efsaneleşmiş kadın oyuncu ve yönetmenlerinden Cahide Sonku; acıları, hayalleri, başarıları, başarısızlıkları ve aşklarıyla karşımıza çıkıyor. Tutkuyla örülmüş bu acı yüzleşme, bir dönemin Türk sinema ve tiyatro hayatına ışık tutarken aynı zamanda güçlü bir kadın figürünün serüvenini belleğin derinliklerine inerek sunuyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bir-dus-gibi-cahide-sonku-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bir-dus-gibi-cahide-sonku",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Otobüs Durağında Üç Bencil",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Oyunumuz; mülkiyetçilik, bencillik, yalnızlık ve iletişimsizlik gibi evrensel temalarıyla çocuklara olduğu kadar yetişkinlere de hitap edecek. Clown oyunculuk biçimiyle, beden performansının yanı sıra farklı anlatım diliyle de ön plana çıkan oyun, savaşların kötülüğünü, insanlara verdiği zararları ve bireylerin duyarsızlığının topluma verdiği zararları işliyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tiyatro/otobus-duraginda-uc-bencil-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/otobus-duraginda-uc-bencil",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kırmızı Kanatlı Baykuş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Fuaye",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Filozof Çocuklar Projesi bu kez de Kırmızı Kanatlı Baykuş hikâyesiyle seyircilerimizle buluşuyor. Ihlamur ağaçları ile kaplı bir ormanda kırmızı kanatlı baykuşlar yaşardı. Küçük baykuş, kanatları yeteri kadar kırmızı olmadığı için uçamıyor ve bir arkadaşı olmadığı için üzülüyordu. Bir arkadaşı olsa onun uçmasına yardım edebilir miydi acaba? Rüzgârlı bir gecede küçük bir çıtırtı duydu. Tatlı bir Fare’ydi bu. Baykuşla Fare arkadaş olabilir mi demeyin… İşte huzurlarınızda Baykuş ve Fare’nin sımsıcak dostluğa dönüşen hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kirmizi-kanatli-baykus-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-kanatli-baykus",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kırmızı Kanatlı Baykuş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Fuaye",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Filozof Çocuklar Projesi bu kez de Kırmızı Kanatlı Baykuş hikâyesiyle seyircilerimizle buluşuyor. Ihlamur ağaçları ile kaplı bir ormanda kırmızı kanatlı baykuşlar yaşardı. Küçük baykuş, kanatları yeteri kadar kırmızı olmadığı için uçamıyor ve bir arkadaşı olmadığı için üzülüyordu. Bir arkadaşı olsa onun uçmasına yardım edebilir miydi acaba? Rüzgârlı bir gecede küçük bir çıtırtı duydu. Tatlı bir Fare’ydi bu. Baykuşla Fare arkadaş olabilir mi demeyin… İşte huzurlarınızda Baykuş ve Fare’nin sımsıcak dostluğa dönüşen hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kirmizi-kanatli-baykus-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-kanatli-baykus",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kırmızı Kanatlı Baykuş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Fuaye",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Filozof Çocuklar Projesi bu kez de Kırmızı Kanatlı Baykuş hikâyesiyle seyircilerimizle buluşuyor. Ihlamur ağaçları ile kaplı bir ormanda kırmızı kanatlı baykuşlar yaşardı. Küçük baykuş, kanatları yeteri kadar kırmızı olmadığı için uçamıyor ve bir arkadaşı olmadığı için üzülüyordu. Bir arkadaşı olsa onun uçmasına yardım edebilir miydi acaba? Rüzgârlı bir gecede küçük bir çıtırtı duydu. Tatlı bir Fare’ydi bu. Baykuşla Fare arkadaş olabilir mi demeyin… İşte huzurlarınızda Baykuş ve Fare’nin sımsıcak dostluğa dönüşen hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kirmizi-kanatli-baykus-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kirmizi-kanatli-baykus",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Osmanlı İmparatorluğu’nun son demlerinde, Girit’teki yurtlarından sürgün edilen bir ailenin İstanbul’a uzanan yolculuğu… Rüstem’in, Cemal’in ve yaşamlarına dahil olan birçok kişinin kimi zaman gülünç kimi zaman hüzünlü hikâyeleri… Oyun geleneksel tiyatroyu çağdaş bir yaklaşımla ele alıyor. Seyircisini, tiyatronun müzikle, dansla, şiirle buluştuğu maceralı bir yolculuğa çağırıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/rustemoglu-cemalin-tuhaf-hikayesi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Osmanlı İmparatorluğu’nun son demlerinde, Girit’teki yurtlarından sürgün edilen bir ailenin İstanbul’a uzanan yolculuğu… Rüstem’in, Cemal’in ve yaşamlarına dahil olan birçok kişinin kimi zaman gülünç kimi zaman hüzünlü hikâyeleri… Oyun geleneksel tiyatroyu çağdaş bir yaklaşımla ele alıyor. Seyircisini, tiyatronun müzikle, dansla, şiirle buluştuğu maceralı bir yolculuğa çağırıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/rustemoglu-cemalin-tuhaf-hikayesi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Osmanlı İmparatorluğu’nun son demlerinde, Girit’teki yurtlarından sürgün edilen bir ailenin İstanbul’a uzanan yolculuğu… Rüstem’in, Cemal’in ve yaşamlarına dahil olan birçok kişinin kimi zaman gülünç kimi zaman hüzünlü hikâyeleri… Oyun geleneksel tiyatroyu çağdaş bir yaklaşımla ele alıyor. Seyircisini, tiyatronun müzikle, dansla, şiirle buluştuğu maceralı bir yolculuğa çağırıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/rustemoglu-cemalin-tuhaf-hikayesi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Osmanlı İmparatorluğu’nun son demlerinde, Girit’teki yurtlarından sürgün edilen bir ailenin İstanbul’a uzanan yolculuğu… Rüstem’in, Cemal’in ve yaşamlarına dahil olan birçok kişinin kimi zaman gülünç kimi zaman hüzünlü hikâyeleri… Oyun geleneksel tiyatroyu çağdaş bir yaklaşımla ele alıyor. Seyircisini, tiyatronun müzikle, dansla, şiirle buluştuğu maceralı bir yolculuğa çağırıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/rustemoglu-cemalin-tuhaf-hikayesi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Osmanlı İmparatorluğu’nun son demlerinde, Girit’teki yurtlarından sürgün edilen bir ailenin İstanbul’a uzanan yolculuğu… Rüstem’in, Cemal’in ve yaşamlarına dahil olan birçok kişinin kimi zaman gülünç kimi zaman hüzünlü hikâyeleri… Oyun geleneksel tiyatroyu çağdaş bir yaklaşımla ele alıyor. Seyircisini, tiyatronun müzikle, dansla, şiirle buluştuğu maceralı bir yolculuğa çağırıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/rustemoglu-cemalin-tuhaf-hikayesi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Osmanlı İmparatorluğu’nun son demlerinde, Girit’teki yurtlarından sürgün edilen bir ailenin İstanbul’a uzanan yolculuğu… Rüstem’in, Cemal’in ve yaşamlarına dahil olan birçok kişinin kimi zaman gülünç kimi zaman hüzünlü hikâyeleri… Oyun geleneksel tiyatroyu çağdaş bir yaklaşımla ele alıyor. Seyircisini, tiyatronun müzikle, dansla, şiirle buluştuğu maceralı bir yolculuğa çağırıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/rustemoglu-cemalin-tuhaf-hikayesi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Rüstemoğlu Cemal'in Tuhaf Hikâyesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Osmanlı İmparatorluğu’nun son demlerinde, Girit’teki yurtlarından sürgün edilen bir ailenin İstanbul’a uzanan yolculuğu… Rüstem’in, Cemal’in ve yaşamlarına dahil olan birçok kişinin kimi zaman gülünç kimi zaman hüzünlü hikâyeleri… Oyun geleneksel tiyatroyu çağdaş bir yaklaşımla ele alıyor. Seyircisini, tiyatronun müzikle, dansla, şiirle buluştuğu maceralı bir yolculuğa çağırıyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/rustemoglu-cemalin-tuhaf-hikayesi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Böcek Oteli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BKSM Bozkurt Kuruç Fuaye",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "“Böcek Oteli”, çocukların hayallerini renklendiren sıcacık bir oyun serüveni! Burada her çocuk kendi düşlerinin kapısını aralıyor, yaratıcılığını sahneye taşıyor. Yaratıcı drama ile kimi kahkahalarla kimi şarkılarla kimi de kocaman hayallerle sahnede buluşuyoruz. Çocuklar, birlikte üretmenin keyfini yaşarken, paylaşmayı, iş birliğini ve dostluk kurmayı öğreniyor. Sahneye attıkları her adımda özgüvenleri büyüyor, kalpleri umutla doluyor. \"Böcek Oteli\" adlı oyunumuz, yaratıcı drama niteliği taşıyan bir çocuk oyunu olduğu için çocuklarımızın interaktif katılımı gerekmektedir. Bu yüzden sadece…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bocek-oteli-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bocek-oteli",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Böcek Oteli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Fuaye",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "“Böcek Oteli”, çocukların hayallerini renklendiren sıcacık bir oyun serüveni! Burada her çocuk kendi düşlerinin kapısını aralıyor, yaratıcılığını sahneye taşıyor. Yaratıcı drama ile kimi kahkahalarla kimi şarkılarla kimi de kocaman hayallerle sahnede buluşuyoruz. Çocuklar, birlikte üretmenin keyfini yaşarken, paylaşmayı, iş birliğini ve dostluk kurmayı öğreniyor. Sahneye attıkları her adımda özgüvenleri büyüyor, kalpleri umutla doluyor. \"Böcek Oteli\" adlı oyunumuz, yaratıcı drama niteliği taşıyan bir çocuk oyunu olduğu için çocuklarımızın interaktif katılımı gerekmektedir. Bu yüzden sadece…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bocek-oteli-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bocek-oteli",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Böcek Oteli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Fuaye",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "“Böcek Oteli”, çocukların hayallerini renklendiren sıcacık bir oyun serüveni! Burada her çocuk kendi düşlerinin kapısını aralıyor, yaratıcılığını sahneye taşıyor. Yaratıcı drama ile kimi kahkahalarla kimi şarkılarla kimi de kocaman hayallerle sahnede buluşuyoruz. Çocuklar, birlikte üretmenin keyfini yaşarken, paylaşmayı, iş birliğini ve dostluk kurmayı öğreniyor. Sahneye attıkları her adımda özgüvenleri büyüyor, kalpleri umutla doluyor. \"Böcek Oteli\" adlı oyunumuz, yaratıcı drama niteliği taşıyan bir çocuk oyunu olduğu için çocuklarımızın interaktif katılımı gerekmektedir. Bu yüzden sadece…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bocek-oteli-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bocek-oteli",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Böcek Oteli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Fuaye",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "“Böcek Oteli”, çocukların hayallerini renklendiren sıcacık bir oyun serüveni! Burada her çocuk kendi düşlerinin kapısını aralıyor, yaratıcılığını sahneye taşıyor. Yaratıcı drama ile kimi kahkahalarla kimi şarkılarla kimi de kocaman hayallerle sahnede buluşuyoruz. Çocuklar, birlikte üretmenin keyfini yaşarken, paylaşmayı, iş birliğini ve dostluk kurmayı öğreniyor. Sahneye attıkları her adımda özgüvenleri büyüyor, kalpleri umutla doluyor. \"Böcek Oteli\" adlı oyunumuz, yaratıcı drama niteliği taşıyan bir çocuk oyunu olduğu için çocuklarımızın interaktif katılımı gerekmektedir. Bu yüzden sadece…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bocek-oteli-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bocek-oteli",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Böcek Oteli",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Fuaye",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "“Böcek Oteli”, çocukların hayallerini renklendiren sıcacık bir oyun serüveni! Burada her çocuk kendi düşlerinin kapısını aralıyor, yaratıcılığını sahneye taşıyor. Yaratıcı drama ile kimi kahkahalarla kimi şarkılarla kimi de kocaman hayallerle sahnede buluşuyoruz. Çocuklar, birlikte üretmenin keyfini yaşarken, paylaşmayı, iş birliğini ve dostluk kurmayı öğreniyor. Sahneye attıkları her adımda özgüvenleri büyüyor, kalpleri umutla doluyor. \"Böcek Oteli\" adlı oyunumuz, yaratıcı drama niteliği taşıyan bir çocuk oyunu olduğu için çocuklarımızın interaktif katılımı gerekmektedir. Bu yüzden sadece…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bocek-oteli-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bocek-oteli",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Gümüş Patenler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Mary Mapes Dodge’un unutulmaz klasik romanından uyarlanan oyun, 19. yüzyılda Hollanda’da geçen duygu yüklü bir hikâye. Kahramanlarımız, yoksul bir ailenin hayalleriyle yaşayan çalışkan oğlu Hans ve kız kardeşi Gretel. Ama onlar cesaret ve dostluğun kıymetini de biliyorlar. Acaba inandıkları değerler sınıf farklarını yenebilecek mi? İyilik ve fedakârlık sayesinde güçlükler aşılacak mı? Yarışmanın hedefi olan o “gümüş patenler” sadece ödül mü? Yoksa hayatta gelecek adına kurdukları hayaller, besledikleri umutlar kadar önemli başka kazanımlar da mı var? İşte hepsinin cevabını ödüle uzanan o…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/gumus-patenler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gumus-patenler",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Gümüş Patenler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Mary Mapes Dodge’un unutulmaz klasik romanından uyarlanan oyun, 19. yüzyılda Hollanda’da geçen duygu yüklü bir hikâye. Kahramanlarımız, yoksul bir ailenin hayalleriyle yaşayan çalışkan oğlu Hans ve kız kardeşi Gretel. Ama onlar cesaret ve dostluğun kıymetini de biliyorlar. Acaba inandıkları değerler sınıf farklarını yenebilecek mi? İyilik ve fedakârlık sayesinde güçlükler aşılacak mı? Yarışmanın hedefi olan o “gümüş patenler” sadece ödül mü? Yoksa hayatta gelecek adına kurdukları hayaller, besledikleri umutlar kadar önemli başka kazanımlar da mı var? İşte hepsinin cevabını ödüle uzanan o…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/gumus-patenler-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gumus-patenler",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Yuko",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Bu, bir mandalın hikayesi; Mandal Yuko’nun… Yuko’nun bugüne kadar yaşadığı en heyecan verici şey, yepyeni ipek bir gömleğe dokunmaktı ve o gömleğin aşağı düşmesine engel olmaktı. Ancak günlerden bir gün beklenmedik bir şey oldu; Yuko, Bayan Mavi’nin balkonundan aşağıya düştü. Kendini hiç tanımadığı bir dünyada bulan Yuko’yu artık yepyeni maceralar bekliyordu…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/yuko-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/yuko",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Nihayet Makamı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatroları Urla AKM Sahnesi",
+    "address": "Sıra Mahallesi, Zafer Caddesi No:80, Urla/İzmir"
+   },
+   "performers": [],
+   "description": "27 Mayıs 1960 askeri müdahalesinin sabahı. Sokağa çıkma yasağına rağmen gizlice evden çıkan Sabriye, kırk iki yıl önce bakımını yaptığı şair Şehvar Hanımın Nişantaşı’ndaki terkedilmiş yıkık konağına gider. Ve bir anda Sabriye’nin kafasının içinde elli dört yıldır çırpınıp duran anılar, çatışmalar, sevdalar, kaybedişler, hesaplaşmalar, sevinçler, hüzünler, savaşlar, ölümler ve hayatta kalma mücadeleleri, birbirinin peşi sıra ve hoyratlıkla, yaralayıcı, aklın sınırlarını zorlayıcı bir bir geçit törenine dönüşür. Anlatı boyunca bu geçit törenine aynı zamanda üstün yetenekli bir besteci olan…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nihayet-makami-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nihayet-makami",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Nihayet Makamı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Devlet Tiyatroları Urla AKM Sahnesi",
+    "address": "Sıra Mahallesi, Zafer Caddesi No:80, Urla/İzmir"
+   },
+   "performers": [],
+   "description": "27 Mayıs 1960 askeri müdahalesinin sabahı. Sokağa çıkma yasağına rağmen gizlice evden çıkan Sabriye, kırk iki yıl önce bakımını yaptığı şair Şehvar Hanımın Nişantaşı’ndaki terkedilmiş yıkık konağına gider. Ve bir anda Sabriye’nin kafasının içinde elli dört yıldır çırpınıp duran anılar, çatışmalar, sevdalar, kaybedişler, hesaplaşmalar, sevinçler, hüzünler, savaşlar, ölümler ve hayatta kalma mücadeleleri, birbirinin peşi sıra ve hoyratlıkla, yaralayıcı, aklın sınırlarını zorlayıcı bir bir geçit törenine dönüşür. Anlatı boyunca bu geçit törenine aynı zamanda üstün yetenekli bir besteci olan…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nihayet-makami-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nihayet-makami",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Nizamülmülk",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Tarih, yalnızca geçmişin hikâyesi değil; bugünü anlamanın ve geleceği kurmanın da en güçlü anahtarlarından biridir. Büyük Selçuklu Devleti'nin ihtişamlı dönemine ışık tutan bu eser, devlet aklının temsilcisi Nizamülmülk, ilim ve sanatın sembolü Ömer Hayyam, iktidar ve inanç mücadelesinin sıra dışı figürü Hasan Sabbah ile genç yaşta büyük bir cihan devletini yöneten Sultan Melikşah'ın kesişen kaderlerini sahneye taşımaktadır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nizamulmulk-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Nizamülmülk",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-27T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Tarih, yalnızca geçmişin hikâyesi değil; bugünü anlamanın ve geleceği kurmanın da en güçlü anahtarlarından biridir. Büyük Selçuklu Devleti'nin ihtişamlı dönemine ışık tutan bu eser, devlet aklının temsilcisi Nizamülmülk, ilim ve sanatın sembolü Ömer Hayyam, iktidar ve inanç mücadelesinin sıra dışı figürü Hasan Sabbah ile genç yaşta büyük bir cihan devletini yöneten Sultan Melikşah'ın kesişen kaderlerini sahneye taşımaktadır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nizamulmulk-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Nizamülmülk",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Tarih, yalnızca geçmişin hikâyesi değil; bugünü anlamanın ve geleceği kurmanın da en güçlü anahtarlarından biridir. Büyük Selçuklu Devleti'nin ihtişamlı dönemine ışık tutan bu eser, devlet aklının temsilcisi Nizamülmülk, ilim ve sanatın sembolü Ömer Hayyam, iktidar ve inanç mücadelesinin sıra dışı figürü Hasan Sabbah ile genç yaşta büyük bir cihan devletini yöneten Sultan Melikşah'ın kesişen kaderlerini sahneye taşımaktadır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nizamulmulk-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Nizamülmülk",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Tarih, yalnızca geçmişin hikâyesi değil; bugünü anlamanın ve geleceği kurmanın da en güçlü anahtarlarından biridir. Büyük Selçuklu Devleti'nin ihtişamlı dönemine ışık tutan bu eser, devlet aklının temsilcisi Nizamülmülk, ilim ve sanatın sembolü Ömer Hayyam, iktidar ve inanç mücadelesinin sıra dışı figürü Hasan Sabbah ile genç yaşta büyük bir cihan devletini yöneten Sultan Melikşah'ın kesişen kaderlerini sahneye taşımaktadır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nizamulmulk-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Nizamülmülk",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Tarih, yalnızca geçmişin hikâyesi değil; bugünü anlamanın ve geleceği kurmanın da en güçlü anahtarlarından biridir. Büyük Selçuklu Devleti'nin ihtişamlı dönemine ışık tutan bu eser, devlet aklının temsilcisi Nizamülmülk, ilim ve sanatın sembolü Ömer Hayyam, iktidar ve inanç mücadelesinin sıra dışı figürü Hasan Sabbah ile genç yaşta büyük bir cihan devletini yöneten Sultan Melikşah'ın kesişen kaderlerini sahneye taşımaktadır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nizamulmulk-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Nizamülmülk",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Tarih, yalnızca geçmişin hikâyesi değil; bugünü anlamanın ve geleceği kurmanın da en güçlü anahtarlarından biridir. Büyük Selçuklu Devleti'nin ihtişamlı dönemine ışık tutan bu eser, devlet aklının temsilcisi Nizamülmülk, ilim ve sanatın sembolü Ömer Hayyam, iktidar ve inanç mücadelesinin sıra dışı figürü Hasan Sabbah ile genç yaşta büyük bir cihan devletini yöneten Sultan Melikşah'ın kesişen kaderlerini sahneye taşımaktadır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/nizamulmulk-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/nizamulmulk",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kanlı Nigar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Türk tiyatrosunun klasikleşmiş yapıtlarının başında gelen Kanlı Nigâr, aslında geleneksel tiyatronun, Karagöz’ün hayal perdesi repertuarının en sık sahnelenen örneklerinden biridir. Sadık Şendil tarafından müzikli, danslı bir oyun metni haline getirilen eser, zengin bir konakta besleme olarak büyürken ev halkı tarafından hor görülüp, türlü eziyete maruz bırakılan ve sonunda da konaktan kovulan Nigar’ın öyküsünü anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kanli-nigar-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kanlı Nigar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Türk tiyatrosunun klasikleşmiş yapıtlarının başında gelen Kanlı Nigâr, aslında geleneksel tiyatronun, Karagöz’ün hayal perdesi repertuarının en sık sahnelenen örneklerinden biridir. Sadık Şendil tarafından müzikli, danslı bir oyun metni haline getirilen eser, zengin bir konakta besleme olarak büyürken ev halkı tarafından hor görülüp, türlü eziyete maruz bırakılan ve sonunda da konaktan kovulan Nigar’ın öyküsünü anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kanli-nigar-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kanlı Nigar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Türk tiyatrosunun klasikleşmiş yapıtlarının başında gelen Kanlı Nigâr, aslında geleneksel tiyatronun, Karagöz’ün hayal perdesi repertuarının en sık sahnelenen örneklerinden biridir. Sadık Şendil tarafından müzikli, danslı bir oyun metni haline getirilen eser, zengin bir konakta besleme olarak büyürken ev halkı tarafından hor görülüp, türlü eziyete maruz bırakılan ve sonunda da konaktan kovulan Nigar’ın öyküsünü anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kanli-nigar-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kanlı Nigar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Türk tiyatrosunun klasikleşmiş yapıtlarının başında gelen Kanlı Nigâr, aslında geleneksel tiyatronun, Karagöz’ün hayal perdesi repertuarının en sık sahnelenen örneklerinden biridir. Sadık Şendil tarafından müzikli, danslı bir oyun metni haline getirilen eser, zengin bir konakta besleme olarak büyürken ev halkı tarafından hor görülüp, türlü eziyete maruz bırakılan ve sonunda da konaktan kovulan Nigar’ın öyküsünü anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kanli-nigar-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kanlı Nigar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Türk tiyatrosunun klasikleşmiş yapıtlarının başında gelen Kanlı Nigâr, aslında geleneksel tiyatronun, Karagöz’ün hayal perdesi repertuarının en sık sahnelenen örneklerinden biridir. Sadık Şendil tarafından müzikli, danslı bir oyun metni haline getirilen eser, zengin bir konakta besleme olarak büyürken ev halkı tarafından hor görülüp, türlü eziyete maruz bırakılan ve sonunda da konaktan kovulan Nigar’ın öyküsünü anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kanli-nigar-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kanlı Nigar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Türk tiyatrosunun klasikleşmiş yapıtlarının başında gelen Kanlı Nigâr, aslında geleneksel tiyatronun, Karagöz’ün hayal perdesi repertuarının en sık sahnelenen örneklerinden biridir. Sadık Şendil tarafından müzikli, danslı bir oyun metni haline getirilen eser, zengin bir konakta besleme olarak büyürken ev halkı tarafından hor görülüp, türlü eziyete maruz bırakılan ve sonunda da konaktan kovulan Nigar’ın öyküsünü anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kanli-nigar-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kanli-nigar",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kafkas Tebeşir Dairesi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Bir çocuğun gerçek annesi kimdir: Onu doğuran mı, yoksa canı pahasına büyüten mi? Bertolt Brecht’in epik tiyatro başyapıtı Kafkas Tebeşir Dairesi, savaşın ve kaosun ortasında terk edilen bir bebeği kurtarmak için her şeyini feda eden hizmetçi Gruşe’nın destansı yolculuğunu sahneye taşıyor. Mülkiyet, adalet ve vicdan kavramlarını keskin bir mizahla sorgulayan oyun, seyirciyi unutulmaz bir mahkeme salonunda kendi adalet duygusuyla yüzleşmeye davet ediyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kurtlar Sofrası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-19T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Yaşamakla ölmek arasında ne kadar yer var dersiniz? Peki ölüm sizin için geldiğinde, yaşamayı diğerlerinden daha çok hak ettiğinize ikna etmek için diğerlerini ne koyarsınız o yere? Yıl 1942, Fransa. Dışarıda savaş, içeride doğum günü kutlaması... Hayatın ikiliği. “Mesele hayatını kurtarmak olunca her yol mübahtır.” Öyle midir? Bu hikâye insan olmanın çaresizliğiyle, neye ve kime dönüşebileceğimizi bugün de sorgulatıyor bize.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kurtlar-sofrasi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kurtlar Sofrası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Yaşamakla ölmek arasında ne kadar yer var dersiniz? Peki ölüm sizin için geldiğinde, yaşamayı diğerlerinden daha çok hak ettiğinize ikna etmek için diğerlerini ne koyarsınız o yere? Yıl 1942, Fransa. Dışarıda savaş, içeride doğum günü kutlaması... Hayatın ikiliği. “Mesele hayatını kurtarmak olunca her yol mübahtır.” Öyle midir? Bu hikâye insan olmanın çaresizliğiyle, neye ve kime dönüşebileceğimizi bugün de sorgulatıyor bize.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kurtlar-sofrasi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kurtlar Sofrası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Yaşamakla ölmek arasında ne kadar yer var dersiniz? Peki ölüm sizin için geldiğinde, yaşamayı diğerlerinden daha çok hak ettiğinize ikna etmek için diğerlerini ne koyarsınız o yere? Yıl 1942, Fransa. Dışarıda savaş, içeride doğum günü kutlaması... Hayatın ikiliği. “Mesele hayatını kurtarmak olunca her yol mübahtır.” Öyle midir? Bu hikâye insan olmanın çaresizliğiyle, neye ve kime dönüşebileceğimizi bugün de sorgulatıyor bize.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kurtlar-sofrasi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kurtlar Sofrası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Yaşamakla ölmek arasında ne kadar yer var dersiniz? Peki ölüm sizin için geldiğinde, yaşamayı diğerlerinden daha çok hak ettiğinize ikna etmek için diğerlerini ne koyarsınız o yere? Yıl 1942, Fransa. Dışarıda savaş, içeride doğum günü kutlaması... Hayatın ikiliği. “Mesele hayatını kurtarmak olunca her yol mübahtır.” Öyle midir? Bu hikâye insan olmanın çaresizliğiyle, neye ve kime dönüşebileceğimizi bugün de sorgulatıyor bize.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kurtlar-sofrasi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kurtlar Sofrası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Yaşamakla ölmek arasında ne kadar yer var dersiniz? Peki ölüm sizin için geldiğinde, yaşamayı diğerlerinden daha çok hak ettiğinize ikna etmek için diğerlerini ne koyarsınız o yere? Yıl 1942, Fransa. Dışarıda savaş, içeride doğum günü kutlaması... Hayatın ikiliği. “Mesele hayatını kurtarmak olunca her yol mübahtır.” Öyle midir? Bu hikâye insan olmanın çaresizliğiyle, neye ve kime dönüşebileceğimizi bugün de sorgulatıyor bize.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kurtlar-sofrasi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Kurtlar Sofrası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bornova Kültür Ve Sanat Merkezi Bozkurt Kuruç Sahnesi",
+    "address": "Ergene Mahallesi, Mustafa Kemal Caddesi No:60, Bornova/İzmir"
+   },
+   "performers": [],
+   "description": "Yaşamakla ölmek arasında ne kadar yer var dersiniz? Peki ölüm sizin için geldiğinde, yaşamayı diğerlerinden daha çok hak ettiğinize ikna etmek için diğerlerini ne koyarsınız o yere? Yıl 1942, Fransa. Dışarıda savaş, içeride doğum günü kutlaması... Hayatın ikiliği. “Mesele hayatını kurtarmak olunca her yol mübahtır.” Öyle midir? Bu hikâye insan olmanın çaresizliğiyle, neye ve kime dönüşebileceğimizi bugün de sorgulatıyor bize.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kurtlar-sofrasi-izmir-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kurtlar-sofrasi-",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-19T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-27T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "Son Şans",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Karşıyaka Ragıp Haykır Sahnesi",
+    "address": "Tuna Mahallesi, 1713 Tiyatro Sokağı No:43, Karşıyaka/İzmir"
+   },
+   "performers": [],
+   "description": "Hayat bazen hiç beklemediğimiz anda karşımıza yeni bir fırsat çıkarır. Peki, bu gerçekten son şansımızsa? Sam Bobrick’in kaleme aldığı “Son Şans”, insan ilişkilerini, hayatın çelişkilerini ve iletişimsizliği mizahi bir dille ele alıyor. Beklenmedik karşılaşmalar, şaşırtıcı gelişmeler ve birbirinden renkli karakterlerle seyirciyi kahkaha dolu bir yolculuğa çıkarıyor. Çünkü hayatın en ciddi meseleleri, bazen en komik anların içinde saklıdır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/son-sans",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

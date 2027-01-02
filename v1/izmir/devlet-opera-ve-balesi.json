@@ -1,0 +1,1048 @@
+{
+ "schemaVersion": 1,
+ "city": "izmir",
+ "source": "Devlet Opera ve Balesi",
+ "generatedAt": "2027-01-02T12:48:43Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "FİGARO'NUN DÜĞÜNÜ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/252/afis/figaro'nun_dugunu_web_afis_03.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326123&Signature=v%2FfntoVmWlEF9aN8oSCVpt72j2Y%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/figaronun-dugunu-252",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "FİGARO'NUN DÜĞÜNÜ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-04T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/252/afis/figaro'nun_dugunu_web_afis_03.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326123&Signature=v%2FfntoVmWlEF9aN8oSCVpt72j2Y%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/figaronun-dugunu-252",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "MOZART AKŞAMI ''GENÇ YETENEKLER''",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ELHAMRA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3438/afis/2027-01_mozart-aksami-genc-yetenekler_webafis-01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326124&Signature=cyShLFLPbxJK%2FGuHOn32v…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/mozart-aksami-genc-yetenekler-3438",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "MOZART AKŞAMI ''GENÇ YETENEKLER''",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ELHAMRA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3438/afis/2027-01_mozart-aksami-genc-yetenekler_webafis-01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326124&Signature=cyShLFLPbxJK%2FGuHOn32v…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/mozart-aksami-genc-yetenekler-3438",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/103/afis/findikkiran_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=zTgqTPdB2MFQ20TAXmtGvXJPqEw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-103",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "PAMİRA VE AĞUSTOS BÖCEĞİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-11T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3349/afis/pamira_ve_agustos_bocegi_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=jO%2BGdvYa6S8Dw7faOn%2BEGzf6qLo%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/pamira-ve-agustos-bocegi-3349",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "PAMİRA VE AĞUSTOS BÖCEĞİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3349/afis/pamira_ve_agustos_bocegi_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=jO%2BGdvYa6S8Dw7faOn%2BEGzf6qLo%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/pamira-ve-agustos-bocegi-3349",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/103/afis/findikkiran_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=zTgqTPdB2MFQ20TAXmtGvXJPqEw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-103",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/103/afis/findikkiran_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=zTgqTPdB2MFQ20TAXmtGvXJPqEw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-103",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/103/afis/findikkiran_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=zTgqTPdB2MFQ20TAXmtGvXJPqEw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-103",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "F. SCHUBERT AKŞAMI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/2232/afis/2027-01_f-schubert-aksami_webafis-01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326126&Signature=vyjPfqnFZw8rfPV0C6RuUQZ%2BZ7U%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/f-schubert-aksami-2232",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "LA BOHEME",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/294/afis/la_boheme_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326127&Signature=GXgFPB%2B%2FtW7CQWq9KPpAs3LCSx0%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/la-boheme-294",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "LA BOHEME",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/294/afis/la_boheme_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326127&Signature=GXgFPB%2B%2FtW7CQWq9KPpAs3LCSx0%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/la-boheme-294",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "LA BOHEME",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/294/afis/la_boheme_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326127&Signature=GXgFPB%2B%2FtW7CQWq9KPpAs3LCSx0%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/la-boheme-294",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "LA BOHEME",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-04T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/294/afis/la_boheme_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326127&Signature=GXgFPB%2B%2FtW7CQWq9KPpAs3LCSx0%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/la-boheme-294",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "ANATOLIAN CLARINET CONNECTION",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ELHAMRA SAHNESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3411/afis/anatolian_clarinet_connection_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326127&Signature=FqyowngpyLfy9VYsw3I3izI5buI%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/anatolian-clarinet-connection-3411",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "LA BOHEME",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-06T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/294/afis/la_boheme_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326127&Signature=GXgFPB%2B%2FtW7CQWq9KPpAs3LCSx0%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/la-boheme-294",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "LA BOHEME",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-08T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/294/afis/la_boheme_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326127&Signature=GXgFPB%2B%2FtW7CQWq9KPpAs3LCSx0%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/la-boheme-294",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "PAMİRA VE AĞUSTOS BÖCEĞİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-10T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3349/afis/pamira_ve_agustos_bocegi_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=jO%2BGdvYa6S8Dw7faOn%2BEGzf6qLo%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/pamira-ve-agustos-bocegi-3349",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-11T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/103/afis/findikkiran_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=zTgqTPdB2MFQ20TAXmtGvXJPqEw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-103",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "PAMİRA VE AĞUSTOS BÖCEĞİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-12T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3349/afis/pamira_ve_agustos_bocegi_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=jO%2BGdvYa6S8Dw7faOn%2BEGzf6qLo%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/pamira-ve-agustos-bocegi-3349",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-13T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/103/afis/findikkiran_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=zTgqTPdB2MFQ20TAXmtGvXJPqEw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-103",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-15T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/103/afis/findikkiran_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=zTgqTPdB2MFQ20TAXmtGvXJPqEw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-103",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "PAMİRA VE AĞUSTOS BÖCEĞİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3349/afis/pamira_ve_agustos_bocegi_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=jO%2BGdvYa6S8Dw7faOn%2BEGzf6qLo%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/pamira-ve-agustos-bocegi-3349",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "PAMİRA VE AĞUSTOS BÖCEĞİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-17T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3349/afis/pamira_ve_agustos_bocegi_web_afis_01.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=jO%2BGdvYa6S8Dw7faOn%2BEGzf6qLo%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/pamira-ve-agustos-bocegi-3349",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-17T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/103/afis/findikkiran_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326125&Signature=zTgqTPdB2MFQ20TAXmtGvXJPqEw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-103",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "MİDAS'IN KULAKLARI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-25T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3117/afis/midas'in_kulaklari_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326128&Signature=gtj2GEZYm6bI%2BMnxREtTLxKmdsw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/midasin-kulaklari-3117",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "MİDAS'IN KULAKLARI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-27T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3117/afis/midas'in_kulaklari_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326128&Signature=gtj2GEZYm6bI%2BMnxREtTLxKmdsw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/midasin-kulaklari-3117",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "MİDAS'IN KULAKLARI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-02T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3117/afis/midas'in_kulaklari_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326128&Signature=gtj2GEZYm6bI%2BMnxREtTLxKmdsw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/midasin-kulaklari-3117",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "MİDAS'IN KULAKLARI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-04T20:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3117/afis/midas'in_kulaklari_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326128&Signature=gtj2GEZYm6bI%2BMnxREtTLxKmdsw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/midasin-kulaklari-3117",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "MİDAS'IN KULAKLARI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-06T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3117/afis/midas'in_kulaklari_web_afis_01.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326128&Signature=gtj2GEZYm6bI%2BMnxREtTLxKmdsw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/midasin-kulaklari-3117",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "DON KİŞOT",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-18T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/405/afis/don_kisot_web_afis_02.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326128&Signature=skG5TOkF2Wywk7Jhin9meeRhOuk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/don-kisot-405",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "DON KİŞOT",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/405/afis/don_kisot_web_afis_02.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326128&Signature=skG5TOkF2Wywk7Jhin9meeRhOuk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/don-kisot-405",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "DON KİŞOT",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/405/afis/don_kisot_web_afis_02.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326128&Signature=skG5TOkF2Wywk7Jhin9meeRhOuk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/don-kisot-405",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "DON KİŞOT",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-25T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/405/afis/don_kisot_web_afis_02.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326128&Signature=skG5TOkF2Wywk7Jhin9meeRhOuk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/don-kisot-405",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "DON KİŞOT",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-27T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/405/afis/don_kisot_web_afis_02.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326128&Signature=skG5TOkF2Wywk7Jhin9meeRhOuk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/don-kisot-405",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "izmir",
+   "title": "DON KİŞOT",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-03-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/405/afis/don_kisot_web_afis_02.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326128&Signature=skG5TOkF2Wywk7Jhin9meeRhOuk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/don-kisot-405",
+     "fetchedAt": "2027-01-02T15:48:43+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:43+03:00",
+   "categoryHint": "classical"
+  }
+ ]
+}

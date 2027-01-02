@@ -1,0 +1,141 @@
+{
+ "schemaVersion": 1,
+ "city": "denizli",
+ "source": "Sites",
+ "generatedAt": "2027-01-02T12:48:20Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "1a3e9338645ea1ec",
+   "seriesId": "4b69f7a5294abb2a",
+   "city": "denizli",
+   "title": "Görkem Ağar Konseri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "T.C. Denizli Büyükşehir Belediyesi Kongre ve Kültür Merkezi - Mehmet Gazi Salonu"
+   },
+   "performers": [],
+   "description": "Anadolu'dan Dünyaya Tuşlanın Yolculuğu",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/gorkem-agar-konseri",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/gorkem-agar-konseri",
+     "fetchedAt": "2027-01-02T10:22:25Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T10:22:25Z"
+  },
+  {
+   "id": "21de1ff7c7f937d3",
+   "seriesId": "e6ff3fafa1cd3b52",
+   "city": "denizli",
+   "title": "SMA ve DMD'li Çocuklar Yararına Yeni Yıl Konseri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "T.C. Denizli Büyükşehir Belediyesi Kongre ve Kültür Merkezi - Mehmet Gazi Salonu"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/sma-ve-dmd-li-cocuklar-yararina-yeni-yil-konseri",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/sma-ve-dmd-li-cocuklar-yararina-yeni-yil-konseri",
+     "fetchedAt": "2027-01-02T10:22:25Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T10:22:25Z"
+  },
+  {
+   "id": "70c1c44c7a2b1557",
+   "seriesId": "1da70d94726bce3e",
+   "city": "denizli",
+   "title": "Ferdi Tayfur Şarkıları Konseri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "T.C. Denizli Büyükşehir Belediyesi Kongre ve Kültür Merkezi - Özay Gönlüm Salonu"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/ferdi-tayfur-sarkilari-konseri",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/ferdi-tayfur-sarkilari-konseri",
+     "fetchedAt": "2027-01-02T10:22:25Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T10:22:25Z"
+  },
+  {
+   "id": "df0fd120dfb2f77c",
+   "seriesId": "70439c45aae41727",
+   "city": "denizli",
+   "title": "Ayrılık Türküleri Konseri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "T.C. Denizli Büyükşehir Belediyesi Kongre ve Kültür Merkezi - Mehmet Gazi Salonu"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "denizli.bel.tr",
+     "url": "https://www.denizli.bel.tr/etkinlikler/ayrilik-turkuleri-konseri",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sites",
+     "url": "https://www.denizli.bel.tr/etkinlikler/ayrilik-turkuleri-konseri",
+     "fetchedAt": "2027-01-02T10:22:25Z"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T10:22:25Z"
+  }
+ ]
+}

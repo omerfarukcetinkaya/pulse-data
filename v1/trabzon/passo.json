@@ -1,0 +1,276 @@
+{
+ "schemaVersion": 1,
+ "city": "trabzon",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:19Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Trabzonspor A.Ş. - Kocaelispor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T20:00:00+03:00",
+   "endsAt": "2026-12-21T21:45:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Papara Park",
+    "address": "Papara Park, Trabzon Giresun Yolu 61195 Akyazı/Trabzon Türkiye",
+    "lat": 40.998904,
+    "lng": 39.646247
+   },
+   "performers": [],
+   "description": "Trendyol Süper Lig 16.Hafta Karşılaşması 21 Aralık 2026 20:00 TFF Profesyonel Futbol Disiplin Kurulu'nun almış olduğu karar gereği; 06.12.2026 tarihinde oynanan Erzurumspor FK – Kocaelispor müsabakasında MİSAFİR TRİBÜNÜ C8 numaralı blokta yer alan seyircilerin bir sonraki misafir kulüp olduğu müsabakaya girişlerinin engellenmesine karar verilmiştir. Trabzonspor biletleri Galatasaray, Beşiktaş ve Fenerbahçe logolu Passo Taraftar kart sahiplerine bilet satışı yapılmayacaktır. Diğer kulüp logolu Passo Taraftar kart sahiplerinin ayrıca TS logolu Passo Taraftar kartı var ise bilet yüklemeleri TS…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14122026105310-14566319.jpg",
+   "priceMin": 800.0,
+   "priceMax": 14000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/trabzonspor-kocaelispor-mac-bileti-passo/14566319",
+     "priceMin": 800.0,
+     "priceMax": 14000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/trabzonspor-kocaelispor-mac-bileti-passo/14566319",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Maşa ile Koca Ayı Süpriz Gösteri I Trabzon",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T17:00:00+03:00",
+   "endsAt": "2027-01-29T17:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ortahisar Belediyesi Çok Amaçlı Salon - Trabzon"
+   },
+   "performers": [],
+   "description": "Maşa ile Koca Ayı Sürpriz Gösteri Maşa ile Koca Ayı Sürpriz Gösteri Tiyatro Oyunu Her yaştan izleyici bilete tabiidir. Maşa ve Koca Ayı'nın Büyülü Doğum Günü Macerasına Davetlisiniz! Maşa'nın özel günü için Koca Ayı'dan muhteşem bir sürpriz geliyor ve bu sihirli kutlamada siz de yerinizi alın! Bu Etkinlikte Neler Mi Olacak? Maşa ve Koca Ayı’nın en sevilen şarkılarını canlı canlı söyleyip coşkuyla eğleneceğiz. Koca Ayı'dan nefes kesen bir dans performansı izleyeceğiz. Temizlikten diş sağlığına, eğlenceli şarkılar eşliğinde önemli dersler alacağız. Reçel yapmanın püf noktalarını Maşa ve Koca…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/18122026004852-masailekocaayi_1.png",
+   "priceMin": 756.0,
+   "priceMax": 972.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/masa-ile-kocaayi-ortahisar-belediyesi-cok-amacli-salonu-trabzon-passo/14642321",
+     "priceMin": 756.0,
+     "priceMax": 972.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/masa-ile-kocaayi-ortahisar-belediyesi-cok-amacli-salonu-trabzon-passo/14642321",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Maşa ile Koca Ayı Süpriz Gösteri I Trabzon",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T19:00:00+03:00",
+   "endsAt": "2027-01-29T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ortahisar Belediyesi Çok Amaçlı Salon - Trabzon"
+   },
+   "performers": [],
+   "description": "Maşa ile Koca Ayı Sürpriz Gösteri Maşa ile Koca Ayı Sürpriz Gösteri Tiyatro Oyunu Her yaştan izleyici bilete tabiidir. Maşa ve Koca Ayı'nın Büyülü Doğum Günü Macerasına Davetlisiniz! Maşa'nın özel günü için Koca Ayı'dan muhteşem bir sürpriz geliyor ve bu sihirli kutlamada siz de yerinizi alın! Bu Etkinlikte Neler Mi Olacak? Maşa ve Koca Ayı’nın en sevilen şarkılarını canlı canlı söyleyip coşkuyla eğleneceğiz. Koca Ayı'dan nefes kesen bir dans performansı izleyeceğiz. Temizlikten diş sağlığına, eğlenceli şarkılar eşliğinde önemli dersler alacağız. Reçel yapmanın püf noktalarını Maşa ve Koca…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/18122026004852-masailekocaayi_1.png",
+   "priceMin": 756.0,
+   "priceMax": 972.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/masa-ile-kocaayi-ortahisar-belediyesi-cok-amacli-salonu-trabzon-passo/14636323",
+     "priceMin": 756.0,
+     "priceMax": 972.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/masa-ile-kocaayi-ortahisar-belediyesi-cok-amacli-salonu-trabzon-passo/14636323",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "7 Kocalı Hürmüz | Matine | Trabzon",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-17T15:00:00+03:00",
+   "endsAt": "2027-04-17T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KTÜ AKM Salonu - Trabzon",
+    "address": "Üniversite, Milli Egemenlik Cd. No:35, 61080 Trabzon Merkez/Trabzon",
+    "lat": 40.998236,
+    "lng": 39.771139
+   },
+   "performers": [],
+   "description": "Türk mizahının önemli isimlerinden Sadık Şendil’in kaleme aldığı, farklı meslek ve tiplerden 6 kocası olan Hürmüz’ün yedinci kocasıyla evlenmesiyle yaşanan olayları mizahi bir dille anlatan “7 Kocalı Hürmüz” müzikali, Anadolu Ateşi Koreografisi ile iddialı kadrosuyla yeniden sahneye taşınıyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/08122026095850-28112026235333-7kocalihurmuz_1920x1080.jpg",
+   "priceMin": 1350.0,
+   "priceMax": 5850.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-trabzon-karadeniz-teknik-universitesi-ataturk-kultur-merkezi-sahne-biletleri/14495319",
+     "priceMin": 1350.0,
+     "priceMax": 5850.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-trabzon-karadeniz-teknik-universitesi-ataturk-kultur-merkezi-sahne-biletleri/14495319",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "7 Kocalı Hürmüz | Suare | Trabzon",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-04-17T20:00:00+03:00",
+   "endsAt": "2027-04-17T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KTÜ AKM Salonu - Trabzon",
+    "address": "Üniversite, Milli Egemenlik Cd. No:35, 61080 Trabzon Merkez/Trabzon",
+    "lat": 40.998236,
+    "lng": 39.771139
+   },
+   "performers": [],
+   "description": "Türk mizahının önemli isimlerinden Sadık Şendil’in kaleme aldığı, farklı meslek ve tiplerden 6 kocası olan Hürmüz’ün yedinci kocasıyla evlenmesiyle yaşanan olayları mizahi bir dille anlatan “7 Kocalı Hürmüz” müzikali, Anadolu Ateşi Koreografisi ile iddialı kadrosuyla yeniden sahneye taşınıyor.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/08122026095850-28112026235333-7kocalihurmuz_1920x1080.jpg",
+   "priceMin": 1350.0,
+   "priceMax": 5850.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-trabzon-karadeniz-teknik-universitesi-ataturk-kultur-merkezi-sahne-biletleri/14488319",
+     "priceMin": 1350.0,
+     "priceMax": 5850.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7-kocali-hurmuz-trabzon-karadeniz-teknik-universitesi-ataturk-kultur-merkezi-sahne-biletleri/14488319",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Soner Sarıkabadayı | Trabzon",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-05-08T20:00:00+03:00",
+   "endsAt": "2027-05-08T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "KTÜ AKM Salonu - Trabzon",
+    "address": "Üniversite, Milli Egemenlik Cd. No:35, 61080 Trabzon Merkez/Trabzon",
+    "lat": 40.998236,
+    "lng": 39.771139
+   },
+   "performers": [],
+   "description": "Soner Sarıkabadayı,Trabzon Karadeniz Teknik Üniversitesi Atatürk Kültür Merkezin'de.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22012026192051-soner-konser-1920x1080.png",
+   "priceMin": 850.0,
+   "priceMax": 2900.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/soner-sarikabadayi-trabzon-karadeniz-teknik-universitesi-ataturk-kultur-merkezi-sahne-biletleri/14348319",
+     "priceMin": 850.0,
+     "priceMax": 2900.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/soner-sarikabadayi-trabzon-karadeniz-teknik-universitesi-ataturk-kultur-merkezi-sahne-biletleri/14348319",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

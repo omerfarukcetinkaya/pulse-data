@@ -1,0 +1,184 @@
+{
+ "schemaVersion": 1,
+ "city": "mugla",
+ "source": "Bodrum Belediyesi",
+ "generatedAt": "2027-01-02T12:49:11Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Mehmet Melengeç Pedasa da Yanan Çoban Ateşi İmza Günü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ağaçlı Kafe Bitez Köy içi",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/2870_1798547450.0481.jpg",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2870/Imza_Gunu-Mehmet_Melengec_Pedasa_da_Yanan_Coban_Atesi_Imza_Gunu",
+     "fetchedAt": "2027-01-02T15:49:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:11+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "19.Bodrum Mandalina Festivali",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T10:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bitez",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/2871_1798705294.2704.png",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2871/FEstival-19Bodrum_Mandalina_Festivali",
+     "fetchedAt": "2027-01-02T15:49:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:11+03:00",
+   "categoryHint": "festival"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Büyük Bodrum Deve Güreşi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T10:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Bodrum Yeni Deve Güreşi Sahası / Ortakent Üniversite Caddesi",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/2872_1798705476.655.png",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2872/Deve_Guresi-Buyuk_Bodrum_Deve_Guresi",
+     "fetchedAt": "2027-01-02T15:49:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:11+03:00"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Kadınlar Voleybol 1. Ligi A Grubu Bodrum Bld. Bodrumspor-Altınordu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "B.B Binnaz Karakaya Spor Salonu",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2330/Mac-Kadinlar_Voleybol_1_Ligi_A_Grubu_Bodrum_Bld_Bodrumspor-Altinordu",
+     "fetchedAt": "2027-01-02T15:49:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:11+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Kadınlar Hentbol Süper Ligi Maçı Yalıkavakspor-Üsküdar Belediyesi S.K.",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T17:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "B.B Binnaz Karakaya Spor Salonu",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2745/Mac-Kadinlar_Hentbol_Super_Ligi_Maci_Yalikavakspor-Uskudar_Belediyesi_SK",
+     "fetchedAt": "2027-01-02T15:49:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:11+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mugla",
+   "title": "Halkbank Türkiye Kadınlar Basketbol Ligi Bodrum Basketbol – Medex Ted Ankara Kolejliler",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "B.B Binnaz Karakaya Spor Salonu",
+    "address": "Bodrum, Muğla"
+   },
+   "performers": [],
+   "image": "https://www.bodrum.bel.tr/upload/etkinlik/th/no-img.jpg",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Bodrum Belediyesi",
+     "url": "https://www.bodrum.bel.tr/etkinlik.php?id=2865/Mac-Halkbank_Turkiye_Kadinlar_Basketbol_Ligi_Bodrum_Basketbol_–_Medex_Ted_Ankara_Kolejliler",
+     "fetchedAt": "2027-01-02T15:49:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:11+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

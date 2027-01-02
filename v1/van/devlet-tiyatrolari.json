@@ -1,0 +1,817 @@
+{
+ "schemaVersion": 1,
+ "city": "van",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2027-01-02T12:49:35Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "İbiş'in Rüyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Otuzlu yıllarda tulûat tiyatrosunun sonuna gelinirken Nuran Tiyatrosu, yeni bir kantocunun gelişiyle çalkalanmaktadır. Bir alevdir Nahit Bey’in tiyatrosunda yanan; önce İstanbul’a, sonra Nahit’in gönlüne sıçrayacak bir alev... Tüm İstanbul’un sevgilisi olan Semra Seha, İbiş’in rüyasıdır artık. Hiç uyanmak istemeyeceği Haticeli bir rüya... İyi mi?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/ibisin-ruyasi-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/ibisin-ruyasi",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "İbiş'in Rüyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Otuzlu yıllarda tulûat tiyatrosunun sonuna gelinirken Nuran Tiyatrosu, yeni bir kantocunun gelişiyle çalkalanmaktadır. Bir alevdir Nahit Bey’in tiyatrosunda yanan; önce İstanbul’a, sonra Nahit’in gönlüne sıçrayacak bir alev... Tüm İstanbul’un sevgilisi olan Semra Seha, İbiş’in rüyasıdır artık. Hiç uyanmak istemeyeceği Haticeli bir rüya... İyi mi?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/ibisin-ruyasi-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/ibisin-ruyasi",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "İbiş'in Rüyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Otuzlu yıllarda tulûat tiyatrosunun sonuna gelinirken Nuran Tiyatrosu, yeni bir kantocunun gelişiyle çalkalanmaktadır. Bir alevdir Nahit Bey’in tiyatrosunda yanan; önce İstanbul’a, sonra Nahit’in gönlüne sıçrayacak bir alev... Tüm İstanbul’un sevgilisi olan Semra Seha, İbiş’in rüyasıdır artık. Hiç uyanmak istemeyeceği Haticeli bir rüya... İyi mi?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/ibisin-ruyasi-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/ibisin-ruyasi",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "İbiş'in Rüyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Otuzlu yıllarda tulûat tiyatrosunun sonuna gelinirken Nuran Tiyatrosu, yeni bir kantocunun gelişiyle çalkalanmaktadır. Bir alevdir Nahit Bey’in tiyatrosunda yanan; önce İstanbul’a, sonra Nahit’in gönlüne sıçrayacak bir alev... Tüm İstanbul’un sevgilisi olan Semra Seha, İbiş’in rüyasıdır artık. Hiç uyanmak istemeyeceği Haticeli bir rüya... İyi mi?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/ibisin-ruyasi-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/ibisin-ruyasi",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Büyülü Prens",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Zamanın bir yerinde, uzak diyarların birinde, herkesin çok sevdiği bir prens varmış. Bu prensin heykelini, iyi yürekli ve yardım sever bir çocuğun kibritleri ısıtmış. Prensimiz, Büyülü Prens olmuş. Ülkesindeki tüm canlıları seven “Erdemli” prensin iyilik gücü, soğuk bir kış gecesinde, kibrit satan küçük bir kızın çocuk kalbinde karşılık bulmuş. Küçük kız, çaresizliğin ortasındayken Büyülü Prens’ten “Erdemli İnsan”ın tarifini öğrenmiş. Prensin ve küçük kızın yardımsever kalbinden tüm ihtiyacı olanlara iyilik akıvermiş. Yardım ettikçe mutlu olmuşlar. Erdemli bir kızın yaktığı kibrit çöpü, en…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/buyulu-prens-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/buyulu-prens",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Büyülü Prens",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Zamanın bir yerinde, uzak diyarların birinde, herkesin çok sevdiği bir prens varmış. Bu prensin heykelini, iyi yürekli ve yardım sever bir çocuğun kibritleri ısıtmış. Prensimiz, Büyülü Prens olmuş. Ülkesindeki tüm canlıları seven “Erdemli” prensin iyilik gücü, soğuk bir kış gecesinde, kibrit satan küçük bir kızın çocuk kalbinde karşılık bulmuş. Küçük kız, çaresizliğin ortasındayken Büyülü Prens’ten “Erdemli İnsan”ın tarifini öğrenmiş. Prensin ve küçük kızın yardımsever kalbinden tüm ihtiyacı olanlara iyilik akıvermiş. Yardım ettikçe mutlu olmuşlar. Erdemli bir kızın yaktığı kibrit çöpü, en…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/buyulu-prens-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/buyulu-prens",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Büyülü Prens",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-19T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Zamanın bir yerinde, uzak diyarların birinde, herkesin çok sevdiği bir prens varmış. Bu prensin heykelini, iyi yürekli ve yardım sever bir çocuğun kibritleri ısıtmış. Prensimiz, Büyülü Prens olmuş. Ülkesindeki tüm canlıları seven “Erdemli” prensin iyilik gücü, soğuk bir kış gecesinde, kibrit satan küçük bir kızın çocuk kalbinde karşılık bulmuş. Küçük kız, çaresizliğin ortasındayken Büyülü Prens’ten “Erdemli İnsan”ın tarifini öğrenmiş. Prensin ve küçük kızın yardımsever kalbinden tüm ihtiyacı olanlara iyilik akıvermiş. Yardım ettikçe mutlu olmuşlar. Erdemli bir kızın yaktığı kibrit çöpü, en…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/buyulu-prens-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/buyulu-prens",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Toti İle Poti",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erhan Gökgücü DT Genç Sahne",
+    "address": "Şerefiye Mahallesi, M. Fevzi Çakmak Caddesi No:20, İpekyolu/Van"
+   },
+   "performers": [],
+   "description": "Toti ile Poti, kumpanyalarıyla kasaba kasaba dolaşan iki sevimli clowndur. Gittikleri her yerde çocukları hem eğlendirip güldürür hem de onlara sanatı öğretirler. Sıcacık dostlukları, uğradıkları her yerde yepyeni bir serüvene dönüşür. Eğer bir gün kumpanyaları sizin de şehrinize uğrarsa; müzikli, danslı, resimli ve eğlence dolu maceralarına sizleri de ortak ederler. Şimdiden keyifli seyirler!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/toti-ile-poti-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/toti-ile-poti",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Toti İle Poti",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erhan Gökgücü DT Genç Sahne",
+    "address": "Şerefiye Mahallesi, M. Fevzi Çakmak Caddesi No:20, İpekyolu/Van"
+   },
+   "performers": [],
+   "description": "Toti ile Poti, kumpanyalarıyla kasaba kasaba dolaşan iki sevimli clowndur. Gittikleri her yerde çocukları hem eğlendirip güldürür hem de onlara sanatı öğretirler. Sıcacık dostlukları, uğradıkları her yerde yepyeni bir serüvene dönüşür. Eğer bir gün kumpanyaları sizin de şehrinize uğrarsa; müzikli, danslı, resimli ve eğlence dolu maceralarına sizleri de ortak ederler. Şimdiden keyifli seyirler!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/toti-ile-poti-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/toti-ile-poti",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Toti İle Poti",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Erhan Gökgücü DT Genç Sahne",
+    "address": "Şerefiye Mahallesi, M. Fevzi Çakmak Caddesi No:20, İpekyolu/Van"
+   },
+   "performers": [],
+   "description": "Toti ile Poti, kumpanyalarıyla kasaba kasaba dolaşan iki sevimli clowndur. Gittikleri her yerde çocukları hem eğlendirip güldürür hem de onlara sanatı öğretirler. Sıcacık dostlukları, uğradıkları her yerde yepyeni bir serüvene dönüşür. Eğer bir gün kumpanyaları sizin de şehrinize uğrarsa; müzikli, danslı, resimli ve eğlence dolu maceralarına sizleri de ortak ederler. Şimdiden keyifli seyirler!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/toti-ile-poti-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/toti-ile-poti",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Büyük İskender'in Atı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Issızlığa terk edilmiş bir köy meyhanesinde; bir Emekli Albay, bir Papaz, bir Çingene Müzisyen, bir Meyhaneci, bir “Deli” ve hayatta kalmak için bedenini pazarlamak zorunda kalan bir Öğretmen… Hepsi aç, hepsi yoksul ve hiçbiri “anavatan” sözcüğünü ağzından düşürmüyor. Kimse kimseyi, doyurmuyor, doyuramıyor. Gerçekle hayal, inançla yalan, kutsalla çıkar birbirine karışırken; var olmayan bir at, var olmayan bir refahın, sahte bir umudun ve çürümüş bir devlet aklının simgesine dönüşüyor. Büyük İskender’in Atı, artık kahramanlığın değil, erk uğruna birbirini boğazlayanların hayaline dönüşüyor…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/buyuk-iskenderin-ati-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/buyuk-iskenderin-ati",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Büyük İskender'in Atı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Issızlığa terk edilmiş bir köy meyhanesinde; bir Emekli Albay, bir Papaz, bir Çingene Müzisyen, bir Meyhaneci, bir “Deli” ve hayatta kalmak için bedenini pazarlamak zorunda kalan bir Öğretmen… Hepsi aç, hepsi yoksul ve hiçbiri “anavatan” sözcüğünü ağzından düşürmüyor. Kimse kimseyi, doyurmuyor, doyuramıyor. Gerçekle hayal, inançla yalan, kutsalla çıkar birbirine karışırken; var olmayan bir at, var olmayan bir refahın, sahte bir umudun ve çürümüş bir devlet aklının simgesine dönüşüyor. Büyük İskender’in Atı, artık kahramanlığın değil, erk uğruna birbirini boğazlayanların hayaline dönüşüyor…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/buyuk-iskenderin-ati-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/buyuk-iskenderin-ati",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Büyük İskender'in Atı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Issızlığa terk edilmiş bir köy meyhanesinde; bir Emekli Albay, bir Papaz, bir Çingene Müzisyen, bir Meyhaneci, bir “Deli” ve hayatta kalmak için bedenini pazarlamak zorunda kalan bir Öğretmen… Hepsi aç, hepsi yoksul ve hiçbiri “anavatan” sözcüğünü ağzından düşürmüyor. Kimse kimseyi, doyurmuyor, doyuramıyor. Gerçekle hayal, inançla yalan, kutsalla çıkar birbirine karışırken; var olmayan bir at, var olmayan bir refahın, sahte bir umudun ve çürümüş bir devlet aklının simgesine dönüşüyor. Büyük İskender’in Atı, artık kahramanlığın değil, erk uğruna birbirini boğazlayanların hayaline dönüşüyor…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/buyuk-iskenderin-ati-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/buyuk-iskenderin-ati",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Büyük İskender'in Atı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "Issızlığa terk edilmiş bir köy meyhanesinde; bir Emekli Albay, bir Papaz, bir Çingene Müzisyen, bir Meyhaneci, bir “Deli” ve hayatta kalmak için bedenini pazarlamak zorunda kalan bir Öğretmen… Hepsi aç, hepsi yoksul ve hiçbiri “anavatan” sözcüğünü ağzından düşürmüyor. Kimse kimseyi, doyurmuyor, doyuramıyor. Gerçekle hayal, inançla yalan, kutsalla çıkar birbirine karışırken; var olmayan bir at, var olmayan bir refahın, sahte bir umudun ve çürümüş bir devlet aklının simgesine dönüşüyor. Büyük İskender’in Atı, artık kahramanlığın değil, erk uğruna birbirini boğazlayanların hayaline dönüşüyor…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/buyuk-iskenderin-ati-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/buyuk-iskenderin-ati",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Grönholm Metodu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İspanyol Yazar Jordi Galceran, acımasız iş dünyasının yeniden tanımlandığı “profesyonellik” ve “fedakarlık” kavramlarını sorgularken, insanların zaaflarının bu mücadeledeki yerini kara bir komedi içinde sunuyor. Bir akşamüstü, şık bir plaza… Büyük bir şirketin satış müdürlüğü pozisyonu için son aşama…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gronholm-metodu-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Grönholm Metodu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İspanyol Yazar Jordi Galceran, acımasız iş dünyasının yeniden tanımlandığı “profesyonellik” ve “fedakarlık” kavramlarını sorgularken, insanların zaaflarının bu mücadeledeki yerini kara bir komedi içinde sunuyor. Bir akşamüstü, şık bir plaza… Büyük bir şirketin satış müdürlüğü pozisyonu için son aşama…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gronholm-metodu-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Grönholm Metodu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İspanyol Yazar Jordi Galceran, acımasız iş dünyasının yeniden tanımlandığı “profesyonellik” ve “fedakarlık” kavramlarını sorgularken, insanların zaaflarının bu mücadeledeki yerini kara bir komedi içinde sunuyor. Bir akşamüstü, şık bir plaza… Büyük bir şirketin satış müdürlüğü pozisyonu için son aşama…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gronholm-metodu-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Grönholm Metodu",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İspanyol Yazar Jordi Galceran, acımasız iş dünyasının yeniden tanımlandığı “profesyonellik” ve “fedakarlık” kavramlarını sorgularken, insanların zaaflarının bu mücadeledeki yerini kara bir komedi içinde sunuyor. Bir akşamüstü, şık bir plaza… Büyük bir şirketin satış müdürlüğü pozisyonu için son aşama…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/gronholm-metodu-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/gronholm-metodu",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Karar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İnsan, yaşamın olağan akışı içinde karşılaşabileceği tehlikeleri öngörmekle bu tehlikelerin sonuçlarını peşinen kabul etmiş sayılabilir mi? Kaçırılan uçağın ağzına kadar dolu bir stadyuma düşürülmesi istenmektedir, uçak düşmeden yolcularıyla beraber imha edilmiştir. Stadyumdaki kalabalık mı, uçaktaki insanlar mı? İki şeyin kıyası rakamlarla ölçülebilir mi; yoksa \"şey\" dediğimiz “şey” insan olunca kriterler değişir mi? Ölümün iyisi var mıdır; hissediş ile adalet kime ve neye göre tartılmalıdır? Peki, bu ihtimallerin ortasında insan, hangi vicdanla ve hangi yasayla bir hükmü kurabilir? Karar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karar-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karar",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Karar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İnsan, yaşamın olağan akışı içinde karşılaşabileceği tehlikeleri öngörmekle bu tehlikelerin sonuçlarını peşinen kabul etmiş sayılabilir mi? Kaçırılan uçağın ağzına kadar dolu bir stadyuma düşürülmesi istenmektedir, uçak düşmeden yolcularıyla beraber imha edilmiştir. Stadyumdaki kalabalık mı, uçaktaki insanlar mı? İki şeyin kıyası rakamlarla ölçülebilir mi; yoksa \"şey\" dediğimiz “şey” insan olunca kriterler değişir mi? Ölümün iyisi var mıdır; hissediş ile adalet kime ve neye göre tartılmalıdır? Peki, bu ihtimallerin ortasında insan, hangi vicdanla ve hangi yasayla bir hükmü kurabilir? Karar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karar-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karar",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Karar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İnsan, yaşamın olağan akışı içinde karşılaşabileceği tehlikeleri öngörmekle bu tehlikelerin sonuçlarını peşinen kabul etmiş sayılabilir mi? Kaçırılan uçağın ağzına kadar dolu bir stadyuma düşürülmesi istenmektedir, uçak düşmeden yolcularıyla beraber imha edilmiştir. Stadyumdaki kalabalık mı, uçaktaki insanlar mı? İki şeyin kıyası rakamlarla ölçülebilir mi; yoksa \"şey\" dediğimiz “şey” insan olunca kriterler değişir mi? Ölümün iyisi var mıdır; hissediş ile adalet kime ve neye göre tartılmalıdır? Peki, bu ihtimallerin ortasında insan, hangi vicdanla ve hangi yasayla bir hükmü kurabilir? Karar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karar-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karar",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Karar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İnsan, yaşamın olağan akışı içinde karşılaşabileceği tehlikeleri öngörmekle bu tehlikelerin sonuçlarını peşinen kabul etmiş sayılabilir mi? Kaçırılan uçağın ağzına kadar dolu bir stadyuma düşürülmesi istenmektedir, uçak düşmeden yolcularıyla beraber imha edilmiştir. Stadyumdaki kalabalık mı, uçaktaki insanlar mı? İki şeyin kıyası rakamlarla ölçülebilir mi; yoksa \"şey\" dediğimiz “şey” insan olunca kriterler değişir mi? Ölümün iyisi var mıdır; hissediş ile adalet kime ve neye göre tartılmalıdır? Peki, bu ihtimallerin ortasında insan, hangi vicdanla ve hangi yasayla bir hükmü kurabilir? Karar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karar-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karar",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Karar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T19:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Van Kültür Merkezi Sahnesi",
+    "address": "Şerefiye Mah. M.Fevzi Çakmak Caddesi No:20, İpekyolu/VAN"
+   },
+   "performers": [],
+   "description": "İnsan, yaşamın olağan akışı içinde karşılaşabileceği tehlikeleri öngörmekle bu tehlikelerin sonuçlarını peşinen kabul etmiş sayılabilir mi? Kaçırılan uçağın ağzına kadar dolu bir stadyuma düşürülmesi istenmektedir, uçak düşmeden yolcularıyla beraber imha edilmiştir. Stadyumdaki kalabalık mı, uçaktaki insanlar mı? İki şeyin kıyası rakamlarla ölçülebilir mi; yoksa \"şey\" dediğimiz “şey” insan olunca kriterler değişir mi? Ölümün iyisi var mıdır; hissediş ile adalet kime ve neye göre tartılmalıdır? Peki, bu ihtimallerin ortasında insan, hangi vicdanla ve hangi yasayla bir hükmü kurabilir? Karar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/karar-van-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/karar",
+     "fetchedAt": "2027-01-02T15:49:35+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:35+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

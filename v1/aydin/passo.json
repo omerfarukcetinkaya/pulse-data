@@ -1,0 +1,57 @@
+{
+ "schemaVersion": 1,
+ "city": "aydin",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:46Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "aydin",
+   "title": "Boşanma Teklifi | Aydın",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T20:00:00+03:00",
+   "endsAt": "2027-01-31T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Nazilli Belediyesi Mehmet Yüzügüler Sahnesi",
+    "address": "Hürriyet Caddesi,Nazilli Belediyesi yanı NAZİLLİ / Aydın",
+    "lat": 37.90715,
+    "lng": 28.333446
+   },
+   "performers": [],
+   "description": "Tek Celse Komedi Merve Sevi ve Barbaros Uzunöner’den harika bir komedi.. İktidarı destekleyen bir adam ile muhalefeti destekleyen bir kadının ilişkisi tüm komik ayrıntıları ile sahnede. Farklı partilerin insanları birbirlerini severek bir koalisyon oluşturuyorlar. Adı evlilik olan bir koalisyon. Bu evlilikten istikrar bekleniyor ama pek beklendiği gibi olmuyor. Tartışmaların fitili tanıştıkları anda ateşleniyor ve o ateş hiç sönmüyor. Düğün gününü bile boş geçmiyorlar. Böyle bir evliliğin sonunda haliyle birbirlerine soruyorlar, “Benimle boşanır mısın?” SENİNLE EVLENİR MİYİM?, FREUD’UN…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/23102026125449-bosanma-teklifi-2025-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-mehmet-yuzuguler-kultur-merkezi-passo/12655322",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-mehmet-yuzuguler-kultur-merkezi-passo/12655322",
+     "fetchedAt": "2026-12-19T10:17:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:46+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

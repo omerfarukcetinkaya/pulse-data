@@ -1,0 +1,82 @@
+{
+ "schemaVersion": 1,
+ "city": "elazig",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2027-01-02T12:48:25Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "elazig",
+   "title": "Düğün Ya Da Davul",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-19T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Nurettin Ardıçoğlu Kültür Merkezi DT Sahnesi",
+    "address": "Sürsürü Mah. Atatürk Bulvarı, Nurettin Ardıçoğlu Kültür Merkezi, Merkez/Elazığ"
+   },
+   "performers": [],
+   "description": "Fukara evliliğinin “düzene karşı”, para evliliğinin ise “düzene uygun” olduğunu gösteren oyunda ahlak-para ilişkisi sorgulanır. Saf aşkın sembolü olan Yangılı ve Sevdalı’nın karşısında, acımasız dünyanın sembolü Abdulkadir Ağa çıkar. Feodalitenin toplum yaşamına 1etkisi, taşlama ve güldürü yoluyla vurgulanır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dugun-ya-da-davul-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dugun-ya-da-davul",
+     "fetchedAt": "2027-01-02T15:48:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:25+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "elazig",
+   "title": "Düğün Ya Da Davul",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Nurettin Ardıçoğlu Kültür Merkezi DT Sahnesi",
+    "address": "Sürsürü Mah. Atatürk Bulvarı, Nurettin Ardıçoğlu Kültür Merkezi, Merkez/Elazığ"
+   },
+   "performers": [],
+   "description": "Fukara evliliğinin “düzene karşı”, para evliliğinin ise “düzene uygun” olduğunu gösteren oyunda ahlak-para ilişkisi sorgulanır. Saf aşkın sembolü olan Yangılı ve Sevdalı’nın karşısında, acımasız dünyanın sembolü Abdulkadir Ağa çıkar. Feodalitenin toplum yaşamına 1etkisi, taşlama ve güldürü yoluyla vurgulanır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dugun-ya-da-davul-kayseri-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dugun-ya-da-davul",
+     "fetchedAt": "2027-01-02T15:48:25+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:25+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

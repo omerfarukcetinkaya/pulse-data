@@ -1,0 +1,486 @@
+{
+ "schemaVersion": 1,
+ "city": "antalya",
+ "source": "Devlet Opera ve Balesi",
+ "generatedAt": "2027-01-02T12:47:58Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "MÜZE KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-04T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "SUNA & İNAN KIRAÇ KALEİÇİ MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1164/afis/muze_konseri_web2.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326079&Signature=7a4BjlKuuTKI0jysckfLyrdKZjk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/muze-konseri-1164",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "OKULUMUZ ORMAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3425/afis/okulumuz.orman.afis.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326079&Signature=85%2ByjzcKaxEiEOL9DNtp6AeGZHc%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/okulumuz-orman-3425",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "OKULUMUZ ORMAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3425/afis/okulumuz.orman.afis.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326079&Signature=85%2ByjzcKaxEiEOL9DNtp6AeGZHc%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/okulumuz-orman-3425",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "ÇELLO YILDIZLARI VE OPERA-BALE SOLİSTLERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3302/afis/cello.yildizlari.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326080&Signature=pPVkAYUJSHoFj%2Bbl5Wl6dRRwyLQ%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/cello-yildizlari-ve-opera-bale-solistleri-3302",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "MÜZE KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-11T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "SUNA & İNAN KIRAÇ KALEİÇİ MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1164/afis/muze_konseri_web2.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326079&Signature=7a4BjlKuuTKI0jysckfLyrdKZjk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/muze-konseri-1164",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/280/afis/findikkiran.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326081&Signature=d2mAB21nLlaAgb3ud2MXope%2Bs0g%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-280",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "OKULUMUZ ORMAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3425/afis/okulumuz.orman.afis.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326079&Signature=85%2ByjzcKaxEiEOL9DNtp6AeGZHc%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/okulumuz-orman-3425",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/280/afis/findikkiran.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326081&Signature=d2mAB21nLlaAgb3ud2MXope%2Bs0g%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-280",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "FINDIKKIRAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/280/afis/findikkiran.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326081&Signature=d2mAB21nLlaAgb3ud2MXope%2Bs0g%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/findikkiran-280",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "MÜZE KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-18T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "SUNA & İNAN KIRAÇ KALEİÇİ MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1164/afis/muze_konseri_web2.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326079&Signature=7a4BjlKuuTKI0jysckfLyrdKZjk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/muze-konseri-1164",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "NEFES",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-19T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3292/afis/nefes.web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326081&Signature=dmib811Cdn7i7HKo6QjJhV0UmPQ%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/nefes-3292",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "OKULUMUZ ORMAN",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3425/afis/okulumuz.orman.afis.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326079&Signature=85%2ByjzcKaxEiEOL9DNtp6AeGZHc%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/okulumuz-orman-3425",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "KANLI NİGAR",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/kanli-nigar-2208",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "MÜZE KONSERİ",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-25T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "SUNA & İNAN KIRAÇ KALEİÇİ MÜZESİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1164/afis/muze_konseri_web2.jpg?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326079&Signature=7a4BjlKuuTKI0jysckfLyrdKZjk%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/muze-konseri-1164",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "KANLI NİGAR",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/kanli-nigar-2208",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "BAROK RÜYASI",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/3329/afis/barok_ruyasi_tarihsiz.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326082&Signature=8Z3L%2FYWKZWEUoxK4%2FVeP9fB%2Bigw%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/barok-ruyasi-3329",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "antalya",
+   "title": "YUNUS EMRE ORATORYOSU",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ"
+   },
+   "performers": [],
+   "image": "https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1659/afis/yunus.emre.oratoryosu.afis.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1799326082&Signature=I%2BZgEXeNggDYbnzKkp8S1iCgkX0%3D",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Opera ve Balesi",
+     "url": "https://www.operabale.gov.tr/eser/yunus-emre-oratoryosu-1659",
+     "fetchedAt": "2027-01-02T15:47:58+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:47:58+03:00",
+   "categoryHint": "classical"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "city": "siirt",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:19Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "siirt",
+   "title": "Yabancı I Siirt",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-24T20:00:00+03:00",
+   "endsAt": "2026-12-24T20:59:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Siirt Barosu Av.Tahir Elçi Konferans Salonu"
+   },
+   "performers": [],
+   "description": "Yabancı Tiyatro Oyunu Tek Perde Albert Camus’nün romanından. Cinayet işlediği için değil ama annesinin cenazesinde yeterince üzgün görünmediği için idama mahkûm edilen Meursault onu giyotine gönderenlerin önünde yapacağı son konuşmasına hazırlanır. Meursault bu oyunda ilk ve son kez başından geçenlerin öyküsünü anlatıyor: Var oluşuna kast edenlerin öyküsünü… Cinayet işlediği için değil ama annesinin cenazesinde sütlü kahve ve sigara içtiği için; üstelik bu ahlak dışı tavrını utanmazca kabul ettiği için idama mahkûm edilen Meursault’nun hapsedildiği hücrelerin sonuncusundayız… Birkaç gün önce…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/29112026122819-yty_1.jpg",
+   "priceMin": 612.0,
+   "priceMax": 1012.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yabanci-siirt-avukattahirelci-konferanssalonu-passo/14330319",
+     "priceMin": 612.0,
+     "priceMax": 1012.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yabanci-siirt-avukattahirelci-konferanssalonu-passo/14330319",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schemaVersion": 1,
+ "city": "kahramanmaras",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:02Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kahramanmaras",
+   "title": "Soner Sarıkabadayı | Kahramanmaraş",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-20T21:00:00+03:00",
+   "endsAt": "2027-02-20T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mehmet Akif Ersoy Kültür Merkezi",
+    "address": "Akçakoyunlu, 77035. Sk., 46050 Kahramanmaraş Merkez/Kahramanmaraş"
+   },
+   "performers": [],
+   "description": "Soner Sarıkabadayı,- Kahramanmaraş Mehmet Akif Ersoy Kültür Merkezi'nde.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14082026111726-24_agustos_passo_1920x1080.png",
+   "priceMin": 411.0,
+   "priceMax": 1580.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/soner-sarikabadayi-kahramanmaras-mehmet-akif-ersoy-sahne-biletleri/12578319",
+     "priceMin": 411.0,
+     "priceMax": 1580.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/soner-sarikabadayi-kahramanmaras-mehmet-akif-ersoy-sahne-biletleri/12578319",
+     "fetchedAt": "2026-12-19T10:18:02+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:02+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

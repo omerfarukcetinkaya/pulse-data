@@ -1,0 +1,96 @@
+{
+ "schemaVersion": 1,
+ "city": "giresun",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:47Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "giresun",
+   "title": "Maşa ile Koca Ayı Süpriz Gösteri I Giresun",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T13:00:00+03:00",
+   "endsAt": "2027-01-30T13:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Giresun Belediyesi Kültür ve Fuar Merkezi"
+   },
+   "performers": [],
+   "description": "Maşa ile Koca Ayı Sürpriz Gösteri Maşa ile Koca Ayı Sürpriz Gösteri Tiyatro Oyunu Her yaştan izleyici bilete tabiidir. Maşa ve Koca Ayı'nın Büyülü Doğum Günü Macerasına Davetlisiniz! Maşa'nın özel günü için Koca Ayı'dan muhteşem bir sürpriz geliyor ve bu sihirli kutlamada siz de yerinizi alın! Bu Etkinlikte Neler Mi Olacak? Maşa ve Koca Ayı’nın en sevilen şarkılarını canlı canlı söyleyip coşkuyla eğleneceğiz. Koca Ayı'dan nefes kesen bir dans performansı izleyeceğiz. Temizlikten diş sağlığına, eğlenceli şarkılar eşliğinde önemli dersler alacağız. Reçel yapmanın püf noktalarını Maşa ve Koca…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/18122026011428-masailekocaayi_1.png",
+   "priceMin": 756.0,
+   "priceMax": 972.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/masa-ile-kocaayi-giresun-belediyesi-kultur-ve-fuar-merkezi-passo/14646319",
+     "priceMin": 756.0,
+     "priceMax": 972.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/masa-ile-kocaayi-giresun-belediyesi-kultur-ve-fuar-merkezi-passo/14646319",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "giresun",
+   "title": "Maşa ile Koca Ayı Süpriz Gösteri I Giresun",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T15:00:00+03:00",
+   "endsAt": "2027-01-30T15:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Giresun Belediyesi Kültür ve Fuar Merkezi"
+   },
+   "performers": [],
+   "description": "Maşa ile Koca Ayı Sürpriz Gösteri Maşa ile Koca Ayı Sürpriz Gösteri Tiyatro Oyunu Her yaştan izleyici bilete tabiidir. Maşa ve Koca Ayı'nın Büyülü Doğum Günü Macerasına Davetlisiniz! Maşa'nın özel günü için Koca Ayı'dan muhteşem bir sürpriz geliyor ve bu sihirli kutlamada siz de yerinizi alın! Bu Etkinlikte Neler Mi Olacak? Maşa ve Koca Ayı’nın en sevilen şarkılarını canlı canlı söyleyip coşkuyla eğleneceğiz. Koca Ayı'dan nefes kesen bir dans performansı izleyeceğiz. Temizlikten diş sağlığına, eğlenceli şarkılar eşliğinde önemli dersler alacağız. Reçel yapmanın püf noktalarını Maşa ve Koca…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/18122026011428-masailekocaayi_1.png",
+   "priceMin": 756.0,
+   "priceMax": 972.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/masa-ile-kocaayi-giresun-belediyesi-kultur-ve-fuar-merkezi-passo/14640322",
+     "priceMin": 756.0,
+     "priceMax": 972.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/masa-ile-kocaayi-giresun-belediyesi-kultur-ve-fuar-merkezi-passo/14640322",
+     "fetchedAt": "2026-12-19T10:17:47+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:47+03:00",
+   "categoryHint": "family"
+  }
+ ]
+}

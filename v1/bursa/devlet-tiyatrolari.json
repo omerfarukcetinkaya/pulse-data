@@ -1,0 +1,1487 @@
+{
+ "schemaVersion": 1,
+ "city": "bursa",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2027-01-02T12:48:17Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "\"Şair, Şiir, Şuur\" Mehmet Akif Ersoy",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Aydın, mebus, vaiz, dava adamı, kahraman ve şair. Kurtuluş’a adanmış bir ömür. Mücadelenin ve kurtuluşun destanını, “İstiklal Marşı”nı yazan “vatan şairi” Mehmet Akif Ersoy tiyatro sahnesinde. Akif’in hayatına, dönemin Anadolu’suna, müzikler ve tasavvuf eşliğinde unutulmayacak bir seyahat imkânı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sair-siir-suur-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sair-siir-suur-mehmet-akif-ersoy",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "\"Şair, Şiir, Şuur\" Mehmet Akif Ersoy",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Aydın, mebus, vaiz, dava adamı, kahraman ve şair. Kurtuluş’a adanmış bir ömür. Mücadelenin ve kurtuluşun destanını, “İstiklal Marşı”nı yazan “vatan şairi” Mehmet Akif Ersoy tiyatro sahnesinde. Akif’in hayatına, dönemin Anadolu’suna, müzikler ve tasavvuf eşliğinde unutulmayacak bir seyahat imkânı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sair-siir-suur-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sair-siir-suur-mehmet-akif-ersoy",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "\"Şair, Şiir, Şuur\" Mehmet Akif Ersoy",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Aydın, mebus, vaiz, dava adamı, kahraman ve şair. Kurtuluş’a adanmış bir ömür. Mücadelenin ve kurtuluşun destanını, “İstiklal Marşı”nı yazan “vatan şairi” Mehmet Akif Ersoy tiyatro sahnesinde. Akif’in hayatına, dönemin Anadolu’suna, müzikler ve tasavvuf eşliğinde unutulmayacak bir seyahat imkânı.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sair-siir-suur-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sair-siir-suur-mehmet-akif-ersoy",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mai Ve Siyah",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-19T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Mai ve Siyah… Batılı anlamdaki ilk Türk romanı… Servet-i Fünun’un edebi beyannamesi. Halid Ziya’nın kaleminden emsalsiz bir klasik, muazzam bir başyapıt. Ahmet Cemil… Edebiyatımızın ilk tutunamayan karakteri. Hayal ile gerçek arasına sıkışmış romantik, hayalperest bir şair… Var olma mücadelesi veren melankolik bir aydın. Matbaası, meyhanesi, köşkü, çarşısı, camisi, mektebiyle, Osmanlı’nın son yıllarında İstanbul. Umut ve hüsran, iyi ve kötü, merhamet ve zalimlik, aşk ve keder, ihtişam ve sefalet, eski ile yeni, romantizm ile realizm… Çatışan ne varsa aynı gök kubbenin altında… Mai ve Siyah…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mai-ve-siyah-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mai-ve-siyah",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mai Ve Siyah",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Mai ve Siyah… Batılı anlamdaki ilk Türk romanı… Servet-i Fünun’un edebi beyannamesi. Halid Ziya’nın kaleminden emsalsiz bir klasik, muazzam bir başyapıt. Ahmet Cemil… Edebiyatımızın ilk tutunamayan karakteri. Hayal ile gerçek arasına sıkışmış romantik, hayalperest bir şair… Var olma mücadelesi veren melankolik bir aydın. Matbaası, meyhanesi, köşkü, çarşısı, camisi, mektebiyle, Osmanlı’nın son yıllarında İstanbul. Umut ve hüsran, iyi ve kötü, merhamet ve zalimlik, aşk ve keder, ihtişam ve sefalet, eski ile yeni, romantizm ile realizm… Çatışan ne varsa aynı gök kubbenin altında… Mai ve Siyah…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mai-ve-siyah-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mai-ve-siyah",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mai Ve Siyah",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Mai ve Siyah… Batılı anlamdaki ilk Türk romanı… Servet-i Fünun’un edebi beyannamesi. Halid Ziya’nın kaleminden emsalsiz bir klasik, muazzam bir başyapıt. Ahmet Cemil… Edebiyatımızın ilk tutunamayan karakteri. Hayal ile gerçek arasına sıkışmış romantik, hayalperest bir şair… Var olma mücadelesi veren melankolik bir aydın. Matbaası, meyhanesi, köşkü, çarşısı, camisi, mektebiyle, Osmanlı’nın son yıllarında İstanbul. Umut ve hüsran, iyi ve kötü, merhamet ve zalimlik, aşk ve keder, ihtişam ve sefalet, eski ile yeni, romantizm ile realizm… Çatışan ne varsa aynı gök kubbenin altında… Mai ve Siyah…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mai-ve-siyah-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mai-ve-siyah",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mai Ve Siyah",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Mai ve Siyah… Batılı anlamdaki ilk Türk romanı… Servet-i Fünun’un edebi beyannamesi. Halid Ziya’nın kaleminden emsalsiz bir klasik, muazzam bir başyapıt. Ahmet Cemil… Edebiyatımızın ilk tutunamayan karakteri. Hayal ile gerçek arasına sıkışmış romantik, hayalperest bir şair… Var olma mücadelesi veren melankolik bir aydın. Matbaası, meyhanesi, köşkü, çarşısı, camisi, mektebiyle, Osmanlı’nın son yıllarında İstanbul. Umut ve hüsran, iyi ve kötü, merhamet ve zalimlik, aşk ve keder, ihtişam ve sefalet, eski ile yeni, romantizm ile realizm… Çatışan ne varsa aynı gök kubbenin altında… Mai ve Siyah…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mai-ve-siyah-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mai-ve-siyah",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mai Ve Siyah",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Mai ve Siyah… Batılı anlamdaki ilk Türk romanı… Servet-i Fünun’un edebi beyannamesi. Halid Ziya’nın kaleminden emsalsiz bir klasik, muazzam bir başyapıt. Ahmet Cemil… Edebiyatımızın ilk tutunamayan karakteri. Hayal ile gerçek arasına sıkışmış romantik, hayalperest bir şair… Var olma mücadelesi veren melankolik bir aydın. Matbaası, meyhanesi, köşkü, çarşısı, camisi, mektebiyle, Osmanlı’nın son yıllarında İstanbul. Umut ve hüsran, iyi ve kötü, merhamet ve zalimlik, aşk ve keder, ihtişam ve sefalet, eski ile yeni, romantizm ile realizm… Çatışan ne varsa aynı gök kubbenin altında… Mai ve Siyah…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mai-ve-siyah-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mai-ve-siyah",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mai Ve Siyah",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Mai ve Siyah… Batılı anlamdaki ilk Türk romanı… Servet-i Fünun’un edebi beyannamesi. Halid Ziya’nın kaleminden emsalsiz bir klasik, muazzam bir başyapıt. Ahmet Cemil… Edebiyatımızın ilk tutunamayan karakteri. Hayal ile gerçek arasına sıkışmış romantik, hayalperest bir şair… Var olma mücadelesi veren melankolik bir aydın. Matbaası, meyhanesi, köşkü, çarşısı, camisi, mektebiyle, Osmanlı’nın son yıllarında İstanbul. Umut ve hüsran, iyi ve kötü, merhamet ve zalimlik, aşk ve keder, ihtişam ve sefalet, eski ile yeni, romantizm ile realizm… Çatışan ne varsa aynı gök kubbenin altında… Mai ve Siyah…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mai-ve-siyah-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mai-ve-siyah",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mükemmel Partner",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-26T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, modern bir kadın ile modern dünyanın yarattığı “mükemmel erkek” arasındaki ilişki ve ilişkinin doğurduğu çelişkileri konu alıyor. Beraber olduğu partnerinden memnun olmayan iş kadını Tina, her kadının hayalini kurduğu mükemmel erkeği yani android David’i yaratan bilim insanı Barbara ile tanışır ve macera başlar... Peki aradığı mükemmel partner gerçekten mükemmel midir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mukemmel-partner-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mukemmel-partner",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mükemmel Partner",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-27T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, modern bir kadın ile modern dünyanın yarattığı “mükemmel erkek” arasındaki ilişki ve ilişkinin doğurduğu çelişkileri konu alıyor. Beraber olduğu partnerinden memnun olmayan iş kadını Tina, her kadının hayalini kurduğu mükemmel erkeği yani android David’i yaratan bilim insanı Barbara ile tanışır ve macera başlar... Peki aradığı mükemmel partner gerçekten mükemmel midir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mukemmel-partner-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mukemmel-partner",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mükemmel Partner",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, modern bir kadın ile modern dünyanın yarattığı “mükemmel erkek” arasındaki ilişki ve ilişkinin doğurduğu çelişkileri konu alıyor. Beraber olduğu partnerinden memnun olmayan iş kadını Tina, her kadının hayalini kurduğu mükemmel erkeği yani android David’i yaratan bilim insanı Barbara ile tanışır ve macera başlar... Peki aradığı mükemmel partner gerçekten mükemmel midir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mukemmel-partner-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mukemmel-partner",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mükemmel Partner",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, modern bir kadın ile modern dünyanın yarattığı “mükemmel erkek” arasındaki ilişki ve ilişkinin doğurduğu çelişkileri konu alıyor. Beraber olduğu partnerinden memnun olmayan iş kadını Tina, her kadının hayalini kurduğu mükemmel erkeği yani android David’i yaratan bilim insanı Barbara ile tanışır ve macera başlar... Peki aradığı mükemmel partner gerçekten mükemmel midir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mukemmel-partner-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mukemmel-partner",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mükemmel Partner",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, modern bir kadın ile modern dünyanın yarattığı “mükemmel erkek” arasındaki ilişki ve ilişkinin doğurduğu çelişkileri konu alıyor. Beraber olduğu partnerinden memnun olmayan iş kadını Tina, her kadının hayalini kurduğu mükemmel erkeği yani android David’i yaratan bilim insanı Barbara ile tanışır ve macera başlar... Peki aradığı mükemmel partner gerçekten mükemmel midir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mukemmel-partner-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mukemmel-partner",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mükemmel Partner",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, modern bir kadın ile modern dünyanın yarattığı “mükemmel erkek” arasındaki ilişki ve ilişkinin doğurduğu çelişkileri konu alıyor. Beraber olduğu partnerinden memnun olmayan iş kadını Tina, her kadının hayalini kurduğu mükemmel erkeği yani android David’i yaratan bilim insanı Barbara ile tanışır ve macera başlar... Peki aradığı mükemmel partner gerçekten mükemmel midir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/mukemmel-partner-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/mukemmel-partner",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mağara Kadını",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, mağara devrinden modern dünyaya kadar kadın erkek ilişkilerin nasıl evrildiğini mizahi bir dille gösteriyor. Kadınların erkeklerle ilişkilerinde karşılaştıkları zorluklar ve bunlarla başa çıkma yöntemleri, farklılıklara rağmen evliliklerin nasıl devam edebileceği üzerine eğlenceli ipuçları sunuyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/magara-kadini-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/magara-kadini",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mağara Kadını",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, mağara devrinden modern dünyaya kadar kadın erkek ilişkilerin nasıl evrildiğini mizahi bir dille gösteriyor. Kadınların erkeklerle ilişkilerinde karşılaştıkları zorluklar ve bunlarla başa çıkma yöntemleri, farklılıklara rağmen evliliklerin nasıl devam edebileceği üzerine eğlenceli ipuçları sunuyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/magara-kadini-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/magara-kadini",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Mağara Kadını",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, mağara devrinden modern dünyaya kadar kadın erkek ilişkilerin nasıl evrildiğini mizahi bir dille gösteriyor. Kadınların erkeklerle ilişkilerinde karşılaştıkları zorluklar ve bunlarla başa çıkma yöntemleri, farklılıklara rağmen evliliklerin nasıl devam edebileceği üzerine eğlenceli ipuçları sunuyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/magara-kadini-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/magara-kadini",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bir Yaşdönümü Rüyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir gece. Bir bavul. İki kadın. Feride ve Şirin… Biri anne, diğeri kız. Ama bu annelik kan bağıyla değil, seçimle, kabulle ve sevgiyle işlenen bir bağ. Şirin Feride’nin karnından değil, hayatından doğmuş bir evlat. Anne-kız olmak için aynı bedende başlamış bir hikâyeye mi ihtiyaç vardır, yoksa birlikte yürünmüş yollar daha mı güçlüdür? Feride yıllarca sessiz kaldığı hatıralarıyla, Şirin ise kendi köklerini anlamaya çalışarak bir bavulun içinde savrulur. Birbirlerine ne kadar yakın olduklarını ve ne kadar yabancı kaldıklarını aynı anda keşfederler. Çünkü, bazen en büyük mesafeler kan bağları…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bir-yas-donumu-ruyas-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bir-yasdonumu-ruyasi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bir Yaşdönümü Rüyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir gece. Bir bavul. İki kadın. Feride ve Şirin… Biri anne, diğeri kız. Ama bu annelik kan bağıyla değil, seçimle, kabulle ve sevgiyle işlenen bir bağ. Şirin Feride’nin karnından değil, hayatından doğmuş bir evlat. Anne-kız olmak için aynı bedende başlamış bir hikâyeye mi ihtiyaç vardır, yoksa birlikte yürünmüş yollar daha mı güçlüdür? Feride yıllarca sessiz kaldığı hatıralarıyla, Şirin ise kendi köklerini anlamaya çalışarak bir bavulun içinde savrulur. Birbirlerine ne kadar yakın olduklarını ve ne kadar yabancı kaldıklarını aynı anda keşfederler. Çünkü, bazen en büyük mesafeler kan bağları…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bir-yas-donumu-ruyas-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bir-yasdonumu-ruyasi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bir Yaşdönümü Rüyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir gece. Bir bavul. İki kadın. Feride ve Şirin… Biri anne, diğeri kız. Ama bu annelik kan bağıyla değil, seçimle, kabulle ve sevgiyle işlenen bir bağ. Şirin Feride’nin karnından değil, hayatından doğmuş bir evlat. Anne-kız olmak için aynı bedende başlamış bir hikâyeye mi ihtiyaç vardır, yoksa birlikte yürünmüş yollar daha mı güçlüdür? Feride yıllarca sessiz kaldığı hatıralarıyla, Şirin ise kendi köklerini anlamaya çalışarak bir bavulun içinde savrulur. Birbirlerine ne kadar yakın olduklarını ve ne kadar yabancı kaldıklarını aynı anda keşfederler. Çünkü, bazen en büyük mesafeler kan bağları…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/bir-yas-donumu-ruyas-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bir-yasdonumu-ruyasi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Göç Hayaller Kumpanyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, iki soytarının sahnede yüzyıllardır süren savaşlardan kaçıp yıkık dökük bir tiyatroya sığınması ve bu tiyatroda prova yapmaya devam etmesi üzerinedir. Soytarılar, tiyatroda halen süren bomba ve savaş sesleri içinde kendi dünyalarında komik ve eğlenceli buluşlar yapmaya devam etmeye çalışmaktadır. Dünyanın tüm zorluklarına ve zorunluluklarına rağmen tüm göçmen, sığınmacı, sürgün edilmiş, savaş mağduru kadınların hikayelerini anlatarak, insanın yaşam savaşını ve hayata devam etme çabasını simgelerler. Tüm zorluklara rağmen iki çocuk gibi hala eğlenmeye çalışan iki kadın soytarı, yaşamı…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/goc-hayaller-kumpanyasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/goc-hayaller-kumpanyasi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Göç Hayaller Kumpanyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, iki soytarının sahnede yüzyıllardır süren savaşlardan kaçıp yıkık dökük bir tiyatroya sığınması ve bu tiyatroda prova yapmaya devam etmesi üzerinedir. Soytarılar, tiyatroda halen süren bomba ve savaş sesleri içinde kendi dünyalarında komik ve eğlenceli buluşlar yapmaya devam etmeye çalışmaktadır. Dünyanın tüm zorluklarına ve zorunluluklarına rağmen tüm göçmen, sığınmacı, sürgün edilmiş, savaş mağduru kadınların hikayelerini anlatarak, insanın yaşam savaşını ve hayata devam etme çabasını simgelerler. Tüm zorluklara rağmen iki çocuk gibi hala eğlenmeye çalışan iki kadın soytarı, yaşamı…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/goc-hayaller-kumpanyasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/goc-hayaller-kumpanyasi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Göç Hayaller Kumpanyası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T18:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Feraizcizade Oda Tiyatrosu",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oyun, iki soytarının sahnede yüzyıllardır süren savaşlardan kaçıp yıkık dökük bir tiyatroya sığınması ve bu tiyatroda prova yapmaya devam etmesi üzerinedir. Soytarılar, tiyatroda halen süren bomba ve savaş sesleri içinde kendi dünyalarında komik ve eğlenceli buluşlar yapmaya devam etmeye çalışmaktadır. Dünyanın tüm zorluklarına ve zorunluluklarına rağmen tüm göçmen, sığınmacı, sürgün edilmiş, savaş mağduru kadınların hikayelerini anlatarak, insanın yaşam savaşını ve hayata devam etme çabasını simgelerler. Tüm zorluklara rağmen iki çocuk gibi hala eğlenmeye çalışan iki kadın soytarı, yaşamı…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/goc-hayaller-kumpanyasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/goc-hayaller-kumpanyasi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T16:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bencil Dev",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-04T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Bir bahçe… Bir dev… Çocuk kalpleri ve kahkahaları… Ve kalpleri değiştiren bir masal… Kalbi kırılmış bir devin, çocukların sevgisiyle yeniden yeşeren kalbini anlatan; müzik, dans ve masalla örülü büyülü bir yolculuğudur Bencil Dev. Sevginin, dostluğun ve birlikte olmanın gücünü hatırlatan bu oyun; çocuklara umut, büyüklere ise unutulmuş bir masumiyet fısıldıyor. Her yaştan izleyici için sıcacık bir hikâye.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "www.biletinial.com",
+     "url": "https://www.biletinial.com/tr-tr/tiyatro/bencil-dev-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bencil-dev",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Kan Ve Sultan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "“Görsel Türk Tarihi” isimli bir resim müzesindeyiz… Arka planda, 1789-1808 yılları arasında yaşamış, oyunumuzun kahramanlarının portreleri... Tarih, bu resim müzesinde yeniden canlanmaya başlar. Dünümüz; günümüz… Sanata düşkün, merhametli bir padişah III. Selim ve bilinen, bilinmeyen portreler… Müzenin ışıkları açılır, tuvale ilk fırça darbesi vurulur. Müzede yer alan resimler, tiyatro sahnesinin büyüsüyle yeniden canlanır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kan-ve-sultan-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kan-ve-sultan",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Kan Ve Sultan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "“Görsel Türk Tarihi” isimli bir resim müzesindeyiz… Arka planda, 1789-1808 yılları arasında yaşamış, oyunumuzun kahramanlarının portreleri... Tarih, bu resim müzesinde yeniden canlanmaya başlar. Dünümüz; günümüz… Sanata düşkün, merhametli bir padişah III. Selim ve bilinen, bilinmeyen portreler… Müzenin ışıkları açılır, tuvale ilk fırça darbesi vurulur. Müzede yer alan resimler, tiyatro sahnesinin büyüsüyle yeniden canlanır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kan-ve-sultan-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kan-ve-sultan",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Kan Ve Sultan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "“Görsel Türk Tarihi” isimli bir resim müzesindeyiz… Arka planda, 1789-1808 yılları arasında yaşamış, oyunumuzun kahramanlarının portreleri... Tarih, bu resim müzesinde yeniden canlanmaya başlar. Dünümüz; günümüz… Sanata düşkün, merhametli bir padişah III. Selim ve bilinen, bilinmeyen portreler… Müzenin ışıkları açılır, tuvale ilk fırça darbesi vurulur. Müzede yer alan resimler, tiyatro sahnesinin büyüsüyle yeniden canlanır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kan-ve-sultan-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kan-ve-sultan",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Kan Ve Sultan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "“Görsel Türk Tarihi” isimli bir resim müzesindeyiz… Arka planda, 1789-1808 yılları arasında yaşamış, oyunumuzun kahramanlarının portreleri... Tarih, bu resim müzesinde yeniden canlanmaya başlar. Dünümüz; günümüz… Sanata düşkün, merhametli bir padişah III. Selim ve bilinen, bilinmeyen portreler… Müzenin ışıkları açılır, tuvale ilk fırça darbesi vurulur. Müzede yer alan resimler, tiyatro sahnesinin büyüsüyle yeniden canlanır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kan-ve-sultan-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kan-ve-sultan",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Kan Ve Sultan",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "“Görsel Türk Tarihi” isimli bir resim müzesindeyiz… Arka planda, 1789-1808 yılları arasında yaşamış, oyunumuzun kahramanlarının portreleri... Tarih, bu resim müzesinde yeniden canlanmaya başlar. Dünümüz; günümüz… Sanata düşkün, merhametli bir padişah III. Selim ve bilinen, bilinmeyen portreler… Müzenin ışıkları açılır, tuvale ilk fırça darbesi vurulur. Müzede yer alan resimler, tiyatro sahnesinin büyüsüyle yeniden canlanır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/kan-ve-sultan-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/kan-ve-sultan",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek güzellik, gençlik ve haz tutkusunun ardındaki karanlıkta ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek güzellik, gençlik ve haz tutkusunun ardındaki karanlıkta ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek güzellik, gençlik ve haz tutkusunun ardındaki karanlıkta ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek güzellik, gençlik ve haz tutkusunun ardındaki karanlıkta ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek güzellik, gençlik ve haz tutkusunun ardındaki karanlıkta ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Dorıan Gray'in Portresi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Oscar Wilde’ın ölümsüz eseri “Dorian Gray’in Portresi”nde, dış güzellik ile içsel çürüme arasındaki derin çatışma, çağdaş bir sahne diliyle yeniden yorumlanıyor. Dorian Gray, kusursuz görünme arzusuyla kendi ruhunu tüketen modern insanın aynasıdır. Peki, insan güzel kalmak uğruna ruhundan vazgeçerek güzellik, gençlik ve haz tutkusunun ardındaki karanlıkta ne kadar kaybolabilir?",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/dorian-grayin-portresi",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bekçi İle Postacı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Ballı süt mü, limonlu ıhlamur mu? Macera filmi mi, belgesel mi? Reçelli ekmek mi, kurabiye mi? Tek bir tabureye, tek bir yorgana ve tek kişilik bir yatağa sığmaya çalışan inatçı arkadaşlar, birbirlerine katlanmayı öğrenebilecek mi? Radyodan yükselen sihirli şarkı onlara asıl özlediklerini hatırlatabilecek mi? Bekçi ile Postacı bu kez mektup dağıtmaya ya da sokakları korumaya değil, sizi kahkahaya ve dostluğun sihrine davet ediyor!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bekci-ile-postaci",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bekçi İle Postacı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Ballı süt mü, limonlu ıhlamur mu? Macera filmi mi, belgesel mi? Reçelli ekmek mi, kurabiye mi? Tek bir tabureye, tek bir yorgana ve tek kişilik bir yatağa sığmaya çalışan inatçı arkadaşlar, birbirlerine katlanmayı öğrenebilecek mi? Radyodan yükselen sihirli şarkı onlara asıl özlediklerini hatırlatabilecek mi? Bekçi ile Postacı bu kez mektup dağıtmaya ya da sokakları korumaya değil, sizi kahkahaya ve dostluğun sihrine davet ediyor!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bekci-ile-postaci",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bekçi İle Postacı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Ballı süt mü, limonlu ıhlamur mu? Macera filmi mi, belgesel mi? Reçelli ekmek mi, kurabiye mi? Tek bir tabureye, tek bir yorgana ve tek kişilik bir yatağa sığmaya çalışan inatçı arkadaşlar, birbirlerine katlanmayı öğrenebilecek mi? Radyodan yükselen sihirli şarkı onlara asıl özlediklerini hatırlatabilecek mi? Bekçi ile Postacı bu kez mektup dağıtmaya ya da sokakları korumaya değil, sizi kahkahaya ve dostluğun sihrine davet ediyor!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bekci-ile-postaci",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bekçi İle Postacı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-24T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Ballı süt mü, limonlu ıhlamur mu? Macera filmi mi, belgesel mi? Reçelli ekmek mi, kurabiye mi? Tek bir tabureye, tek bir yorgana ve tek kişilik bir yatağa sığmaya çalışan inatçı arkadaşlar, birbirlerine katlanmayı öğrenebilecek mi? Radyodan yükselen sihirli şarkı onlara asıl özlediklerini hatırlatabilecek mi? Bekçi ile Postacı bu kez mektup dağıtmaya ya da sokakları korumaya değil, sizi kahkahaya ve dostluğun sihrine davet ediyor!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bekci-ile-postaci",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "bursa",
+   "title": "Bekçi İle Postacı",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ahmet Vefik Paşa Sahnesi",
+    "address": "Alacamescit Mahallesi, Atatürk Caddesi No:40, Osmangazi/Bursa"
+   },
+   "performers": [],
+   "description": "Ballı süt mü, limonlu ıhlamur mu? Macera filmi mi, belgesel mi? Reçelli ekmek mi, kurabiye mi? Tek bir tabureye, tek bir yorgana ve tek kişilik bir yatağa sığmaya çalışan inatçı arkadaşlar, birbirlerine katlanmayı öğrenebilecek mi? Radyodan yükselen sihirli şarkı onlara asıl özlediklerini hatırlatabilecek mi? Bekçi ile Postacı bu kez mektup dağıtmaya ya da sokakları korumaya değil, sizi kahkahaya ve dostluğun sihrine davet ediyor!",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/bekci-ile-postaci",
+     "fetchedAt": "2027-01-02T15:48:17+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:17+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

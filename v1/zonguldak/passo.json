@@ -1,0 +1,237 @@
+{
+ "schemaVersion": 1,
+ "city": "zonguldak",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:19Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "zonguldak",
+   "title": "Boşanma Teklifi | Zonguldak",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-21T20:00:00+03:00",
+   "endsAt": "2026-12-21T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Zonguldak Belediyesi Sinema Salonu",
+    "address": "Mithatpaşa, Gazi Paşa Cd. No:90, 67020 Zonguldak Merkez/Zonguldak",
+    "lat": 41.4518676,
+    "lng": 31.7899223
+   },
+   "performers": [],
+   "description": "Tek Celse Komedi Merve Sevi ve Barbaros Uzunöner’den harika bir komedi.. İktidarı destekleyen bir adam ile muhalefeti destekleyen bir kadının ilişkisi tüm komik ayrıntıları ile sahnede. Farklı partilerin insanları birbirlerini severek bir koalisyon oluşturuyorlar. Adı evlilik olan bir koalisyon. Bu evlilikten istikrar bekleniyor ama pek beklendiği gibi olmuyor. Tartışmaların fitili tanıştıkları anda ateşleniyor ve o ateş hiç sönmüyor. Düğün gününü bile boş geçmiyorlar. Böyle bir evliliğin sonunda haliyle birbirlerine soruyorlar, “Benimle boşanır mısın?” SENİNLE EVLENİR MİYİM?, FREUD’UN…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22092026104158-bosanma-teklifi-2025-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-zonguldak-belediyesi-sinema-salonu-passo/14137319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/bosanma-teklifi-tiyatro-bileti-zonguldak-belediyesi-sinema-salonu-passo/14137319",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "zonguldak",
+   "title": "Suç Ve Ceza | Zonguldak",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T18:00:00+03:00",
+   "endsAt": "2026-12-29T18:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Zonguldak Belediyesi Sinema Salonu",
+    "address": "Mithatpaşa, Gazi Paşa Cd. No:90, 67020 Zonguldak Merkez/Zonguldak",
+    "lat": 41.4518676,
+    "lng": 31.7899223
+   },
+   "performers": [],
+   "description": "Vicdanın karanlık dehlizlerinde, bir baltanın gölgesinde yürümeye hazır mısınız? Dünya edebiyatının en büyük başyapıtı Suç ve Ceza, bu kez alışılmışın çok ötesinde, sarsıcı bir reji ile sahneye taşınıyor. Üstelik bu hikâyeyi ilk kez, suçun ve vicdanın bizzat muhatabından dinleyeceksiniz: Raskolnikov’un kendi zihninin içinden! Toplumsal adaletsizlikler, insan zihninin çelişkileri, yükselen bir hezeyan ve tefeci kadının odasında yankılanan o son nefes... Rodion Romanoviç Raskolnikov; yaşadığı o tekinsiz tuhaflıkları, ruhunu yiyip bitiren iç çatışmaları, Mantık ile Vicdan arasındaki amansız…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/09092026132526-suc-ve-ceza-tiyatro-bileti-passo.jpg",
+   "priceMin": 575.0,
+   "priceMax": 575.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/suc-ve-ceza-tiyatro-bileti-zonguldak-belediyesi-sinema-salonu-passo/12900319",
+     "priceMin": 575.0,
+     "priceMax": 575.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/suc-ve-ceza-tiyatro-bileti-zonguldak-belediyesi-sinema-salonu-passo/12900319",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "zonguldak",
+   "title": "Seninle Evlenir miyim? | Zonguldak",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "endsAt": "2026-12-29T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Zonguldak Belediyesi Sinema Salonu",
+    "address": "Mithatpaşa, Gazi Paşa Cd. No:90, 67020 Zonguldak Merkez/Zonguldak",
+    "lat": 41.4518676,
+    "lng": 31.7899223
+   },
+   "performers": [],
+   "description": "Haldun Dormen süpervizörlüğünde uzun yıllar sahnelenen ödüllü komedi sahnede. Melda Gür ve Barbaros Uzunöner’in rol aldığı mizah dozu yüksek komedi. Tanışma, sevgili olma, evlenme kararı alma, düğün hazırlıkları, düğün, evlilik hayatı gibi konuların işlendiği bir ilişkiler komedisi. Türkiye’nin en çok sahnelenen oyunlarından biri olan SENİNLE EVLENİR MİYİM? güldürmeye devam ediyor. FREUD’UN İNSANLARI, ETİK ALKOL, BOŞANMA TEKLİFİ oyunlarının yazarı Barbaros Uzunöner’in yazıp yönettiği oyun, sahneleniş tarzı ve kurgusu ile çok eğlendiriyor. “Çok güzel yazılmış, harika bir komedi. Herkesin…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/05122026095842-seninle-evlenirmiyim-tiyatro-bileti-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-zonguldak-belediyesi-sinema-salonu-passo/14441319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/seninle-evlenirmiyim-tiyatro-bileti-zonguldak-belediyesi-sinema-salonu-passo/14441319",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "zonguldak",
+   "title": "Olağanüstü Bir Gece | Zonguldak",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T20:00:00+03:00",
+   "endsAt": "2027-01-21T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Zonguldak Belediyesi Sinema Salonu",
+    "address": "Mithatpaşa, Gazi Paşa Cd. No:90, 67020 Zonguldak Merkez/Zonguldak",
+    "lat": 41.4518676,
+    "lng": 31.7899223
+   },
+   "performers": [],
+   "description": "Stefan Zweig’ın insan ruhunun en derin köşelerine dokunan başyapıtlarından “Olağanüstü Bir Gece” sahnede. Bir gecede değişen bir hayatın hikâyesini anlatan bu özel oyun; insanın yalnızlığına, tutkularına, kaybettiklerine ve yeniden hissetme arzusuna çarpıcı bir şekilde ışık tutuyor. Stefan Zweig’ın zamansız anlatımı; sahnede kimi zaman duygusal, kimi zaman ironik, kimi zaman da şaşırtıcı derecede eğlenceli bir atmosfer yaratıyor. Tek kişilik performansıyla Barbaros Uzunöner, seyirciyi sıradan bir gecenin içinde başlayan olağanüstü bir yolculuğa davet ediyor. İç dünyamızın karanlık ve tuhaf…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/13082026204734-olaganustu-bir-gece-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-zonguldak-belediyesi-sinema-salonu-passo/12570323",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-zonguldak-belediyesi-sinema-salonu-passo/12570323",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "zonguldak",
+   "title": "Kocamın Karısı | Zonguldak",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:30:00+03:00",
+   "endsAt": "2027-01-30T20:40:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Zonguldak Hüseyin Tatoğlu Kültür Merkezi",
+    "address": "Süleymanlar, İstasyon Cd. No:4, 67300 Ereğli/Zonguldak",
+    "lat": 41.2892561,
+    "lng": 31.4104509
+   },
+   "performers": [],
+   "description": "Ege'nin iki yakası arasında kaptanlık yapan bir gemi kaptanı, Ali Kaptan... Bir tarafta Leyla ile kurduğu bir hayat... Diğer tarafta Leda ile kurduğu bir hayat... Birbirlerinden habersiz olan Leda ve Leyla, bir araya gelip gerçeği öğrenince ortalık fena karışacak... Kocamın Karısı, ortaya çıkan durumun komedisi ile seyirciye kahkaha dolu anlar yaşatacak... Hikaye: Leda Sotirios Uyarlayan ve Yöneten: Serkan Budak Oyuncular: Selda Özbek Orpak – Ebru Karanfilci ve Hakkı Ergök Yönetmen Yardımcısı: Demet Altuner Işık Tasarım: Oğuzhan Alparslan Kostüm Tasarım: Nuray Cevrioğlu Dekor: Sırrı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/19112026161714-kocamin-karisi-tiyatro-bilet-passo.jpg",
+   "priceMin": 1417.0,
+   "priceMax": 1417.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kocamin-karisi-tiyatro-bileti-zonguldak-huseyin-tatoglu-kultur-merkezi-passo/14158346",
+     "priceMin": 1417.0,
+     "priceMax": 1417.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kocamin-karisi-tiyatro-bileti-zonguldak-huseyin-tatoglu-kultur-merkezi-passo/14158346",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schemaVersion": 1,
+ "city": "hatay",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:48Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "hatay",
+   "title": "Olağanüstü Bir Gece | Hatay",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T20:00:00+03:00",
+   "endsAt": "2027-01-12T20:10:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Antakya Güneş Koleji Tiyatro Salonu",
+    "address": "Güneysöğüt mahallesi Samandağı Yolu Üzeri 1.Km, 31160 Defne/Hatay",
+    "lat": 36.178778,
+    "lng": 36.1162944
+   },
+   "performers": [],
+   "description": "Stefan Zweig’ın insan ruhunun en derin köşelerine dokunan başyapıtlarından “Olağanüstü Bir Gece” sahnede. Bir gecede değişen bir hayatın hikâyesini anlatan bu özel oyun; insanın yalnızlığına, tutkularına, kaybettiklerine ve yeniden hissetme arzusuna çarpıcı bir şekilde ışık tutuyor. Stefan Zweig’ın zamansız anlatımı; sahnede kimi zaman duygusal, kimi zaman ironik, kimi zaman da şaşırtıcı derecede eğlenceli bir atmosfer yaratıyor. Tek kişilik performansıyla Barbaros Uzunöner, seyirciyi sıradan bir gecenin içinde başlayan olağanüstü bir yolculuğa davet ediyor. İç dünyamızın karanlık ve tuhaf…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/20052026104601-olaganustu-bir-gece-bilet-passo.jpg",
+   "priceMin": 600.0,
+   "priceMax": 600.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-antakya-gunes-koleji-tiyatro-salonu-passo/14450319",
+     "priceMin": 600.0,
+     "priceMax": 600.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/olaganustu-bir-gece-tiyatro-bileti-antakya-gunes-koleji-tiyatro-salonu-passo/14450319",
+     "fetchedAt": "2026-12-19T10:17:48+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:48+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

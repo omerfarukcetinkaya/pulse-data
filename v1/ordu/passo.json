@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "city": "ordu",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:11Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ordu",
+   "title": "52 Orduspor FK - MKE Ankaragücü",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-20T15:30:00+03:00",
+   "endsAt": "2026-12-20T16:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ordu 19 Eylül Stadyumu"
+   },
+   "performers": [],
+   "description": "Nesine 2. Lig 16. Hafta Karşılaşması 52 Orduspor FK, 19 Eylül Stadyumun'da MKE Anakargücünü konuk ediyor. 20 Aralık 2026 Pazar Saat 15:30 Bu keyifli mücadelede sen de yerini al! Maç Biletinizi görüntülemek ve maçlara giriş yapmak için; 1) PASSO mobil uygulamaya veya www.passo.com.tr web sitesine üye girişi yaptıktan sonra sağ üst köşede yer alan üyelik ismine tıklanır. 2) Açılan Profilim sayfasından Biletlerim, ardından da Etkinlik Biletlerim sekmesi seçilir. 3) Giriş yapmak istediğiniz maç seçilir ve PDF Bilet İndir butonu tıklanır. 4) Ekranınıza gelen PDF Bileti turnikeye okutularak maça…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/15122026095121-passo_ankaragucu.jpg",
+   "priceMin": 195.0,
+   "priceMax": 300.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/52-orduspor-fk-mke-ankaragucu-19-eylul-stadyumu/14585319",
+     "priceMin": 195.0,
+     "priceMax": 300.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/52-orduspor-fk-mke-ankaragucu-19-eylul-stadyumu/14585319",
+     "fetchedAt": "2026-12-19T10:18:11+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:11+03:00",
+   "categoryHint": "sports"
+  }
+ ]
+}

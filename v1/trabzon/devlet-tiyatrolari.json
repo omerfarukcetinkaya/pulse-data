@@ -1,0 +1,922 @@
+{
+ "schemaVersion": 1,
+ "city": "trabzon",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2027-01-02T12:49:32Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "İstanbul'un Son Beyzadeleri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-14T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Uğur Saatçi’nin kaleme aldığı “İstanbul’un Son Beyzadeleri”, Osmanlı’dan Cumhuriyet’e geçiş döneminde, işgal altındaki İstanbul’un sosyal hayatını, değişen-yozlaşan değerlerini ve toplumsal sınıfların çözülüşünü hiciv yoluyla ele alan bir oyundur. Çöken bir İmparatorluğun başkenti İstanbul’un karanlık sokaklarında, gayrimeşru ilişkiler içindeki insancıklar, ahlak dışı ilişkileri ile günü kurtarmaya, kendi küçücük hayatlarını bataktan çıkarmaya çalıştıkça, debelenerek daha da dibe batarlar. İşgal yıllarındaki İstanbul’un bu garip tarihi kesiti; komik, eğlenceli, şarkılı, danslı ve bir o kadar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/istanbulun-son-beyzadeleri",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/istanbulun-son-beyzadeleri",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "İstanbul'un Son Beyzadeleri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-15T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Uğur Saatçi’nin kaleme aldığı “İstanbul’un Son Beyzadeleri”, Osmanlı’dan Cumhuriyet’e geçiş döneminde, işgal altındaki İstanbul’un sosyal hayatını, değişen-yozlaşan değerlerini ve toplumsal sınıfların çözülüşünü hiciv yoluyla ele alan bir oyundur. Çöken bir İmparatorluğun başkenti İstanbul’un karanlık sokaklarında, gayrimeşru ilişkiler içindeki insancıklar, ahlak dışı ilişkileri ile günü kurtarmaya, kendi küçücük hayatlarını bataktan çıkarmaya çalıştıkça, debelenerek daha da dibe batarlar. İşgal yıllarındaki İstanbul’un bu garip tarihi kesiti; komik, eğlenceli, şarkılı, danslı ve bir o kadar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/istanbulun-son-beyzadeleri",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/istanbulun-son-beyzadeleri",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "İstanbul'un Son Beyzadeleri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Uğur Saatçi’nin kaleme aldığı “İstanbul’un Son Beyzadeleri”, Osmanlı’dan Cumhuriyet’e geçiş döneminde, işgal altındaki İstanbul’un sosyal hayatını, değişen-yozlaşan değerlerini ve toplumsal sınıfların çözülüşünü hiciv yoluyla ele alan bir oyundur. Çöken bir İmparatorluğun başkenti İstanbul’un karanlık sokaklarında, gayrimeşru ilişkiler içindeki insancıklar, ahlak dışı ilişkileri ile günü kurtarmaya, kendi küçücük hayatlarını bataktan çıkarmaya çalıştıkça, debelenerek daha da dibe batarlar. İşgal yıllarındaki İstanbul’un bu garip tarihi kesiti; komik, eğlenceli, şarkılı, danslı ve bir o kadar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/istanbulun-son-beyzadeleri",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/istanbulun-son-beyzadeleri",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "İstanbul'un Son Beyzadeleri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Uğur Saatçi’nin kaleme aldığı “İstanbul’un Son Beyzadeleri”, Osmanlı’dan Cumhuriyet’e geçiş döneminde, işgal altındaki İstanbul’un sosyal hayatını, değişen-yozlaşan değerlerini ve toplumsal sınıfların çözülüşünü hiciv yoluyla ele alan bir oyundur. Çöken bir İmparatorluğun başkenti İstanbul’un karanlık sokaklarında, gayrimeşru ilişkiler içindeki insancıklar, ahlak dışı ilişkileri ile günü kurtarmaya, kendi küçücük hayatlarını bataktan çıkarmaya çalıştıkça, debelenerek daha da dibe batarlar. İşgal yıllarındaki İstanbul’un bu garip tarihi kesiti; komik, eğlenceli, şarkılı, danslı ve bir o kadar…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/istanbulun-son-beyzadeleri",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/istanbulun-son-beyzadeleri",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sessizlik! Kayıttayız!",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-28T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Fransa’nın en saygın tiyatro ödüllerinden Molières’te “Yılın Komedi Oyunu” dalında aday gösterilen oyun, izleyiciyi tiyatronun kalbine çekiyor. Bir film çekimi için kiralanan bir sahnede geçen hikâyede, oyuncular gerçekten oyuncu; seyirciler ise çekimin figüranları… Çekim boyunca yaşanabilecek tüm aksiliklerin aynı anda patlak verdiği, karakterlerin birbirine karıştığı ve olayların çığ gibi büyüdüğü bu eğlenceli komedi, seyirciyi yalnızca izleyen değil aynı zamanda oyunun ritmine dahil eden bir deneyim sunuyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sessizlik-kayittayiz-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sessizlik! Kayıttayız!",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-29T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Fransa’nın en saygın tiyatro ödüllerinden Molières’te “Yılın Komedi Oyunu” dalında aday gösterilen oyun, izleyiciyi tiyatronun kalbine çekiyor. Bir film çekimi için kiralanan bir sahnede geçen hikâyede, oyuncular gerçekten oyuncu; seyirciler ise çekimin figüranları… Çekim boyunca yaşanabilecek tüm aksiliklerin aynı anda patlak verdiği, karakterlerin birbirine karıştığı ve olayların çığ gibi büyüdüğü bu eğlenceli komedi, seyirciyi yalnızca izleyen değil aynı zamanda oyunun ritmine dahil eden bir deneyim sunuyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sessizlik-kayittayiz-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sessizlik! Kayıttayız!",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Fransa’nın en saygın tiyatro ödüllerinden Molières’te “Yılın Komedi Oyunu” dalında aday gösterilen oyun, izleyiciyi tiyatronun kalbine çekiyor. Bir film çekimi için kiralanan bir sahnede geçen hikâyede, oyuncular gerçekten oyuncu; seyirciler ise çekimin figüranları… Çekim boyunca yaşanabilecek tüm aksiliklerin aynı anda patlak verdiği, karakterlerin birbirine karıştığı ve olayların çığ gibi büyüdüğü bu eğlenceli komedi, seyirciyi yalnızca izleyen değil aynı zamanda oyunun ritmine dahil eden bir deneyim sunuyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sessizlik-kayittayiz-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sessizlik! Kayıttayız!",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-30T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Fransa’nın en saygın tiyatro ödüllerinden Molières’te “Yılın Komedi Oyunu” dalında aday gösterilen oyun, izleyiciyi tiyatronun kalbine çekiyor. Bir film çekimi için kiralanan bir sahnede geçen hikâyede, oyuncular gerçekten oyuncu; seyirciler ise çekimin figüranları… Çekim boyunca yaşanabilecek tüm aksiliklerin aynı anda patlak verdiği, karakterlerin birbirine karıştığı ve olayların çığ gibi büyüdüğü bu eğlenceli komedi, seyirciyi yalnızca izleyen değil aynı zamanda oyunun ritmine dahil eden bir deneyim sunuyor.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/sessizlik-kayittayiz-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Smıth & Wesson",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Smith ve Wesson adında yalnız ve hayata iz bırakmaya çalışan iki adamın hayatına Rachel’ın beklenmedik bir şekilde girişiyle üç kahramanımızın aklına son derece parlak bir fikir gelir: bir fıçının içine girip Niagara Şelalesi’nden atlamak. Hayatta bir kez olsun “büyük bir şey” yapma arzusu, bu üç beceriksiz kahramanı absürt, riskli ve trajikomik bir maceraya sürükler. Alessandro Baricco’nun kaleminden çıkan oyun; başarısızlıkları, dostluğu ve büyük hayalleri kara mizah ve sinematografik bir dille sahneye taşımaktadır. SMITH & WESSON, siz seyircilerimize hem güldüren hem de şaşırtan, tempo…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/smith-wesson-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/smith-wesson",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Smıth & Wesson",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Smith ve Wesson adında yalnız ve hayata iz bırakmaya çalışan iki adamın hayatına Rachel’ın beklenmedik bir şekilde girişiyle üç kahramanımızın aklına son derece parlak bir fikir gelir: bir fıçının içine girip Niagara Şelalesi’nden atlamak. Hayatta bir kez olsun “büyük bir şey” yapma arzusu, bu üç beceriksiz kahramanı absürt, riskli ve trajikomik bir maceraya sürükler. Alessandro Baricco’nun kaleminden çıkan oyun; başarısızlıkları, dostluğu ve büyük hayalleri kara mizah ve sinematografik bir dille sahneye taşımaktadır. SMITH & WESSON, siz seyircilerimize hem güldüren hem de şaşırtan, tempo…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/smith-wesson-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/smith-wesson",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Smıth & Wesson",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Smith ve Wesson adında yalnız ve hayata iz bırakmaya çalışan iki adamın hayatına Rachel’ın beklenmedik bir şekilde girişiyle üç kahramanımızın aklına son derece parlak bir fikir gelir: bir fıçının içine girip Niagara Şelalesi’nden atlamak. Hayatta bir kez olsun “büyük bir şey” yapma arzusu, bu üç beceriksiz kahramanı absürt, riskli ve trajikomik bir maceraya sürükler. Alessandro Baricco’nun kaleminden çıkan oyun; başarısızlıkları, dostluğu ve büyük hayalleri kara mizah ve sinematografik bir dille sahneye taşımaktadır. SMITH & WESSON, siz seyircilerimize hem güldüren hem de şaşırtan, tempo…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/smith-wesson-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/smith-wesson",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Smıth & Wesson",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Smith ve Wesson adında yalnız ve hayata iz bırakmaya çalışan iki adamın hayatına Rachel’ın beklenmedik bir şekilde girişiyle üç kahramanımızın aklına son derece parlak bir fikir gelir: bir fıçının içine girip Niagara Şelalesi’nden atlamak. Hayatta bir kez olsun “büyük bir şey” yapma arzusu, bu üç beceriksiz kahramanı absürt, riskli ve trajikomik bir maceraya sürükler. Alessandro Baricco’nun kaleminden çıkan oyun; başarısızlıkları, dostluğu ve büyük hayalleri kara mizah ve sinematografik bir dille sahneye taşımaktadır. SMITH & WESSON, siz seyircilerimize hem güldüren hem de şaşırtan, tempo…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/smith-wesson-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/smith-wesson",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Eldivenlerimi Kim Aldı?",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Moli’nin eldivenleri yine kayıptır. Bir gece, rüya ile gerçek arasında açılan büyülü bir kapıdan geçerek kaybolan eldivenlerinin izini sürer. Bu yolculukta, eldivenleri alanın kötü niyetli biri değil, soğuktan korunmak isteyen küçük bir fare olduğunu öğrenir. Eldivenlerimi Kim Aldı?, küçük bir kaybın içinden büyüyen büyük bir duyguyu; sorumluluğu ve paylaşmayı, çocukların dünyasına yakın, sıcak ve şiirsel bir dille anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/21khkb-eldivenlerimi-kim-aldi-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Eldivenlerimi Kim Aldı?",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-12T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Moli’nin eldivenleri yine kayıptır. Bir gece, rüya ile gerçek arasında açılan büyülü bir kapıdan geçerek kaybolan eldivenlerinin izini sürer. Bu yolculukta, eldivenleri alanın kötü niyetli biri değil, soğuktan korunmak isteyen küçük bir fare olduğunu öğrenir. Eldivenlerimi Kim Aldı?, küçük bir kaybın içinden büyüyen büyük bir duyguyu; sorumluluğu ve paylaşmayı, çocukların dünyasına yakın, sıcak ve şiirsel bir dille anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/21khkb-eldivenlerimi-kim-aldi-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Eldivenlerimi Kim Aldı?",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Moli’nin eldivenleri yine kayıptır. Bir gece, rüya ile gerçek arasında açılan büyülü bir kapıdan geçerek kaybolan eldivenlerinin izini sürer. Bu yolculukta, eldivenleri alanın kötü niyetli biri değil, soğuktan korunmak isteyen küçük bir fare olduğunu öğrenir. Eldivenlerimi Kim Aldı?, küçük bir kaybın içinden büyüyen büyük bir duyguyu; sorumluluğu ve paylaşmayı, çocukların dünyasına yakın, sıcak ve şiirsel bir dille anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/21khkb-eldivenlerimi-kim-aldi-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Eldivenlerimi Kim Aldı?",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-13T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Moli’nin eldivenleri yine kayıptır. Bir gece, rüya ile gerçek arasında açılan büyülü bir kapıdan geçerek kaybolan eldivenlerinin izini sürer. Bu yolculukta, eldivenleri alanın kötü niyetli biri değil, soğuktan korunmak isteyen küçük bir fare olduğunu öğrenir. Eldivenlerimi Kim Aldı?, küçük bir kaybın içinden büyüyen büyük bir duyguyu; sorumluluğu ve paylaşmayı, çocukların dünyasına yakın, sıcak ve şiirsel bir dille anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/21khkb-eldivenlerimi-kim-aldi-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Eldivenlerimi Kim Aldı?",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Moli’nin eldivenleri yine kayıptır. Bir gece, rüya ile gerçek arasında açılan büyülü bir kapıdan geçerek kaybolan eldivenlerinin izini sürer. Bu yolculukta, eldivenleri alanın kötü niyetli biri değil, soğuktan korunmak isteyen küçük bir fare olduğunu öğrenir. Eldivenlerimi Kim Aldı?, küçük bir kaybın içinden büyüyen büyük bir duyguyu; sorumluluğu ve paylaşmayı, çocukların dünyasına yakın, sıcak ve şiirsel bir dille anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/21khkb-eldivenlerimi-kim-aldi-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Eldivenlerimi Kim Aldı?",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-31T14:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Moli’nin eldivenleri yine kayıptır. Bir gece, rüya ile gerçek arasında açılan büyülü bir kapıdan geçerek kaybolan eldivenlerinin izini sürer. Bu yolculukta, eldivenleri alanın kötü niyetli biri değil, soğuktan korunmak isteyen küçük bir fare olduğunu öğrenir. Eldivenlerimi Kim Aldı?, küçük bir kaybın içinden büyüyen büyük bir duyguyu; sorumluluğu ve paylaşmayı, çocukların dünyasına yakın, sıcak ve şiirsel bir dille anlatır.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/21khkb-eldivenlerimi-kim-aldi-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sıradan Kasabası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-05T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Sıradan Kasabası; renksiz, cansız, uyuşuk, asık suratlı, sıkıcı mı sıkıcı bir kasabadır. Daha önce kimse bu kasabadan ayrılmamıştır. Buna rağmen -veya tam da bu yüzden- kasabalıların dış dünyaya dair yalan yanlış önyargıları vardır. Kasabalılar kendi yaşam biçimlerinin “en iyisi” olduğuna inanırken dış dünyayı, başka kasabaları ve farklı yaşamları merak etmezler. Ancak kasabada yaşayan on iki yaşındaki Ronya, kasabalılardan tamamen farklıdır; meraklıdır, canlıdır, neşelidir. Ronya bir gün ormanda gezerken kaybolur. Eve dönüş yolunu bulmaya çalışırken karşısına Oburlar Şehri, Meşguller Şehri…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/siradan-kasabasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sıradan Kasabası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-06T11:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Sıradan Kasabası; renksiz, cansız, uyuşuk, asık suratlı, sıkıcı mı sıkıcı bir kasabadır. Daha önce kimse bu kasabadan ayrılmamıştır. Buna rağmen -veya tam da bu yüzden- kasabalıların dış dünyaya dair yalan yanlış önyargıları vardır. Kasabalılar kendi yaşam biçimlerinin “en iyisi” olduğuna inanırken dış dünyayı, başka kasabaları ve farklı yaşamları merak etmezler. Ancak kasabada yaşayan on iki yaşındaki Ronya, kasabalılardan tamamen farklıdır; meraklıdır, canlıdır, neşelidir. Ronya bir gün ormanda gezerken kaybolur. Eve dönüş yolunu bulmaya çalışırken karşısına Oburlar Şehri, Meşguller Şehri…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/siradan-kasabasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Sıradan Kasabası",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-17T13:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Sıradan Kasabası; renksiz, cansız, uyuşuk, asık suratlı, sıkıcı mı sıkıcı bir kasabadır. Daha önce kimse bu kasabadan ayrılmamıştır. Buna rağmen -veya tam da bu yüzden- kasabalıların dış dünyaya dair yalan yanlış önyargıları vardır. Kasabalılar kendi yaşam biçimlerinin “en iyisi” olduğuna inanırken dış dünyayı, başka kasabaları ve farklı yaşamları merak etmezler. Ancak kasabada yaşayan on iki yaşındaki Ronya, kasabalılardan tamamen farklıdır; meraklıdır, canlıdır, neşelidir. Ronya bir gün ormanda gezerken kaybolur. Eve dönüş yolunu bulmaya çalışırken karşısına Oburlar Şehri, Meşguller Şehri…",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/siradan-kasabasi-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/siradan-kasabasi",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "family"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-02T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-07T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "trabzon",
+   "title": "Julıus Caesar",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Haluk Ongan Sahnesi",
+    "address": "Gülbahar Hatun Mahallesi, Şenol Güneş Caddesi No:17, Ortahisar/Trabzon"
+   },
+   "performers": [],
+   "description": "Mart’ın ortasında bir şeyler ters gidecek… Roma susuyor. Senato bekliyor. Dostlar gülümsüyor. Ama gölgelerin içinde bir plan çoktan hazır. Caesar, kime güvenebilir? Ve o gün geldiğinde… ilk hançeri kim kaldıracak? JULIUS CAESAR Bir komplonun hikâyesi.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/julius-caesar-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/julius-caesar",
+     "fetchedAt": "2027-01-02T15:49:32+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:32+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

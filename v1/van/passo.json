@@ -1,0 +1,186 @@
+{
+ "schemaVersion": 1,
+ "city": "van",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:19Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Aysel Baydemir ile Yılbaşı Özel Gala Gecesi I Van",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-31T19:30:00+03:00",
+   "endsAt": "2026-12-31T23:59:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Tariria Kültür Sanat ve Gastronomi Merkezi Ana Salon I Van",
+    "address": "Eski Cami Mahallesi, Kadembas Mevkii, Edremit / Van 65300"
+   },
+   "performers": [],
+   "description": "ETKİNLİK PROGRAMI 19:30 | Trio dinletisi eşliğinde karşılama ve hoş geldiniz kokteyli 20:00 | Kerem Özen ön sahne performansı 21:00 | Aysel Baydemir ve 10 kişilik orkestrası 22:30 | Yılbaşına özel sürpriz çekiliş 23:00 | Ana sahne performansının devamı 00:00 | 02:00 Yeni yıl geri sayımı, konfeti gösterisi, profesyonel dans gösterisi, Darbuka Show ve DJ performansı YILBAŞINA ÖZEL MENÜ Başlangıç Tabağı Patates Tart Kızarmış İç Pilav Yaprak Sarma Chilli & Sarımsak Atom Sebzeli Samosa Ara Sıcak Soğan Dolması – Süzme yoğurt, kişnişli narlı tabule Ana Yemek Kestaneli Dana Güngörmez Tatlı Vanilyalı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/04122026142018-yty_1.png",
+   "priceMin": 3300.0,
+   "priceMax": 11000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ayselbaydemir-ile-yilbasiozel-galagecesi-taririrakultursanatvegastronomi-edremit-van-passo/14420319",
+     "priceMin": 3300.0,
+     "priceMax": 11000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/ayselbaydemir-ile-yilbasiozel-galagecesi-taririrakultursanatvegastronomi-edremit-van-passo/14420319",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Freud Duymasın | Psiko Gösteri I Van",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "endsAt": "2027-01-08T21:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Tariria Kültür Sanat ve Gastronomi Merkezi Ana Salon I Van",
+    "address": "Eski Cami Mahallesi, Kadembas Mevkii, Edremit / Van 65300"
+   },
+   "performers": [],
+   "description": "\"FREUD DUYMASIN | Psiko Gösteri Kendinize gülebilir misiniz? Peki, başkalarının size güldüğü şeylere? Ne bir seminer ne bir konferans ne de bir terapi seansı… Freud Duymasın; insan doğasını, ezberlediğimiz doğruları, kör noktalarımızı ve gündelik çelişkilerimizi taşıyan interaktif bir sahne. Bildiğimiz doğruların başına olmadık işler açsak, kendi çelişkilerimize suçüstü yakalansak, bazen de “Bir dakika, ben bunu hiç böyle düşünmemiştim!” desek… Bir söz sizden, bir itiraz bizden; derken kimin kimin aklını karıştırdığı birbirine karışsa! Gecede; slaytlar ya da akademik anlatımlar yerine canlı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/13122026220823-yty.jpg",
+   "priceMin": 550.0,
+   "priceMax": 550.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/freudduymasin-psikogosteri-taririrakultursanatvegastronomi-edremit-van-passo/14563319",
+     "priceMin": 550.0,
+     "priceMax": 550.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/freudduymasin-psikogosteri-taririrakultursanatvegastronomi-edremit-van-passo/14563319",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Koma Amed | Van",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-09T20:00:00+03:00",
+   "endsAt": "2027-01-09T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "DoubleTree by Hilton Hotel Van",
+    "address": "İpek Yolu Cd. 8.km, 65300 Van Merkez/Van",
+    "lat": 38.44472,
+    "lng": 43.32419
+   },
+   "performers": [],
+   "description": "Koma Amed Arista Ajans Organizasyon ile Van’da! Koma Amed, 1988 yılında Ankara’da, çoğunluğu Hacettepe Üniversitesi Tıp Fakültesi öğrencilerinden oluşan bir grup genç tarafından kuruldu. Grup ilk albümleri 'Kulîlka Azadî' (1990) ve ikinci albümleri 'Agir û Mirov' (1995) ile geleneksel halk ezgilerini ve kendi bestelerini çağdaş, evrensel bir müzik anlayışıyla sunarak Kürtçe müzik tarihinde birçok ilke imza attı ve büyük ilgiyle karşılandı. Tamamı kendi derlemelerinden oluşan üçüncü albümleri 'Dergûş' (1997) geleneksel Kürt müziğinin yerelden evrensele ulaşması ve dünya müziği standartlarında…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22112026112418-koma_amde.png",
+   "priceMin": 1000.0,
+   "priceMax": 3000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/koma-amed-konser-biletleri-van-doubletree-by-hilton-hotel/14200319",
+     "priceMin": 1000.0,
+     "priceMax": 3000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/koma-amed-konser-biletleri-van-doubletree-by-hilton-hotel/14200319",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "van",
+   "title": "Bariton Resitali I Mozart’tan Wagner’e, Qarayev’den Napolitenlere Klasik Vokal Seçkisi I Van",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T20:00:00+03:00",
+   "endsAt": "2027-01-10T20:50:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Tariria Kültür Sanat ve Gastronomi Merkezi Ana Salon I Van",
+    "address": "Eski Cami Mahallesi, Kadembas Mevkii, Edremit / Van 65300"
+   },
+   "performers": [],
+   "description": "BARİTON RESİTALİ Mozart’tan Wagner’e, Qarayev’den Napolitenlere Klasik Vokal Seçkisi Tariria Kültür, Sanat ve Gastronomi Merkezi, klasik vokal repertuarının en seçkin eserlerini aynı sahnede buluşturan özel bir resitale ev sahipliği yapıyor. Bariton Rahim Asgarzade ve piyanist Ufuk Yıldız’ın yorumuyla gerçekleşecek gecede; 18. yüzyıl İtalyan aryaları ve şarkılarının duru zarafetinden Mozart’ın Don Giovanni’sine, Wagner’in Tannhäuser’inden Rachmaninoff’un Aleko’suna ve Bizet’nin Carmen’ine uzanan geniş bir seçki dinleyiciyle buluşuyor. Program, Qara Qarayev ve Cövdət Hacıyev’in Vətən…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11122026002644-yty.png",
+   "priceMin": 500.0,
+   "priceMax": 500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baritonresitali-mozarttanwgnere-quarayevdennapolitenlere-taririrakultursanatvegastronomi-edremit-van-passo/14520321",
+     "priceMin": 500.0,
+     "priceMax": 500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baritonresitali-mozarttanwgnere-quarayevdennapolitenlere-taririrakultursanatvegastronomi-edremit-van-passo/14520321",
+     "fetchedAt": "2026-12-19T10:18:19+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:19+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

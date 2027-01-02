@@ -1,0 +1,57 @@
+{
+ "schemaVersion": 1,
+ "city": "isparta",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:48Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "isparta",
+   "title": "Kocamın Karısı | Isparta",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-24T20:30:00+03:00",
+   "endsAt": "2027-02-24T20:40:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Isparta Belediyesi Kültür Merkezi",
+    "address": "Bağlar, Hilmi Çakmakçı Cd. No:51, 32100 Isparta Merkez/Isparta",
+    "lat": 37.7647286,
+    "lng": 30.5483426
+   },
+   "performers": [],
+   "description": "Ege'nin iki yakası arasında kaptanlık yapan bir gemi kaptanı, Ali Kaptan... Bir tarafta Leyla ile kurduğu bir hayat... Diğer tarafta Leda ile kurduğu bir hayat... Birbirlerinden habersiz olan Leda ve Leyla, bir araya gelip gerçeği öğrenince ortalık fena karışacak... Kocamın Karısı, ortaya çıkan durumun komedisi ile seyirciye kahkaha dolu anlar yaşatacak... Hikaye: Leda Sotirios Uyarlayan ve Yöneten: Serkan Budak Oyuncular: Selda Özbek Orpak – Ebru Karanfilci ve Hakkı Ergök Yönetmen Yardımcısı: Demet Altuner Işık Tasarım: Oğuzhan Alparslan Kostüm Tasarım: Nuray Cevrioğlu Dekor: Sırrı…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/30112026194024-kocamin-karisi-tiyatro-bilet-passo.jpg",
+   "priceMin": 1458.0,
+   "priceMax": 1458.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kocamin-karisi-tiyatro-bileti-isparta-belediyesi-kultur-merkezi-passo/14350348",
+     "priceMin": 1458.0,
+     "priceMax": 1458.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kocamin-karisi-tiyatro-bileti-isparta-belediyesi-kultur-merkezi-passo/14350348",
+     "fetchedAt": "2026-12-19T10:17:48+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:48+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

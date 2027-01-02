@@ -1,0 +1,147 @@
+{
+ "schemaVersion": 1,
+ "city": "mersin",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:03Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "Baba | Mersin",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-17T20:00:00+03:00",
+   "endsAt": "2027-02-17T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mersin Yenişehir Atatürk Kültür Merkezi Cumhuriyet Salonu",
+    "address": "Limonluk, 13. Cd. No: 11, 33120 Yenişehir/Mersin",
+    "lat": 36.80491,
+    "lng": 34.58746
+   },
+   "performers": [],
+   "description": "Baba (Tek perde) Zamanın akışı giderek çözülürken, hafızanın ince çizgileri silikleşti; tanıdık yüzler yabancılaştı; bildik olanın sınırları kayboldu. Gerçek ile hayal, dün ile bugün, baba kız arasındaki bağın içinde eriyip birbirine karıştı. \"Baba\", hatırlamanın ve unutmanın arasında salınan bu yolculuğa dair bir deneyim sunarak zamanın karşısında insan olmanın anlamını yeniden düşündürüyor. 12 yaş ve üzeri seyirciler için uygundur. Orijinal Adı: Le Père Yazan: Florian Zeller Çeviren: Ezgi Coşkun Yöneten: Muharrem Özcan Dekor Tasarımı: Kerem Çetinel Kostüm Tasarımı: Makbule Mercan Hareket…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/06112026132211-babayeni.jpg",
+   "priceMin": 3640.0,
+   "priceMax": 3640.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-tiyatro-biletleri-mersin-akm-cumhuriyet-salonu/13970320",
+     "priceMin": 3640.0,
+     "priceMax": 3640.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/baba-tiyatro-biletleri-mersin-akm-cumhuriyet-salonu/13970320",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "Kirli Sepeti | Mersin",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-06-04T21:00:00+03:00",
+   "endsAt": "2027-06-04T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mersin Yenişehir Belediyesi Atatürk Kültür Merkezi",
+    "address": "Limonluk, 13. Cd. No: 11, 33120 Yenişehir/Mersin",
+    "lat": 36.804507,
+    "lng": 34.587181
+   },
+   "performers": [],
+   "description": "Kirli Sepeti Bugüne kadar onlarca filmde, dizide ve skeçte yüzlerce karaktere hayat verdiler. Ama şimdi sahne onların! Kendi hikayelerini anlatacaklar... Üstelik bugüne kadar kimseye anlatmadıkları, en ‘gerzek’ ama bir o kadar gerçek anılarını canlandıracaklar. Kirli sepeti açıldığında kahkahalar havada uçuşacak. Eğer bu sırların döküldüğü anı kaçırmak istemiyorsan, yerini al. Kirli sepeti gerzek hikayelerden uyarlanmıştır. Biletleri Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/26112026155950-1920x1080_kirli_sepeti.jpg",
+   "priceMin": 935.0,
+   "priceMax": 1925.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kirli-sepeti-mersin-etkinlik-biletleri/14271320",
+     "priceMin": 935.0,
+     "priceMax": 1925.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kirli-sepeti-mersin-etkinlik-biletleri/14271320",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "mersin",
+   "title": "Soner Sarıkabadayı | Mersin",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-10-07T21:00:00+03:00",
+   "endsAt": "2027-10-07T22:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Mersin Yenişehir Belediyesi Atatürk Kültür Merkezi",
+    "address": "Limonluk, 13. Cd. No: 11, 33120 Yenişehir/Mersin",
+    "lat": 36.804507,
+    "lng": 34.587181
+   },
+   "performers": [],
+   "description": "Soner Sarıkabadayı,Mersin Yenişehir Belediyesi Atatürk Kültür Merkezi'nde.",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22012026192109-soner-konser-1920x1080.png",
+   "priceMin": 410.0,
+   "priceMax": 1706.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/soner-sarikabadayi-mersin-yenisehir-ataturk-kultur-merkezi-biletleri/14247350",
+     "priceMin": 410.0,
+     "priceMax": 1706.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/soner-sarikabadayi-mersin-yenisehir-ataturk-kultur-merkezi-biletleri/14247350",
+     "fetchedAt": "2026-12-19T10:18:03+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:03+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

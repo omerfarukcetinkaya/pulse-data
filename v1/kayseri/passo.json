@@ -1,0 +1,147 @@
+{
+ "schemaVersion": 1,
+ "city": "kayseri",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:18:02Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Metro Holding Kayserispor - Boluspor",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T16:00:00+03:00",
+   "endsAt": "2026-12-19T17:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Kayseri Büyükşehir Belediyesi Kadir Has Stadyumu",
+    "address": "Keykubat, Kadir Has Stadyumu, Atatürk Spor Kompleksi, 38060 Melikgazi/Kayseri",
+    "lat": 38.737336,
+    "lng": 35.423081
+   },
+   "performers": [],
+   "description": "Trendyol 1.Lig 19. Hafta 19 Aralık 2026 Saat 16:00 Ev sahibi takım biletleri, Boluspor logolu Passo taraftar kartları hariç tüm Passo Taraftar kartları ile satın alabilecektir. Boluspor logolu kartlar sadece misafir takım tribünden bilet satın alabileceklerdir. Öğrenci ve Kadın taraftarlar sadece gişelerden satılmak üzere doğu tribünden ücretsiz bilet alabileceklerdir. Ücretsiz Kadın ve öğrenci biletleri transfere kapalı olacaktır. Bilet transfer kısıtları, bilet satış logo kısıtları ile aynıdır. Engelli tribünü bilet satışları maçın satışa sunulması ile birlikte Kayseri merkez Passo…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14122026164718-14547320.jpg",
+   "priceMin": 138.0,
+   "priceMax": 238.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kayserispor-boluspor-kadirhas-stadyumu-passo/14547320",
+     "priceMin": 138.0,
+     "priceMax": 238.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/kayserispor-boluspor-kadirhas-stadyumu-passo/14547320",
+     "fetchedAt": "2026-12-19T10:18:02+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:02+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "Teoman | Kayseri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-08T21:00:00+03:00",
+   "endsAt": "2027-01-08T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "EKM Erciyes Kültür Merkezi - Kayseri",
+    "address": "Köşk, Talas Blv. No:65, 38030 Melikgazi/Kayseri",
+    "lat": 38.6997,
+    "lng": 35.53158
+   },
+   "performers": [],
+   "description": "TEOMAN KAYSERİ'DE SAHNE ALIYOR! Türk rock müziğinin sevilen ismi Teoman, Bayhan Müzik organizasyonuyla 2027 konserlerine devam ediyor. 08 Ocak 2027 Cuma akşamı Kayseri Erciyes Kültür Merkezi'nde sahne alacak olan sanatçı, güçlü yorumu ve yıllardır dinlenmeye devam eden şarkılarıyla hayranlarına unutulmaz bir gece yaşatmaya hazırlanıyor. “N'apim Tabiatım Böyle”, “Kalbin Yok Mu?”, “İstanbul'da Sonbahar”, “Koma Hali”, “Duş”, “Ruhun Sarışın”, “Paramparça” ve “Renkli Rüyalar Oteli” gibi sevilen şarkılarından oluşan repertuvarıyla Teoman, Kayseri'de rock müzik tutkunlarıyla buluşacak. Kendine özgü…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/26102026125928-teoman.jpg",
+   "priceMin": 1000.0,
+   "priceMax": 3000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/teoman-kayseri-erciyes-kultur-merkezi/13772324",
+     "priceMin": 1000.0,
+     "priceMax": 3000.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/teoman-kayseri-erciyes-kultur-merkezi/13772324",
+     "fetchedAt": "2026-12-19T10:18:02+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:02+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "kayseri",
+   "title": "7 Kocalı Hürmüz | Kayseri",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T20:00:00+03:00",
+   "endsAt": "2027-01-22T23:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "EKM Erciyes Kültür Merkezi - Kayseri",
+    "address": "Köşk, Talas Blv. No:65, 38030 Melikgazi/Kayseri",
+    "lat": 38.6997,
+    "lng": 35.53158
+   },
+   "performers": [],
+   "description": "7 Kocalı Hürmüz 22 Ocak 2027 Cuma akşamı Kayseri Erciyes Kültür Merkezi'nde sevenleriyle buluşuyor. 7 Kocalı Hürmüz biletiniz Passo'da!",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/11112026181331-7kocalihurmuz_1920x1080.jpg",
+   "priceMin": 1350.0,
+   "priceMax": 5850.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7kocali-hurmuz-kayseri-erciyes-kultur-merkezi/14046319",
+     "priceMin": 1350.0,
+     "priceMax": 5850.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/7kocali-hurmuz-kayseri-erciyes-kultur-merkezi/14046319",
+     "fetchedAt": "2026-12-19T10:18:02+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:18:02+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

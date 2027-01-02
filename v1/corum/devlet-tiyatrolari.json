@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "city": "corum",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2027-01-02T12:48:20Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "corum",
+   "title": "Komşu Köyün Delisi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Tuncer Cücenoğlu Sahnesi",
+    "address": "Karakeçili Mahallesi, Hamit Kaplan Caddesi No:3, Merkez/Çorum"
+   },
+   "performers": [],
+   "description": "Yukarı Çavuldur köyünde muhtarlık seçimi yaklaşırken Halis ağa oy toplamak için “icraat” arayışına girer. Her köyde deli olduğunu ama kendi köylerinde eksik olduğunu fark eder ve icraat olarak şart olduğunu düşünür. Oyun, “deli” kavramını sorgularken, asıl deliliğin içimizde olduğunu mizahla ortaya koyar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/komsu-koyun-delisi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+     "fetchedAt": "2027-01-02T15:48:20+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:20+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "corum",
+   "title": "Komşu Köyün Delisi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Tuncer Cücenoğlu Sahnesi",
+    "address": "Karakeçili Mahallesi, Hamit Kaplan Caddesi No:3, Merkez/Çorum"
+   },
+   "performers": [],
+   "description": "Yukarı Çavuldur köyünde muhtarlık seçimi yaklaşırken Halis ağa oy toplamak için “icraat” arayışına girer. Her köyde deli olduğunu ama kendi köylerinde eksik olduğunu fark eder ve icraat olarak şart olduğunu düşünür. Oyun, “deli” kavramını sorgularken, asıl deliliğin içimizde olduğunu mizahla ortaya koyar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/komsu-koyun-delisi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+     "fetchedAt": "2027-01-02T15:48:20+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:20+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "corum",
+   "title": "Komşu Köyün Delisi",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Tuncer Cücenoğlu Sahnesi",
+    "address": "Karakeçili Mahallesi, Hamit Kaplan Caddesi No:3, Merkez/Çorum"
+   },
+   "performers": [],
+   "description": "Yukarı Çavuldur köyünde muhtarlık seçimi yaklaşırken Halis ağa oy toplamak için “icraat” arayışına girer. Her köyde deli olduğunu ama kendi köylerinde eksik olduğunu fark eder ve icraat olarak şart olduğunu düşünür. Oyun, “deli” kavramını sorgularken, asıl deliliğin içimizde olduğunu mizahla ortaya koyar.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/komsu-koyun-delisi-ankara-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+     "fetchedAt": "2027-01-02T15:48:20+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:48:20+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}

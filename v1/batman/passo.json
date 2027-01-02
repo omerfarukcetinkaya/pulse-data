@@ -1,0 +1,233 @@
+{
+ "schemaVersion": 1,
+ "city": "batman",
+ "source": "Passo",
+ "generatedAt": "2026-12-19T07:17:46Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Batman Petrol Spor A.Ş. - Antalyaspor A.Ş.",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-19T13:30:00+03:00",
+   "endsAt": "2026-12-19T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Batman Stadyumu",
+    "address": "İrmi, 72000 Batman Merkez/Batman"
+   },
+   "performers": [],
+   "description": "Trendyol 1. Lig 19.Hafta Karşılaşması 19 Aralık 2026 Cumartesi Saat 13:30 MÜSABAKA İLE İLGİLİ BİLGİLER TFF Profesyonel Futbol Disiplin Kurulunun almış olduğu karar gereği 06.12.2026 tarihinde oynanan Batman Petrol Spor - Keçtaş Ankara Keçiörengücü karşılaşmasında çirkin ve kötü tezahüratta bulunan Maraton Tribün BPS 13 bloklarda bulunan taraftarların bir sonraki Ev Sahibi olduğu müsabakaya girişlerinin engellenmesine karar verilmiştir. BİLET SATIŞ LOGO KISITI · Ev Sahibi Takımı biletleri sadece ev sahibi logolu kartlar ile alınabilr. · Misafir Takım logolu kartlar sadece misafir tribünden…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/14122026201541-14579319.jpg",
+   "priceMin": 200.0,
+   "priceMax": 1500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/batman-petrol-spor-antalyaspor-tff-lig-mac-bileti-passo/14579319",
+     "priceMin": 200.0,
+     "priceMax": 1500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/batman-petrol-spor-antalyaspor-tff-lig-mac-bileti-passo/14579319",
+     "fetchedAt": "2026-12-19T10:17:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:46+03:00",
+   "categoryHint": "sports"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Yabancı I Batman",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2026-12-25T20:00:00+03:00",
+   "endsAt": "2026-12-25T20:59:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Batman İl Kültür Merkezi",
+    "address": "Ziyagökalp mah. Yaşar Kemal Cad No:15 72060 MERKEZ / Batman"
+   },
+   "performers": [],
+   "description": "Yabancı Tiyatro Oyunu Tek Perde Albert Camus’nün romanından. Cinayet işlediği için değil ama annesinin cenazesinde yeterince üzgün görünmediği için idama mahkûm edilen Meursault onu giyotine gönderenlerin önünde yapacağı son konuşmasına hazırlanır. Meursault bu oyunda ilk ve son kez başından geçenlerin öyküsünü anlatıyor: Var oluşuna kast edenlerin öyküsünü… Cinayet işlediği için değil ama annesinin cenazesinde sütlü kahve ve sigara içtiği için; üstelik bu ahlak dışı tavrını utanmazca kabul ettiği için idama mahkûm edilen Meursault’nun hapsedildiği hücrelerin sonuncusundayız… Birkaç gün önce…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/29112026125404-yty_1.jpg",
+   "priceMin": 612.0,
+   "priceMax": 1012.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yabanci-batman-il-kultur-merkezi-passo/14327320",
+     "priceMin": 612.0,
+     "priceMax": 1012.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/yabanci-batman-il-kultur-merkezi-passo/14327320",
+     "fetchedAt": "2026-12-19T10:17:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:46+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Koma Amed | Batman",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-10T20:00:00+03:00",
+   "endsAt": "2027-01-10T22:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Hatice Nasıroğlu Konferans Salonu",
+    "address": "Gültepe Mah. Demokrasi Bul. 72070 Necat Nasıroğlu Külliyesi MERKEZ / Batman",
+    "lat": 37.90777,
+    "lng": 41.12915
+   },
+   "performers": [],
+   "description": "Koma Amed Arista Ajans Organizasyon ile Batman’da! Koma Amed, 1988 yılında Ankara’da, çoğunluğu Hacettepe Üniversitesi Tıp Fakültesi öğrencilerinden oluşan bir grup genç tarafından kuruldu. Grup ilk albümleri 'Kulîlka Azadî' (1990) ve ikinci albümleri 'Agir û Mirov' (1995) ile geleneksel halk ezgilerini ve kendi bestelerini çağdaş, evrensel bir müzik anlayışıyla sunarak Kürtçe müzik tarihinde birçok ilke imza attı ve büyük ilgiyle karşılandı. Tamamı kendi derlemelerinden oluşan üçüncü albümleri 'Dergûş' (1997) geleneksel Kürt müziğinin yerelden evrensele ulaşması ve dünya müziği…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/22112026115233-koma_amde.png",
+   "priceMin": 1000.0,
+   "priceMax": 3000.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "sold_out",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/koma-amed-batman-hatice-nasiroglu-konferans-salonu/14201319",
+     "priceMin": 1000.0,
+     "priceMax": 3000.0,
+     "currency": "TRY",
+     "soldOut": true
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/koma-amed-batman-hatice-nasiroglu-konferans-salonu/14201319",
+     "fetchedAt": "2026-12-19T10:17:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:46+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Teoman | Batman",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-16T21:00:00+03:00",
+   "endsAt": "2027-01-16T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "19 Mayıs Spor Salonu",
+    "address": "Çay, İpekyolu Cd., 72050 Batman Merkez/Batman",
+    "lat": 37.8887573,
+    "lng": 41.1076505
+   },
+   "performers": [],
+   "description": "TEOMAN BATMAN'DA SAHNE ALIYOR! Türk rock müziğinin sevilen ismi Teoman, Bayhan Müzik organizasyonuyla 2027 konserlerine devam ediyor. 16 Ocak 2027 Cumartesi akşamı Batman 19 May ı s Spor Salonunda sahne alacak olan sanatçı, güçlü yorumu ve yıllardır dinlenmeye devam eden şarkılarıyla hayranlarına unutulmaz bir gece yaşatmaya hazırlanıyor. “N'apim Tabiatım Böyle”, “Kalbin Yok Mu?”, “İstanbul'da Sonbahar”, “Koma Hali”, “Duş”, “Ruhun Sarışın”, “Paramparça” ve “Renkli Rüyalar Oteli” gibi sevilen şarkılarından oluşan repertuvarıyla Teoman, Batman'da rock müzik tutkunlarıyla buluşacak. Kendine özgü…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/04112026144126-teoman.jpg",
+   "priceMin": 1130.0,
+   "priceMax": 2260.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/teoman-19-mayis-spor-salonu-batman/13915322",
+     "priceMin": 1130.0,
+     "priceMax": 2260.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/teoman-19-mayis-spor-salonu-batman/13915322",
+     "fetchedAt": "2026-12-19T10:17:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:46+03:00",
+   "categoryHint": "music"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "batman",
+   "title": "Düş Sokağı Sakinleri | Batman",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-02-05T20:00:00+03:00",
+   "endsAt": "2027-02-05T23:30:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Hatice Nasıroğlu Konferans Salonu",
+    "address": "Gültepe Mah. Demokrasi Bul. 72070 Necat Nasıroğlu Külliyesi MERKEZ / Batman",
+    "lat": 37.90777,
+    "lng": 41.12915
+   },
+   "performers": [],
+   "description": "DÜŞ SOKAĞI SAKİNLERİ 25 YIL SONRA GERİ DÖNDÜ! Türk alternatif müziğinin hafızalara kazınan grubu Düş Sokağı Sakinleri, yıllar sonra yeniden sahneye çıkarak dinleyicisiyle buluşuyor. Kendine özgü tarzı ve duygusal şarkılarıyla bir döneme damga vuran grup, unutulmaz bir konser için geri dönüyor. Bayhan Müzik organizasyonuyla gerçekleşecek bu özel konser, 05 Şubat 2027 Cuma akşamı Hatice Nasıroğlu Konferans Salonu'nda müzikseverlerle buluşacak. “Sevdan Bir Ateş”, “Hüzün Kovan Kuşu”, “Veremem Sana Acımı”, “Gayret Et Güzelim” gibi hafızalara kazınan eserleriyle Düş Sokağı Sakinleri, uzun bir…",
+   "image": "https://image.passo.com.tr/api/r/tr/p/event/23112026164956-dss.jpg",
+   "priceMin": 1000.0,
+   "priceMax": 1500.0,
+   "currency": "TRY",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "passo.com.tr",
+     "url": "https://www.passo.com.tr/tr/etkinlik/dus-sokagi-sakinleri-batman-hatice-nasiroglu-konferans-salonu/14221320",
+     "priceMin": 1000.0,
+     "priceMax": 1500.0,
+     "currency": "TRY",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Passo",
+     "url": "https://www.passo.com.tr/tr/etkinlik/dus-sokagi-sakinleri-batman-hatice-nasiroglu-konferans-salonu/14221320",
+     "fetchedAt": "2026-12-19T10:17:46+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2026-12-19T10:17:46+03:00",
+   "categoryHint": "music"
+  }
+ ]
+}

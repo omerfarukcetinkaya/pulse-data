@@ -1,0 +1,187 @@
+{
+ "schemaVersion": 1,
+ "city": "ordu",
+ "source": "Devlet Tiyatroları",
+ "generatedAt": "2027-01-02T12:49:15Z",
+ "model": "none",
+ "promptFamily": "home",
+ "pages": 0,
+ "rejected": 0,
+ "events": [
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ordu",
+   "title": "Töre",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-20T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ordu Kültür Sanat Merkezi (Ordu Devlet Tiyatrosu Sahnesi)",
+    "address": "Akyazı Mahallesi, 15 Temmuz Milli İrade Caddesi No:38, Altınordu/Ordu"
+   },
+   "performers": [],
+   "description": "Oyun, Anadolu’daki töre ve namus anlayışının bireyler üzerindeki yıkıcı etkisini anlatır. Töre gereği verilmesi gereken bir kararın eşiğinde, aile bireyleri vicdanları, korkuları ve toplumsal baskılar arasında sıkışır. Oyun; namus, gelenek, aile ve birey arasındaki çatışmayı sorgularken, ‘’Töre’’ adı altında sürdürülen düzenin insan hayatında açtığı yaraları gözler önüne serer.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/tore-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/tore",
+     "fetchedAt": "2027-01-02T15:49:15+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:15+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ordu",
+   "title": "Töre",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-21T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ordu Kültür Sanat Merkezi (Ordu Devlet Tiyatrosu Sahnesi)",
+    "address": "Akyazı Mahallesi, 15 Temmuz Milli İrade Caddesi No:38, Altınordu/Ordu"
+   },
+   "performers": [],
+   "description": "Oyun, Anadolu’daki töre ve namus anlayışının bireyler üzerindeki yıkıcı etkisini anlatır. Töre gereği verilmesi gereken bir kararın eşiğinde, aile bireyleri vicdanları, korkuları ve toplumsal baskılar arasında sıkışır. Oyun; namus, gelenek, aile ve birey arasındaki çatışmayı sorgularken, ‘’Töre’’ adı altında sürdürülen düzenin insan hayatında açtığı yaraları gözler önüne serer.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/tore-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/tore",
+     "fetchedAt": "2027-01-02T15:49:15+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:15+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ordu",
+   "title": "Töre",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-22T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ordu Kültür Sanat Merkezi (Ordu Devlet Tiyatrosu Sahnesi)",
+    "address": "Akyazı Mahallesi, 15 Temmuz Milli İrade Caddesi No:38, Altınordu/Ordu"
+   },
+   "performers": [],
+   "description": "Oyun, Anadolu’daki töre ve namus anlayışının bireyler üzerindeki yıkıcı etkisini anlatır. Töre gereği verilmesi gereken bir kararın eşiğinde, aile bireyleri vicdanları, korkuları ve toplumsal baskılar arasında sıkışır. Oyun; namus, gelenek, aile ve birey arasındaki çatışmayı sorgularken, ‘’Töre’’ adı altında sürdürülen düzenin insan hayatında açtığı yaraları gözler önüne serer.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/tore-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/tore",
+     "fetchedAt": "2027-01-02T15:49:15+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:15+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ordu",
+   "title": "Töre",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T15:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ordu Kültür Sanat Merkezi (Ordu Devlet Tiyatrosu Sahnesi)",
+    "address": "Akyazı Mahallesi, 15 Temmuz Milli İrade Caddesi No:38, Altınordu/Ordu"
+   },
+   "performers": [],
+   "description": "Oyun, Anadolu’daki töre ve namus anlayışının bireyler üzerindeki yıkıcı etkisini anlatır. Töre gereği verilmesi gereken bir kararın eşiğinde, aile bireyleri vicdanları, korkuları ve toplumsal baskılar arasında sıkışır. Oyun; namus, gelenek, aile ve birey arasındaki çatışmayı sorgularken, ‘’Töre’’ adı altında sürdürülen düzenin insan hayatında açtığı yaraları gözler önüne serer.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/tore-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/tore",
+     "fetchedAt": "2027-01-02T15:49:15+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:15+03:00",
+   "categoryHint": "theatre"
+  },
+  {
+   "id": "",
+   "seriesId": "",
+   "city": "ordu",
+   "title": "Töre",
+   "category": "other",
+   "tags": [],
+   "startsAt": "2027-01-23T20:00:00+03:00",
+   "timeTbd": false,
+   "venue": {
+    "name": "Ordu Kültür Sanat Merkezi (Ordu Devlet Tiyatrosu Sahnesi)",
+    "address": "Akyazı Mahallesi, 15 Temmuz Milli İrade Caddesi No:38, Altınordu/Ordu"
+   },
+   "performers": [],
+   "description": "Oyun, Anadolu’daki töre ve namus anlayışının bireyler üzerindeki yıkıcı etkisini anlatır. Töre gereği verilmesi gereken bir kararın eşiğinde, aile bireyleri vicdanları, korkuları ve toplumsal baskılar arasında sıkışır. Oyun; namus, gelenek, aile ve birey arasındaki çatışmayı sorgularken, ‘’Töre’’ adı altında sürdürülen düzenin insan hayatında açtığı yaraları gözler önüne serer.",
+   "isFree": false,
+   "status": "scheduled",
+   "offers": [
+    {
+     "provider": "biletinial.com",
+     "url": "https://biletinial.com/tr-tr/tiyatro/tore-trabzon-dt",
+     "soldOut": false
+    }
+   ],
+   "sources": [
+    {
+     "name": "Devlet Tiyatroları",
+     "url": "https://devtiyatro.gov.tr/oyunlar/tore",
+     "fetchedAt": "2027-01-02T15:49:15+03:00"
+    }
+   ],
+   "extraction": "api",
+   "lastVerifiedAt": "2027-01-02T15:49:15+03:00",
+   "categoryHint": "theatre"
+  }
+ ]
+}
